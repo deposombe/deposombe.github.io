@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+    <title>Cinnamon</title>
+    <link>https://deposombe.com/cinnamon/</link>
+    <description>Updates of Cinnamon.</description>
+    <language>en</language>
+    <item>
+        <title>Cinnamon 1.0</title>
+        <sparkle:version>1</sparkle:version>
+        <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+        <pubDate>Tue, 01 Dec 2026 17:53:48 +0000</pubDate>
+        <enclosure url="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0/Cinnamon-1.0.dmg" sparkle:edSignature="SNZi9yeOOfQ5MqTF668xpKhFeD3rSOKb0sowueK7wEozNqu0avuzdlU6enhi5QAP3djjkMhSq4Psn04NSuaLBg==" length="5147990" type="application/octet-stream" />
+    </item>
+</channel>
+</rss>
