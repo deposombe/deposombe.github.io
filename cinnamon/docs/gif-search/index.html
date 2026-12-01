@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GIF Search — Cinnamon Help</title>
+  <meta name="description" content="Find a GIF you&#x27;ve never saved: type ;; and a few words in any app, and the GIF goes in as a link.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/gif-search/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="GIF Search — Cinnamon Help">
+  <meta property="og:description" content="Find a GIF you&#x27;ve never saved: type ;; and a few words in any app, and the GIF goes in as a link.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/gif-search/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>GIF Search</h1>
+    <p class="intro">Find a GIF you've never saved: type ;; and a few words in any app, and the GIF goes in as a link. It comes from KLIPY, it's free and it has no ads. Set it up in Settings › GIFs.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#setting-it-up">Setting it up</a>
+        <a href="#typing-a-search">Typing a search</a>
+        <a href="#looking-before-you-pick">Looking before you pick</a>
+        <a href="#in-the-picker">In the picker</a>
+        <a href="#what-goes-to-klipy">What goes to KLIPY</a>
+        <a href="#when-nothing-goes-in">When nothing goes in</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="setting-it-up">Setting it up</h2>
+      <p>GIF search is off until you turn it on in Settings › GIFs. If Settings shows a field for a KLIPY key, this version of Cinnamon needs a key of your own first. The key is free:</p>
+      <ul>
+        <li>Click Get a Free Key from KLIPY in Settings › GIFs and sign in at KLIPY's partner panel.</li>
+        <li>Add an app there and copy its API key.</li>
+        <li>Paste the key into Settings › GIFs and click Use Key. Cinnamon asks KLIPY once to check it, keeps it if KLIPY accepts it, and turns GIF search on.</li>
+      </ul>
+      <p class="note">Your key is kept in this Mac's Keychain. It isn't in your library folder, so it doesn't sync: enter it on each Mac. Remove Key in Settings › GIFs takes it off this Mac.</p>
+
+      <h2 id="typing-a-search">Typing a search</h2>
+      <p>Type two semicolons, the words, a semicolon and the number of the GIF you want: ;;happy cat;12 puts in the twelfth GIF KLIPY finds, as you type the 2. What you typed is erased and the GIF's link takes its place; chat apps like Discord and Slack show it as a moving GIF.</p>
+      <ul>
+        <li>Everything you type, the semicolon and the number too, appears in your text as usual. Nothing is timed until a number is typed.</li>
+        <li>One digit (;;happy cat;4) puts in the fourth after a moment, in case a second digit is coming. Change how long in Settings › GIFs › Wait for a second digit.</li>
+        <li>Return after the semicolon puts in the first GIF (;;happy cat; and Return). Return after the GIF has gone in sends your message.</li>
+        <li>Words can end in a number: ;;top 10;1 searches for “top 10”.</li>
+        <li>Letters of any language, digits, spaces, apostrophes and hyphens can be in the words. Anything else (a full stop, an emoji) ends the search, and what you typed stays as typed. So does anything but a number or Return after the semicolon.</li>
+        <li>Keys you type while the GIF goes in land after it, in order.</li>
+      </ul>
+
+      <h2 id="looking-before-you-pick">Looking before you pick</h2>
+      <p>Stop typing after the words (;;happy cat) and the picker opens over your app on the results, with GIF selected in the rail. Keep typing to change the words; the results follow.</p>
+      <ul>
+        <li>The arrows move the highlight, Return puts the highlighted GIF in, Escape closes the picker.</li>
+        <li>Type ; and a number to put in that one: ;22 puts in the 22nd as you type the second 2. The ; and the number appear in your text as you type them. One digit (;4) goes in after a moment.</li>
+        <li>Return after the ; puts in the number you typed, or the highlighted one. Escape, or any other key, closes the picker and leaves your text as typed.</li>
+        <li>Return while you type the words opens the picker straight away, without waiting.</li>
+        <li>Click a GIF to put it in. Click the search field to change the words there.</li>
+      </ul>
+
+      <h2 id="in-the-picker">In the picker</h2>
+      <p>Click GIF in the picker's rail, press ⇧⌘F in the picker, or choose Search GIFs in the menu bar icon's menu. With nothing typed, the picker shows what's trending on KLIPY.</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Typing</strong></td><td>goes into the search field. The results follow after a short pause.</td></tr>
+            <tr><td><strong>Arrows</strong></td><td>move in the grid. Return puts the highlighted GIF in.</td></tr>
+            <tr><td><strong>Escape</strong></td><td>clears the field, then closes the picker.</td></tr>
+            <tr><td><strong>⇧⌘F</strong></td><td>goes back to the set or folder you came from, with the same item selected. Your search stays for the next ⇧⌘F.</td></tr>
+            <tr><td><strong>⌘↑ and ⌘↓</strong></td><td>go to your last or first set or folder; ⌘1 to ⌘9 to that one.</td></tr>
+            <tr><td><strong>⌘C</strong></td><td>copies the highlighted GIF's link, the same one a pick puts in.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The results are shown in the order KLIPY sends them, numbered as you'd type them. Right-click a GIF for Copy Link.</p>
+
+      <h2 id="what-goes-to-klipy">What goes to KLIPY</h2>
+      <p>Only while GIF search is on: the words you search for, your region (so results suit it), and which GIF you sent. Cinnamon sends no account, no name and no ID of its own. Nothing is saved to your library. Cinnamon is independent and isn't made or endorsed by KLIPY.</p>
+      <p>With a key of your own, every search carries that key, so KLIPY can tell that those searches came from your KLIPY account.</p>
+
+      <h2 id="when-nothing-goes-in">When nothing goes in</h2>
+      <p>If KLIPY finds nothing, there's no GIF at the number you typed, you're offline, or KLIPY doesn't answer in time, nothing is erased: your text stays exactly as you typed it, the Mac's alert sound plays, and the menu bar icon's menu says why.</p>
+      <p>If it says KLIPY doesn't accept the key, the key was removed or changed at KLIPY. Remove it in Settings › GIFs and enter a new one.</p>
+      <ul>
+        <li>Cinnamon waits at most five seconds for KLIPY. Keys you type while it waits aren't lost: they land afterwards, in order.</li>
+        <li>In the picker, a search that failed because you were offline tries again by itself when the connection comes back. Otherwise press Return, or click Try Again.</li>
+        <li>In Low Data Mode, with Low Power Mode on or while your Mac runs hot, the results stand still. A mark at the bottom of the picker says which it is.</li>
+      </ul>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/pause/">Pause to Show</a>: Type a tab's prefix, like ;c, and stop for a moment: the picker opens on that tab without taking the keyboard. Keep typing to pick, or use the arrows.</li>
+        <li><a href="/cinnamon/docs/keys/">Keyboard Shortcuts</a>: Everything in the picker can be done from the keyboard. Press ? in the picker for this list.</li>
+        <li><a href="/cinnamon/docs/settings/">Settings</a>: Open Settings with the gear at the bottom of the picker, with ⌘, in the picker, or from the menu bar icon's menu.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/collecting/" rel="prev">← Collecting</a>
+        <a href="/cinnamon/docs/sets-and-folders/" rel="next">Sets and Watched Folders →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting — Cinnamon Help</title>
+  <meta name="description" content="If a code doesn&#x27;t put anything in, the cause is usually one of these.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/troubleshooting/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Troubleshooting — Cinnamon Help">
+  <meta property="og:description" content="If a code doesn&#x27;t put anything in, the cause is usually one of these.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/troubleshooting/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Troubleshooting</h1>
+    <p class="intro">If a code doesn't put anything in, the cause is usually one of these.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#nothing-happens-when-i-type-a-code">Nothing happens when I type a code</a>
+        <a href="#the-file-doesn-t-arrive-in-a-chat">The file doesn't arrive in a chat</a>
+        <a href="#the-picker-opens-when-i-don-t-want-it-to">The picker opens when I don't want it to</a>
+        <a href="#typing-does-a-gif-search-in-my-code-editor">Typing ;; does a GIF search in my code editor</a>
+        <a href="#my-library-looks-empty">My library looks empty</a>
+        <a href="#a-code-says-its-tab-is-locked">A code says its tab is locked</a>
+        <a href="#the-menu-says-the-license-isn-t-confirmed-or-the-server-isn-t-reached">The menu says the license isn't confirmed or the server isn't reached</a>
+        <a href="#cinnamon-asks-to-be-moved-to-the-applications-folder">Cinnamon asks to be moved to the Applications folder</a>
+      </nav>
+
+      <h2 id="nothing-happens-when-i-type-a-code">Nothing happens when I type a code</h2>
+      <ul>
+        <li>Check the menu bar icon's menu. It says when a permission is missing, when Cinnamon is paused, or when a password field has the keyboard.</li>
+        <li>Cinnamon needs Input Monitoring and Accessibility in System Settings › Privacy &amp; Security. Choose Allow Typing… in the icon's menu to open the right page, or Help › Welcome to Cinnamon to see which one is missing.</li>
+        <li>If Cinnamon's switch is already on there and codes still do nothing, turn the switch off and on, then quit Cinnamon and open it again. macOS can keep an old permission that no longer fits after an update.</li>
+        <li>While a password field or a password manager is in front, macOS hides all typing from every app, Cinnamon included (Secure Input). Click elsewhere and try again.</li>
+        <li>The code must start at the beginning of a line or after a space: in the middle of a word it's ignored, by design.</li>
+        <li>Another tool may use the same keys: a text replacement, a snippet app or a keyboard tool. Cinnamon can't see them; give one of them other keys.</li>
+        <li>With a Chinese, Japanese or Korean input method selected (Pinyin, Zhuyin, Cangjie, Wubi, kana, Hangul), typed codes are off: the keys you press aren't the text that appears, and Cinnamon could erase the wrong characters. Switch to ABC to type a code, or pick from the picker, which works in every input method. The menu bar icon's menu says so while it applies, and Settings › Typing › Input Methods can turn the check off.</li>
+      </ul>
+
+      <h2 id="the-file-doesn-t-arrive-in-a-chat">The file doesn't arrive in a chat</h2>
+      <ul>
+        <li>Chats limit file sizes, and in Discord the limit depends on your subscription. A file over it never arrives.</li>
+        <li>Some apps take pictures but not videos or sounds: try dragging the same file from the Finder to see what the app accepts.</li>
+        <li>A file kept only online (iCloud Optimize Mac Storage, Dropbox online-only) is downloaded first. If that takes more than 5 seconds, nothing goes in and the menu bar icon's menu says so: type the code again in a moment. See Your Library and Sync.</li>
+      </ul>
+
+      <h2 id="the-picker-opens-when-i-don-t-want-it-to">The picker opens when I don't want it to</h2>
+      <p>It opens when you stop after a code symbol and a tab's prefix. Add the app to Settings › Typing › Not in these apps, or turn Pause to Show off there.</p>
+
+      <h2 id="typing-does-a-gif-search-in-my-code-editor">Typing ;; does a GIF search in my code editor</h2>
+      <p>Two semicolons and a letter start a GIF search only while GIF search is on. If your work has a lot of ;; (for loops, for example), turn GIF search off in Settings › GIFs. (Pause to Show's list of apps only keeps the picker from opening there; a finished ;;words; still puts a GIF in.) A search ends at anything that isn't a letter, digit, space, apostrophe or hyphen, so for(;;) never searches.</p>
+
+      <h2 id="my-library-looks-empty">My library looks empty</h2>
+      <p>If the library's folder isn't there (a drive or share not connected, a sync not finished), Cinnamon opens nothing and changes nothing, and opens it as soon as it's back. Your files aren't gone.</p>
+      <p>If the folder is there but nothing is in it yet (a sync still on its way, iCloud Drive signed in again), Cinnamon shows an empty library and writes nothing into the folder until you add something. Your library appears by itself when it has arrived.</p>
+
+      <h2 id="a-code-says-its-tab-is-locked">A code says its tab is locked</h2>
+      <p>Without a license, the Inbox, the first set and the first watched folder work. A code of any other tab leaves your text as typed and shows a note. Move the tab you want above the other one of its kind to make it the free one, or enter a license key in Settings › License.</p>
+
+      <h2 id="the-menu-says-the-license-isn-t-confirmed-or-the-server-isn-t-reached">The menu says the license isn't confirmed or the server isn't reached</h2>
+      <p>Cinnamon confirms a license with Polar's license server about once a day, and a confirmation lasts 30 days. Check that the Mac is online and that no firewall or network filter blocks api.polar.sh, then click Check Again in Settings › License. See License.</p>
+
+      <h2 id="cinnamon-asks-to-be-moved-to-the-applications-folder">Cinnamon asks to be moved to the Applications folder</h2>
+      <p>Drag Cinnamon from the disk image into Applications, open it from there, and allow its two permissions again if macOS asks. A copy that runs from the disk image or from Downloads can't update itself, and macOS may forget its permissions.</p>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/accessibility/" rel="prev">← Accessibility</a>
+        <span></span>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

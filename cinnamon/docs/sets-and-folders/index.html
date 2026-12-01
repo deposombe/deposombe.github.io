@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sets and Watched Folders — Cinnamon Help</title>
+  <meta name="description" content="Your library has up to 12 tabs: the Inbox, sets you make and fill, and folders on your Mac that Cinnamon watches.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/sets-and-folders/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Sets and Watched Folders — Cinnamon Help">
+  <meta property="og:description" content="Your library has up to 12 tabs: the Inbox, sets you make and fill, and folders on your Mac that Cinnamon watches.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/sets-and-folders/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Sets and Watched Folders</h1>
+    <p class="intro">Your library has up to 12 tabs: the Inbox, sets you make and fill, and folders on your Mac that Cinnamon watches.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#the-three-kinds-of-tab">The three kinds of tab</a>
+        <a href="#making-and-changing-tabs">Making and changing tabs</a>
+        <a href="#arranging-what-s-in-a-set">Arranging what's in a set</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="the-three-kinds-of-tab">The three kinds of tab</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Inbox</strong></td><td>Where new items land, newest first, so nothing has to be sorted at once. Its prefix is i. It can't be deleted.</td></tr>
+            <tr><td><strong>Sets</strong></td><td>Yours to fill and arrange: reactions, sounds, the files you attach every week. Each has a name and a prefix.</td></tr>
+            <tr><td><strong>Watched folders</strong></td><td>A folder on your Mac, like Downloads, newest first. Cinnamon only reads it and never changes anything in it. It shows the newest 80 files.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="making-and-changing-tabs">Making and changing tabs</h2>
+      <ul>
+        <li>New Set…: the + at the bottom of the tabs, or ⌘N in the picker. Give it a name; a prefix is suggested from it.</li>
+        <li>Watch Folder…: the + menu, or ⌘O, or drop a folder on the picker. Give it any name you like; the folder on disk keeps its own.</li>
+        <li>Right-click a tab to rename it, change its prefix, sort it (your own order, newest first or oldest first), choose its cover, move it up or down, or delete it.</li>
+        <li>A prefix is letters only, and each tab's is its own.</li>
+        <li>Without a license, one set besides the Inbox and one watched folder work; a license opens all twelve tabs. See License.</li>
+      </ul>
+
+      <h2 id="arranging-what-s-in-a-set">Arranging what's in a set</h2>
+      <ul>
+        <li>Drag an item onto a tab to move it there, onto + to make a new set with it, or onto another place in its own set.</li>
+        <li>Without dragging: Move To in its menu or ⇧⌘M, and Move Earlier and Move Later (⌥⌘← and ⌥⌘→).</li>
+        <li>Remove takes it out of the library (⌘Delete). A file kept in the library that nothing else uses goes to the Trash; files elsewhere on your Mac are never touched.</li>
+        <li>Every change can be undone with ⌘Z until Cinnamon quits.</li>
+      </ul>
+      <p class="note">When moving something changes codes you know, the picker says what its new code is.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/picker/">The Picker</a>: The picker shows your library: your sets and watched folders down the left, the open one's items in a grid. Click something, or pick it with the keyboard, and it goes where you were typing.</li>
+        <li><a href="/cinnamon/docs/keys/">Keyboard Shortcuts</a>: Everything in the picker can be done from the keyboard. Press ? in the picker for this list.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/gif-search/" rel="prev">← GIF Search</a>
+        <a href="/cinnamon/docs/keys/" rel="next">Keyboard Shortcuts →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

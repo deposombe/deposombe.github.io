@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard Shortcuts — Cinnamon Help</title>
+  <meta name="description" content="Everything in the picker can be done from the keyboard.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/keys/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Keyboard Shortcuts — Cinnamon Help">
+  <meta property="og:description" content="Everything in the picker can be done from the keyboard.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/keys/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Keyboard Shortcuts</h1>
+    <p class="intro">Everything in the picker can be done from the keyboard. Press ? in the picker for this list.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#picking">Picking</a>
+        <a href="#changing-the-library">Changing the library</a>
+        <a href="#everywhere">Everywhere</a>
+      </nav>
+
+      <h2 id="picking">Picking</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>A prefix, then digits</kbd></td><td>Open that tab and select the item at that place: c27.</td></tr>
+            <tr><td><kbd>Return, or a code symbol</kbd></td><td>Put the selected item in.</td></tr>
+            <tr><td><kbd>← → ↑ ↓</kbd></td><td>Move the selection.</td></tr>
+            <tr><td><kbd>Home  End</kbd></td><td>Select the first or the last item.</td></tr>
+            <tr><td><kbd>Page Up  Page Down</kbd></td><td>Move the selection three rows.</td></tr>
+            <tr><td><kbd>Space</kbd></td><td>Show the selected item large. The arrows go on to the next.</td></tr>
+            <tr><td><kbd>Delete</kbd></td><td>Take back a typed character.</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Clear what you typed; press again to close.</td></tr>
+            <tr><td><kbd>⌘↑  ⌘↓</kbd></td><td>The tab before or after.</td></tr>
+            <tr><td><kbd>⌘1 to ⌘9</kbd></td><td>Go to a tab.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="changing-the-library">Changing the library</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>⌘N</kbd></td><td>New set.</td></tr>
+            <tr><td><kbd>⌘O</kbd></td><td>Watch a folder.</td></tr>
+            <tr><td><kbd>⇧⌘F</kbd></td><td>GIF search, while it's on in Settings › GIFs. Again goes back to where you were.</td></tr>
+            <tr><td><kbd>⌘V</kbd></td><td>Add what's on the clipboard to the Inbox.</td></tr>
+            <tr><td><kbd>⌘C</kbd></td><td>Copy the selected item: a file as a file, a link as text. In GIF search, the highlighted GIF's link.</td></tr>
+            <tr><td><kbd>⌘E</kbd></td><td>The selected item's codes.</td></tr>
+            <tr><td><kbd>⌘K</kbd></td><td>Keep a Discord upload in the library.</td></tr>
+            <tr><td><kbd>⇧⌘M</kbd></td><td>Move the selected item to another set.</td></tr>
+            <tr><td><kbd>⌥⌘←  ⌥⌘→</kbd></td><td>Move it earlier or later in its set.</td></tr>
+            <tr><td><kbd>⌘Delete</kbd></td><td>Remove it.</td></tr>
+            <tr><td><kbd>⌘Z  ⇧⌘Z</kbd></td><td>Undo, Redo.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="everywhere">Everywhere</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Your picker shortcut</kbd></td><td>Open or close the picker. Set it in Settings › Shortcuts.</td></tr>
+            <tr><td><kbd>Your pause shortcut</kbd></td><td>Pause or resume Cinnamon.</td></tr>
+            <tr><td><kbd>⌘,</kbd></td><td>Settings.</td></tr>
+            <tr><td><kbd>⌘?</kbd></td><td>This help.</td></tr>
+            <tr><td><kbd>⌘W</kbd></td><td>Close the picker or a window.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">With Full Keyboard Access on (System Settings › Keyboard › Keyboard navigation), Tab moves between the grid, the tabs and the buttons, and Space presses the one that has the focus.</p>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/sets-and-folders/" rel="prev">← Sets and Watched Folders</a>
+        <a href="/cinnamon/docs/library/" rel="next">Your Library and Sync →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

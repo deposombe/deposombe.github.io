@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings — Cinnamon Help</title>
+  <meta name="description" content="Open Settings with the gear at the bottom of the picker, with ⌘, in the picker, or from the menu bar icon&#x27;s menu.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/settings/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Settings — Cinnamon Help">
+  <meta property="og:description" content="Open Settings with the gear at the bottom of the picker, with ⌘, in the picker, or from the menu bar icon&#x27;s menu.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/settings/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Settings</h1>
+    <p class="intro">Open Settings with the gear at the bottom of the picker, with ⌘, in the picker, or from the menu bar icon's menu.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#general">General</a>
+        <a href="#library">Library</a>
+        <a href="#typing">Typing</a>
+        <a href="#picker">Picker</a>
+        <a href="#gifs">GIFs</a>
+        <a href="#license">License</a>
+        <a href="#shortcuts">Shortcuts</a>
+      </nav>
+
+      <h2 id="general">General</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Open at login</strong></td><td>Opens Cinnamon when you log in to your Mac, so your codes work without starting it yourself. Off by default. If macOS asks, allow Cinnamon in System Settings › General › Login Items.</td></tr>
+            <tr><td><strong>Press Return after a typed code</strong></td><td>Sends the message right after a typed code puts its file in, in the apps listed, after the wait you choose. Off by default.</td></tr>
+            <tr><td><strong>Check for updates automatically</strong></td><td>Cinnamon looks for a new version once a day on deposombe.com. One that is found waits as the first item in the menu bar icon's menu, with a dot on the icon; nothing opens by itself. On by default.</td></tr>
+            <tr><td><strong>Download and install updates automatically</strong></td><td>Installs a new version without asking. Off by default.</td></tr>
+            <tr><td><strong>Check for Updates…</strong></td><td>Looks now and shows what it finds. Also in the menu bar icon's menu. Updates are signed by Deposombe; one that isn't is never installed.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Help › Welcome to Cinnamon shows the Welcome window again: the two permissions and whether each is allowed, the picker's shortcut, and Open at login.</p>
+
+      <h2 id="library">Library</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Library Folder</strong></td><td>Where your library is, and whether it's on this Mac, in a sync app, on a drive or on a share. Show in Finder opens it; Choose… picks another folder, without moving or deleting anything.</td></tr>
+            <tr><td><strong>Files Kept Only Online</strong></td><td>Shown when the library is in iCloud Drive or another sync app: what Cinnamon does with files that are only online, and how to keep them all on this Mac.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="typing">Typing</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Code Symbols</strong></td><td>The symbols codes are typed between. Every symbol that's on works for every code. Add one of your own; it can't be a letter, a digit, - or a space.</td></tr>
+            <tr><td><strong>Show the picker when I pause after a prefix</strong></td><td>Pause to Show. On by default.</td></tr>
+            <tr><td><strong>Not in these apps</strong></td><td>Where a pause never opens the picker. Codes still work there.</td></tr>
+            <tr><td><strong>Input Methods</strong></td><td>Shown on a Mac with a Chinese, Japanese or Korean input method switched on. Typed codes are off while such a method is composing; this switch turns that check off.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="picker">Picker</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Appearance</strong></td><td>Light, Dark or System, for everything Cinnamon shows. System follows your Mac.</td></tr>
+            <tr><td><strong>Size</strong></td><td>How tall the picker may grow before it scrolls: Small shows five rows, Medium seven, Large ten. Small is the default. With more tabs than fit, the tabs scroll too.</td></tr>
+            <tr><td><strong>Look</strong></td><td>How the picker and the drop zone are drawn: Standard (the Mac's own see-through material), Balanced (see-through with a tint, so text stays readable whatever is behind) or Studio (a solid panel that nothing shows through). Balanced is the default.</td></tr>
+            <tr><td><strong>Show covers</strong></td><td>Pictures on the tabs. Off: every tab shows its letter.</td></tr>
+            <tr><td><strong>Show prefixes</strong></td><td>A small badge with the prefix on each tab.</td></tr>
+            <tr><td><strong>Show names</strong></td><td>Names beside the tabs; the tabs get wider.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="gifs">GIFs</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>KLIPY key</strong></td><td>A KLIPY API key of your own, kept in this Mac's Keychain. Needed when this version of Cinnamon has no key of its own; otherwise optional, and used in place of Cinnamon's. Use Key checks it with KLIPY before keeping it; Remove Key takes it off this Mac.</td></tr>
+            <tr><td><strong>Search KLIPY for GIFs</strong></td><td>GIF search: ;;words; in any app, and GIF in the picker. Off by default; while it's off, nothing goes to KLIPY.</td></tr>
+            <tr><td><strong>Play every result</strong></td><td>Every GIF in the picker's results moves, as in your own sets. On by default. Off: only the highlighted one moves.</td></tr>
+            <tr><td><strong>Safety filter</strong></td><td>Which GIFs KLIPY may show, for every search and for what's trending: Strict, Moderate, Low or Off, each described in Settings. Strict by default: family-friendly only. KLIPY rates the GIFs and does the filtering.</td></tr>
+            <tr><td><strong>Wait for a second digit</strong></td><td>How long ;;cat;2 waits for a second digit before putting in the second GIF.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="license">License</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>License key</strong></td><td>Paste the key from Polar's email and click Activate. It uses one of the license's 3 Macs.</td></tr>
+            <tr><td><strong>Remove License</strong></td><td>Frees this Mac's place for another Mac. Tabs past the free ones lock until a key is entered again; nothing is deleted.</td></tr>
+            <tr><td><strong>Check Again</strong></td><td>Shown when the license needs attention: asks the license server, or reads the Keychain, at once.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="shortcuts">Shortcuts</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Show the picker</strong></td><td>A shortcut that works in every app.</td></tr>
+            <tr><td><strong>Pause or resume Cinnamon</strong></td><td>While paused, codes do nothing and the icon is dimmed.</td></tr>
+            <tr><td><strong>Search GIFs</strong></td><td>Opens the picker on GIF search. Shown while GIF search is on.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/library/" rel="prev">← Your Library and Sync</a>
+        <a href="/cinnamon/docs/license/" rel="next">License →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

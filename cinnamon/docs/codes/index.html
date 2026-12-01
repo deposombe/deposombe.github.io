@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Typing Codes — Cinnamon Help</title>
+  <meta name="description" content="A code is typed between two code symbols, like ;c1;.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/codes/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Typing Codes — Cinnamon Help">
+  <meta property="og:description" content="A code is typed between two code symbols, like ;c1;.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/codes/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Typing Codes</h1>
+    <p class="intro">A code is typed between two code symbols, like ;c1;. Nothing happens until the closing symbol, so short codes and longer ones can both exist.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#how-a-code-works">How a code works</a>
+        <a href="#kinds-of-codes">Kinds of codes</a>
+        <a href="#code-symbols">Code symbols</a>
+        <a href="#sending-at-once">Sending at once</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="how-a-code-works">How a code works</h2>
+      <p>Type a code symbol, the code, and the same symbol again. When you type the second symbol, Cinnamon checks the code. If it belongs to something in your library, Cinnamon erases what you typed and puts the file in. If it doesn't, the symbol is typed as usual and nothing else happens.</p>
+      <ul>
+        <li>A code starts only at the beginning of a line, or after a space, a bracket or a quote. In the middle of a word, a semicolon is typed as usual.</li>
+        <li>Codes are letters, digits and -, and capital letters count as small ones: ;C1; is ;c1;.</li>
+        <li>Anything else ends the attempt: ;) and ;c followed by a space never put anything in.</li>
+      </ul>
+      <p class="note">Cinnamon pastes the file for you, so for a moment it's on your clipboard. What you had copied is put back a second or two later, also after several codes in a row, and clipboard managers are told to skip Cinnamon's files.</p>
+
+      <h2 id="kinds-of-codes">Kinds of codes</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Position codes</strong></td><td>A set's prefix and a number: c1 is the first item in the set whose prefix is c, c2 the second. The prefix alone (;c;) is the first.</td></tr>
+            <tr><td><strong>Codes of your own</strong></td><td>A word you give one item, like laugh, so ;laugh; always puts in the same file wherever it is. Add one with Add Code… in the item's menu, or ⌘E in the picker.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Position codes follow the order the set shows. In a set in your own order (Manual), new items are added at the end, so the numbers you know never move unless you move items yourself.</p>
+
+      <h2 id="code-symbols">Code symbols</h2>
+      <p>The semicolon and the backtick are on by default, so ;c1; and the same code between two backticks both work. Every symbol that's on works for every code, so you can keep one under each hand. Change them in Settings › Typing › Code Symbols.</p>
+
+      <h2 id="sending-at-once">Sending at once</h2>
+      <p>Settings › General › Press Return after a typed code sends the message right after the file goes in, in the chat apps you list. It's off by default, because it sends without a last look. Return is pressed once, only for a code you typed, only in the apps listed, and never if you went on typing.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/pause/">Pause to Show</a>: Type a tab's prefix, like ;c, and stop for a moment: the picker opens on that tab without taking the keyboard. Keep typing to pick, or use the arrows.</li>
+        <li><a href="/cinnamon/docs/sets-and-folders/">Sets and Watched Folders</a>: Your library has up to 12 tabs: the Inbox, sets you make and fill, and folders on your Mac that Cinnamon watches.</li>
+        <li><a href="/cinnamon/docs/troubleshooting/">Troubleshooting</a>: If a code doesn't put anything in, the cause is usually one of these.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/start/" rel="prev">← Getting Started</a>
+        <a href="/cinnamon/docs/picker/" rel="next">The Picker →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

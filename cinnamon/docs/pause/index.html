@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pause to Show — Cinnamon Help</title>
+  <meta name="description" content="Type a tab&#x27;s prefix, like ;c, and stop for a moment: the picker opens on that tab without taking the keyboard.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/pause/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Pause to Show — Cinnamon Help">
+  <meta property="og:description" content="Type a tab&#x27;s prefix, like ;c, and stop for a moment: the picker opens on that tab without taking the keyboard.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/pause/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Pause to Show</h1>
+    <p class="intro">Type a tab's prefix, like ;c, and stop for a moment: the picker opens on that tab without taking the keyboard. Keep typing to pick, or use the arrows.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#how-it-works">How it works</a>
+        <a href="#while-it-s-open">While it's open</a>
+        <a href="#where-it-stays-off">Where it stays off</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="how-it-works">How it works</h2>
+      <ol>
+        <li>In any app, type a code symbol and a tab's prefix: ;c.</li>
+        <li>Stop for half a second. The picker opens on that tab, with each item's code shown.</li>
+        <li>Type the number of the one you want. Everything else dims as you type: 2 leaves 2 and 20 to 29.</li>
+        <li>Type the code symbol to put it in, or press Return to put in the one that's highlighted.</li>
+      </ol>
+      <p>Typed quickly, codes never open the picker: ;c2; goes straight in. The picker appears only when you pause.</p>
+
+      <h2 id="while-it-s-open">While it's open</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>← → ↑ ↓</kbd></td><td>Move the highlight.</td></tr>
+            <tr><td><kbd>Return</kbd></td><td>Put in what's highlighted, in place of what you typed.</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Close the picker. What you typed stays as it is.</td></tr>
+            <tr><td><kbd>Delete</kbd></td><td>Take back a character. Delete a letter and type another prefix to look at another tab.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A click on something puts it in, in place of what you typed. A click on a tab, or anywhere else in the picker, gives it the keyboard, as if you had opened it with its shortcut.</p>
+
+      <h2 id="where-it-stays-off">Where it stays off</h2>
+      <p>In terminals, code editors, password managers, remote screens and virtual machines, a pause never opens the picker; codes still work there. Change the list, or turn Pause to Show off, in Settings › Typing.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/codes/">Typing Codes</a>: A code is typed between two code symbols, like ;c1;. Nothing happens until the closing symbol, so short codes and longer ones can both exist.</li>
+        <li><a href="/cinnamon/docs/picker/">The Picker</a>: The picker shows your library: your sets and watched folders down the left, the open one's items in a grid. Click something, or pick it with the keyboard, and it goes where you were typing.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/picker/" rel="prev">← The Picker</a>
+        <a href="/cinnamon/docs/collecting/" rel="next">Collecting →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

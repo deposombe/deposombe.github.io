@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting Started — Cinnamon Help</title>
+  <meta name="description" content="Cinnamon puts your own files where you&#x27;re typing. Type a short code like ;c1; in any app, and the file lands there as if you had dragged it in: a GIF…">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/start/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Getting Started — Cinnamon Help">
+  <meta property="og:description" content="Cinnamon puts your own files where you&#x27;re typing. Type a short code like ;c1; in any app, and the file lands there as if you had dragged it in: a GIF…">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/start/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Getting Started</h1>
+    <p class="intro">Cinnamon puts your own files where you're typing. Type a short code like ;c1; in any app, and the file lands there as if you had dragged it in: a GIF in a chat, a video in an email, a sound, a picture, any file.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#what-cinnamon-does">What Cinnamon does</a>
+        <a href="#the-first-minute">The first minute</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="what-cinnamon-does">What Cinnamon does</h2>
+      <p>Cinnamon runs in the menu bar. It keeps a library of the files you send often, each with a code, and watches what you type for those codes. When you finish one, Cinnamon removes the code you typed and pastes the file in its place.</p>
+      <ul>
+        <li>Type a code: ;c1; puts in the first item in the set whose prefix is c.</li>
+        <li>Stop after a prefix (;c) and the picker opens on that set, so you can see what's in it and pick.</li>
+        <li>Click Cinnamon's icon in the menu bar, or press your picker shortcut, to browse everything and click what you want.</li>
+        <li>Drag anything onto that icon to keep it: a GIF from a website, a video from Discord, a file from the Finder.</li>
+      </ul>
+
+      <h2 id="the-first-minute">The first minute</h2>
+      <ol>
+        <li>Allow Input Monitoring and Accessibility in the Welcome window that opens with Cinnamon: each has an Allow button that opens the right page of System Settings. Cinnamon needs the first to see your codes and the second to paste for you. What you type is never recorded or sent anywhere.</li>
+        <li>Drag a GIF or a picture onto Cinnamon's icon in the menu bar. A zone appears under the icon while you drag; drop it there. It goes to your Inbox.</li>
+        <li>Click in a chat or a document and type ;i1; (a semicolon, i, 1, a semicolon). The newest item in your Inbox appears.</li>
+        <li>Click Cinnamon's icon to open the picker and see your library.</li>
+      </ol>
+      <p class="note">Cinnamon can watch a folder for you. Watch your Downloads folder (⌘O in the picker) with the prefix d, and ;d1; is always your newest download. No folder is watched until you choose one.</p>
+      <p class="note">Cinnamon is free with your Inbox, one set of your own and one watched folder. A license opens all twelve tabs: see License.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/codes/">Typing Codes</a>: A code is typed between two code symbols, like ;c1;. Nothing happens until the closing symbol, so short codes and longer ones can both exist.</li>
+        <li><a href="/cinnamon/docs/picker/">The Picker</a>: The picker shows your library: your sets and watched folders down the left, the open one's items in a grid. Click something, or pick it with the keyboard, and it goes where you were typing.</li>
+        <li><a href="/cinnamon/docs/collecting/">Collecting</a>: Drag anything onto Cinnamon's icon in the menu bar to keep it. Cinnamon saves the real file, not a still picture of it, and gives it a code at once.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <span></span>
+        <a href="/cinnamon/docs/codes/" rel="next">Typing Codes →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

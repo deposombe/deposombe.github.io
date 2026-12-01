@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — Deposombe</title>
-  <meta name="description" content="How to reach Deposombe, and answers for Rapidfire: where its data is, removing it, licenses, refunds and invoices.">
+  <meta name="description" content="How to reach Deposombe, and answers for Rapidfire and Cinnamon: where their data is, removing it, licenses, refunds and invoices.">
   <link rel="canonical" href="https://deposombe.com/support/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Deposombe">
   <meta property="og:title" content="Support — Deposombe">
-  <meta property="og:description" content="How to reach Deposombe, and answers for Rapidfire: where its data is, removing it, licenses, refunds and invoices.">
+  <meta property="og:description" content="How to reach Deposombe, and answers for Rapidfire and Cinnamon: where their data is, removing it, licenses, refunds and invoices.">
   <meta property="og:url" content="https://deposombe.com/support/">
   <meta property="og:image" content="https://deposombe.com/og.png">
   <meta property="og:image:width" content="1200">
@@ -54,15 +54,17 @@
       <p>From Rapidfire 1.0.5, the quickest way is Help › Report a Problem in the app (also in its menu bar icon's menu): it writes the email with the versions filled in. After a crash, Rapidfire offers the same the next time it opens.</p>
       <p>Writing by hand, helpful to include:</p>
       <ul>
-        <li>the app and its version (About Rapidfire) and the macOS version,</li>
+        <li>the app and its version (About Rapidfire or About Cinnamon, in the menu bar icon's menu) and the macOS version,</li>
         <li>what was done, what was expected, and what happened instead,</li>
         <li>a screenshot or a short screen recording, if it shows the problem,</li>
-        <li>for sync problems: Settings › Sync › Copy Sync Report, pasted into the mail.</li>
+        <li>for sync problems in Rapidfire: Settings › Sync › Copy Sync Report, pasted into the mail,</li>
+        <li>for Cinnamon: the lines at the top of the menu bar icon's menu, if there are any. They say what Cinnamon thinks is wrong.</li>
       </ul>
       <p>Replies come within 48 hours.</p>
 
       <nav class="toc" aria-label="On this page">
         <a href="#rapidfire">Rapidfire</a>
+        <a href="#cinnamon">Cinnamon</a>
         <a href="#licenses">Licenses and refunds</a>
         <a href="#press">Press and reviews</a>
       </nav>
@@ -106,24 +108,81 @@
       </ol>
       <p>A license stays valid after removal. Use <strong>Remove License</strong> (Settings › License) first to free its place for another Mac.</p>
 
+      <h2 id="cinnamon">Cinnamon</h2>
+      <p>Cinnamon 1.0 was released on 1 December 2026. Requires macOS 15 Sequoia or later.</p>
+      <p class="links"><a href="/cinnamon/#download">Download</a> <a href="/cinnamon/docs/">Cinnamon Help</a> <a href="/cinnamon/docs/keys/">Keyboard shortcuts</a> <a href="/cinnamon/docs/troubleshooting/">Troubleshooting</a></p>
+
+      <h3>Known issues</h3>
+      <ul>
+        <li>While a password field or a password manager has the keyboard, macOS hides typing from every app, so codes do nothing until it's gone.</li>
+        <li>A folder dragged from the Finder's sidebar can't be dropped on Cinnamon. Drag it from a Finder window, or use Watch Folder… (⌘O in the picker).</li>
+        <li>A file Cinnamon only points to (one dropped from the Finder) stays where it is. Moved or deleted, its code puts nothing in, and the menu bar icon's menu says its file isn't there.</li>
+      </ul>
+
+      <h3>How to install and update?</h3>
+      <p>Open the disk image and drag Cinnamon to the Applications folder, then open it from there. Or with Homebrew, the two lines on <a href="/cinnamon/">Cinnamon's page</a>. Cinnamon looks for a new version once a day and offers it in the menu bar icon's menu; <strong>Check for Updates…</strong> looks at once. A copy run from the disk image or from the Downloads folder can't update itself.</p>
+
+      <h3>Nothing happens when I type a code.</h3>
+      <p>See <a href="/cinnamon/docs/troubleshooting/">Troubleshooting</a> in Cinnamon Help. Most often a permission is missing: the menu bar icon's menu says so and offers <strong>Allow Typing…</strong>. If Cinnamon's switch is already on in System Settings › Privacy &amp; Security, turn it off and on, then quit Cinnamon and open it again.</p>
+
+      <h3>Where is the library?</h3>
+      <p>In an ordinary folder: <code>Cinnamon Library</code> in the home folder, unless another was chosen in Settings › Library, which shows where it is. <strong>Show Library in Finder</strong>, in the menu bar icon's menu, opens it. The files Cinnamon kept are there under readable names; its own records are in <code>_Cinnamon</code> inside.</p>
+
+      <h3>How to back it up or move it to another Mac?</h3>
+      <p>Copy the library folder, or put it in a sync tool (iCloud Drive, Dropbox, Syncthing, a shared drive). On the other Mac, choose that folder in Settings › Library › Choose…. Choosing never moves or deletes anything; an empty folder offers to copy the library there.</p>
+
+      <h3>How to go back to an earlier state?</h3>
+      <p>Cinnamon keeps a daily copy of its records for 30 days in <code>~/Library/Application Support/Cinnamon/Backups</code> (in Finder: Go › Go to Folder…). Quit Cinnamon, copy the file wanted (<code>library-&lt;date&gt;.json</code>, or <code>set-&lt;id&gt;-&lt;date&gt;.json</code>) over the one of the same kind in <code>Cinnamon Library/_Cinnamon</code> (<code>library.json</code>, or <code>sets/&lt;id&gt;.json</code>), and open Cinnamon again. The files themselves are not in the backups: a removed one is in the Trash, and Undo (⌘Z in the picker) brings it back until Cinnamon quits.</p>
+
+      <h3>Cinnamon says it found problems in the library.</h3>
+      <p>Nothing was lost: a file it couldn't read was left as it is and copied to the Backups folder. A sync conflict copy means two Macs changed the same set at about the same time: the sync app kept one version aside, and Cinnamon uses the other without touching it. <strong>Show Sync Conflict Copies in Finder</strong>, in the menu bar icon's menu, shows the file. If nothing is missing from the set, the file can be deleted.</p>
+
+      <h3>The library looks empty.</h3>
+      <p>The library's folder isn't there, or nothing is in it yet: a drive or share isn't connected, or sync hasn't finished. Cinnamon writes nothing meanwhile and shows the library as soon as it has arrived. If the folder was moved or renamed, choose it again in Settings › Library.</p>
+
+      <h3>The file doesn't arrive in a chat.</h3>
+      <p>Chats limit file sizes, and some take pictures but not videos or sounds. Try dragging the same file in from the Finder: what the app refuses there, it refuses from Cinnamon too.</p>
+
+      <h3>The picker opens when it isn't wanted.</h3>
+      <p>It opens when typing stops after a code symbol and a tab's prefix. Add the app to Settings › Typing › Not in these apps, or turn Pause to Show off there.</p>
+
+      <h3>What does GIF search send, and to whom?</h3>
+      <p>Only while it is on (Settings › GIFs; off by default): the search words, the Mac's region, the safety filter and which GIF was put in, to KLIPY, with the KLIPY key in use. See <a href="/privacy/#cinnamon">the privacy page</a>.</p>
+
+      <h3>What works without a license?</h3>
+      <p>The Inbox, one set and one watched folder, with everything in them, and GIF search, with no time limit. A license opens all twelve tabs. A tab past the free ones shows a padlock; nothing in it is lost, and it opens again with a license. Moving a tab above the other one of its kind makes it the free one.</p>
+
+      <h3>Does Cinnamon need to be online?</h3>
+      <p>No. Codes, the picker and the library work offline. A connection is used to download something dropped from the web, for GIF search, to look for updates once a day and, with a license key, to confirm the license about once a day. A license works for 30 days without a connection; entering or removing a key needs one.</p>
+
+      <h3>How to remove Cinnamon and all its data?</h3>
+      <ol>
+        <li>If a license is on the Mac, use <strong>Remove License</strong> (Settings › License) first, to free its place for another Mac. A KLIPY key of your own: Remove Key in Settings › GIFs.</li>
+        <li>If Open at login is on, turn it off (Settings › General). Quit Cinnamon and move it from Applications to the Trash.</li>
+        <li>Move the library folder (<code>Cinnamon Library</code> in the home folder, unless another was chosen) to the Trash. This removes the library and every file Cinnamon kept. Files it only pointed to stay where they are.</li>
+        <li>In Finder choose Go › Go to Folder… and move these to the Trash: <code>~/Library/Application Support/Cinnamon</code>, <code>~/Library/Caches/com.deposombe.Cinnamon</code> and <code>~/Library/Preferences/com.deposombe.Cinnamon.plist</code>.</li>
+        <li>In System Settings › Privacy &amp; Security, remove Cinnamon from Input Monitoring and from Accessibility.</li>
+      </ol>
+
       <h2 id="licenses">Licenses and refunds</h2>
+      <p>For Rapidfire and Cinnamon alike. Each app has its own license: Rapidfire $20, Cinnamon $15, each one-time and for 3 Macs.</p>
       <ul>
         <li><strong>Lost license key:</strong> it is in the email from Polar and in the <a href="https://polar.sh/deposombe/portal">Polar customer portal</a>, under the email used to pay. Or write to support@deposombe.com from that email.</li>
         <li><strong>New Mac:</strong> one license works on 3 Macs. Remove License on a Mac no longer in use frees its place (that Mac must be online); so does the customer portal, where each Mac is listed under the name Settings › License shows as This Mac. Write to support@deposombe.com if that Mac is gone.</li>
-        <li><strong>After moving to a new Mac with Migration Assistant or a backup, Rapidfire says “No license”:</strong> a license is tied to the Mac it was activated on and does not move with the data. Enter the key again on the new Mac (it takes one of the 3 places), and free the old Mac's place with Remove License there or in the customer portal. The same after a repair that replaced the Mac's logic board.</li>
+        <li><strong>After moving to a new Mac with Migration Assistant or a backup, the app says “No license”:</strong> a license is tied to the Mac it was activated on and does not move with the data. Enter the key again on the new Mac (it takes one of the 3 places), and free the old Mac's place with Remove License there or in the customer portal. The same after a repair that replaced the Mac's logic board.</li>
         <li><strong>“This license is already in use on 3 Macs”:</strong> free a place as above, then enter the key again.</li>
         <li><strong>“License not valid”:</strong> the purchase was refunded, or this Mac was removed in the customer portal. Remove License, then enter the key again.</li>
-        <li><strong>“License not confirmed”, or the menu line “License Server Not Reached”:</strong> the Mac has not reached the license server (<code>api.polar.sh</code>) for 30 days, or for more than three weeks. Usually a firewall or a network filter blocks it: allow Rapidfire to connect to <code>api.polar.sh</code>, then Check Again in Settings › License. Nothing has to be entered again.</li>
-        <li><strong>“License not readable”:</strong> the Keychain did not hand over the license. Rapidfire reads it again by itself; Check Again reads it at once. Nothing has to be entered again, and no place is used up.</li>
-        <li><strong>A palette's hotkey opens Settings › License:</strong> the license on this Mac does not count at the moment; the pane says why.</li>
+        <li><strong>“License not confirmed”, or the menu line “License Server Not Reached”:</strong> the Mac has not reached the license server (<code>api.polar.sh</code>) for 30 days, or for more than three weeks. Usually a firewall or a network filter blocks it: allow the app to connect to <code>api.polar.sh</code>, then Check Again in Settings › License. Nothing has to be entered again.</li>
+        <li><strong>“License not readable”:</strong> the Keychain did not hand over the license. The app reads it again by itself; Check Again reads it at once. Nothing has to be entered again, and no place is used up.</li>
+        <li><strong>In Rapidfire, a palette's hotkey opens Settings › License:</strong> the license on this Mac does not count at the moment; the pane says why.</li>
         <li><strong>A place is taken by a Mac that never got licensed</strong> (the connection dropped while the key was being activated): free it in the customer portal, or write to support@deposombe.com.</li>
-        <li><strong>Who sells the license:</strong> Polar (Polar Software, Inc.), the reseller and merchant of record. Polar takes the payment, sends the license key by email at once, and handles tax, receipts and invoices. Deposombe makes Rapidfire and answers questions about it.</li>
+        <li><strong>Who sells the license:</strong> Polar (Polar Software, Inc.), the reseller and merchant of record. Polar takes the payment, sends the license key by email at once, and handles tax, receipts and invoices. Deposombe makes the apps and answers questions about them.</li>
         <li><strong>Refunds:</strong> write to support@deposombe.com from the email used to pay, within 14 days of the purchase. No reason needed. Refunds are paid by Polar to the original payment method.</li>
         <li><strong>Invoices:</strong> Polar sends the receipt and issues an invoice with company details from the customer portal.</li>
       </ul>
 
       <h2 id="press">Press and reviews</h2>
-      <p>Free licenses are available for reviewers and press. Write to support@deposombe.com with a link to where the review will appear.</p>
+      <p>Free licenses for Rapidfire and Cinnamon are available for reviewers and press. Write to support@deposombe.com with a link to where the review will appear.</p>
     </div>
   </main>
 

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinnamon — your files, one short code away on the Mac</title>
+  <meta name="description" content="Cinnamon puts your own GIFs, videos, sounds and files where you're typing: type a short code in any Mac app and the file lands there. For macOS 15 or later.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Cinnamon — your files, one short code away on the Mac">
+  <meta property="og:description" content="Cinnamon puts your own GIFs, videos, sounds and files where you're typing: type a short code in any Mac app and the file lands there. For macOS 15 or later.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Cinnamon",
+      "description": "Your own GIFs and files, one short code away.",
+      "operatingSystem": "macOS 15 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://deposombe.com/cinnamon/",
+      "softwareVersion": "1.0",
+      "datePublished": "2026-12-01",
+      "downloadUrl": "https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0/Cinnamon-1.0.dmg",
+      "offers": { "@type": "Offer", "price": "15.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR" },
+      "publisher": { "@type": "Organization", "name": "Deposombe", "url": "https://deposombe.com/" }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/copy.js" defer></script>
+  <link rel="stylesheet" href="/style.css?v=2">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/#apps">Apps</a> › Cinnamon · Released</p>
+    <h1>Cinnamon</h1>
+    <p class="intro">Your own GIFs and files, one short code away.</p>
+    <p class="facts">Version 1.0, released 1 December 2026. Free to download; a license is $15, one-time, for 3 Macs.</p>
+    <div class="get">
+      <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0/Cinnamon-1.0.dmg">Download for Mac</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">Buy a license · $15</a></p>
+      <div class="brew">
+        <code>brew trust --cask deposombe/tap/cinnamon<br>brew install --cask deposombe/tap/cinnamon</code>
+        <button class="copy" type="button" aria-label="Copy the Homebrew commands" data-copy="brew trust --cask deposombe/tap/cinnamon&#10;brew install --cask deposombe/tap/cinnamon">Copy</button>
+      </div>
+      <p class="get-note">Free to download, or installed with Homebrew. A license opens all twelve tabs.</p>
+    </div>
+
+    <div class="doc">
+      <p>Type a short code like <code>;c1;</code> in any app. Cinnamon erases the code and puts your file in its place, as if you had dragged it in: a GIF in a chat, a video in an email, a sound, a picture, any file.</p>
+      <p class="links"><a href="/cinnamon/docs/">Read the documentation</a></p>
+
+      <h2 id="codes">Codes you don't have to remember</h2>
+      <ul>
+        <li>A set's letter and a number: <code>;c1;</code> is the first item in the set whose letter is c.</li>
+        <li>A word of your own for one item: <code>;laugh;</code> always puts in the same file.</li>
+        <li>Stop after the letter, and the picker opens on that set with every code shown. Keep typing, or use the arrows.</li>
+      </ul>
+
+      <h2 id="collect">Collect by dragging</h2>
+      <ul>
+        <li>Drag a GIF from a website, a video from a chat or a file from the Finder onto Cinnamon's icon in the menu bar. It has a code at once.</li>
+        <li>Cinnamon keeps the real, moving file, not a still picture of it, so it still works when the site removes it.</li>
+        <li>Watch a folder, and its newest files have codes too: <code>;d1;</code> can be your newest download.</li>
+      </ul>
+
+      <h2 id="picker">A picker that stays out of the way</h2>
+      <ul>
+        <li>Sets and watched folders down the left, the open one's items in a grid, GIFs moving.</li>
+        <li>It never takes the app you're typing in away from you: what you pick goes into that app.</li>
+        <li>Everything in it can be done from the keyboard.</li>
+      </ul>
+
+      <h2 id="gif-search">GIF search</h2>
+      <p>Type <code>;;</code> and a few words, and a GIF you've never saved goes in as a link. Off until you turn it on. Powered by KLIPY; this version needs a free KLIPY key of your own, entered in Settings.</p>
+
+      <h2 id="library">Your library is a folder</h2>
+      <ul>
+        <li>An ordinary folder of your files, with readable names. Put it in iCloud Drive, Dropbox, Syncthing or on a drive, and choose it on each of your Macs.</li>
+        <li>Cinnamon never writes over a change another Mac made, keeps daily backups, and every change can be undone.</li>
+      </ul>
+
+      <h2 id="mac">What stays on the Mac</h2>
+      <ul>
+        <li>What you type is never recorded or sent anywhere. Cinnamon looks only for your codes.</li>
+        <li>No account, no analytics, no advertising.</li>
+        <li>VoiceOver, Voice Control and keyboard-only use are supported.</li>
+      </ul>
+
+      <h2 id="download">Download</h2>
+      <p><a href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0/Cinnamon-1.0.dmg">Cinnamon 1.0</a> is a disk image of 5.1 MB. Open it and drag Cinnamon to the Applications folder. Cinnamon updates itself from then on.</p>
+      <p>With <a href="https://brew.sh">Homebrew</a>, the two lines at the top of this page do the same. Homebrew 7 and later install a cask from outside Homebrew's own collection only after it has been trusted; that is the first line. Older versions need only the second.</p>
+      <p>The download is free and works without a license: your Inbox, one set of your own and one watched folder, with no time limit.</p>
+
+      <h2 id="price">Price</h2>
+      <p><strong>$15, one-time.</strong> One license works on 3 Macs.</p>
+      <p>Cinnamon is free with your Inbox, one set of your own and one watched folder, with no time limit. A license opens all twelve tabs. What needs a license shows a padlock.</p>
+      <p><a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">Buy a license · $15</a></p>
+      <p>The license key is sent by email as soon as the payment is made, and is also in <a href="https://polar.sh/deposombe/portal">Polar's customer portal</a>. It is entered in Settings › License. Cinnamon itself can be downloaded now, before or after buying.</p>
+      <p>Licenses are sold by <a href="https://polar.sh">Polar</a> (Polar Software, Inc.), the reseller and merchant of record: Polar is the seller, takes the payment and handles tax and invoices. It is a single payment; nothing renews.</p>
+      <p>Refunds within 14 days of the purchase, no reason needed: write to <a href="mailto:support@deposombe.com">support@deposombe.com</a>. Refunds are paid by Polar to the original payment method.</p>
+
+      <h2 id="requirements">Requirements</h2>
+      <p>macOS 15 Sequoia or later, on a Mac with Apple silicon. The app is universal and includes an Intel build.</p>
+
+      <h2 id="changes">Changes</h2>
+      <p><strong>1.0</strong>, 1 December 2026. The first release.</p>
+
+      <h2 id="more">More</h2>
+      <p class="links"><a href="/cinnamon/docs/">Documentation</a> <a href="/cinnamon/docs/keys/">Keyboard shortcuts</a> <a href="/privacy/#cinnamon">Privacy</a> <a href="/support/#cinnamon">Support</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

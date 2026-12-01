@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility — Cinnamon Help</title>
+  <meta name="description" content="Cinnamon works with VoiceOver, Voice Control, Full Keyboard Access and the display settings in System Settings › Accessibility.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/accessibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Accessibility — Cinnamon Help">
+  <meta property="og:description" content="Cinnamon works with VoiceOver, Voice Control, Full Keyboard Access and the display settings in System Settings › Accessibility.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/accessibility/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Accessibility</h1>
+    <p class="intro">Cinnamon works with VoiceOver, Voice Control, Full Keyboard Access and the display settings in System Settings › Accessibility.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#voiceover">VoiceOver</a>
+        <a href="#voice-control">Voice Control</a>
+        <a href="#display-settings">Display settings</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="voiceover">VoiceOver</h2>
+      <ul>
+        <li>Every tab says its name, prefix and how many items it holds; every item its name, code and kind.</li>
+        <li>A tab that is locked without a license says so. When a typed code belongs to a locked tab, the note that appears is spoken too.</li>
+        <li>When the picker opens on a pause, VoiceOver says which tab it's on. The focus stays in the app you're typing in.</li>
+        <li>VoiceOver says each item as the arrow keys, Home, End, Page Up or Page Down reach it, however the picker was opened.</li>
+        <li>What's wrong with something you typed (a prefix that's taken, a shortcut another app uses) is said when it appears, as well as shown.</li>
+        <li>Everything in an item's or a tab's menu is also a VoiceOver action.</li>
+        <li>In GIF search, every GIF says its title and its number among the results, and VoiceOver says how many GIFs a search found. Insert and Copy Link are VoiceOver actions.</li>
+        <li>The menu bar icon has an action to show its menu.</li>
+      </ul>
+
+      <h2 id="voice-control">Voice Control</h2>
+      <p>Say the name or the prefix of a tab, or the name or code of an item: &quot;Click Reactions&quot;, &quot;Click c&quot;. In GIF search, say a GIF's number or its title: &quot;Click 12&quot;.</p>
+
+      <h2 id="display-settings">Display settings</h2>
+      <ul>
+        <li>Reduce Motion: GIFs and covers stand still, and nothing slides.</li>
+        <li>Low Power Mode (System Settings › Battery), or a Mac that is running hot: GIFs and covers stand still too, to save energy, and move again afterwards. A mark at the bottom of the picker shows the cause (a battery, a thermometer, or Wi-Fi for Low Data Mode); press it, or point at it, to read why.</li>
+        <li>Increase Contrast and Reduce Transparency are followed, in light and dark.</li>
+        <li>Settings › Picker › Look: Balanced and Studio keep every text in the picker at a contrast of 4.5:1 or more, whatever is behind it. Standard, the Mac's own see-through material, can't promise that over a very bright or very dark window.</li>
+        <li>Badges say what they mean with a symbol and a spoken name, never by color alone.</li>
+      </ul>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/keys/">Keyboard Shortcuts</a>: Everything in the picker can be done from the keyboard. Press ? in the picker for this list.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/license/" rel="prev">← License</a>
+        <a href="/cinnamon/docs/troubleshooting/" rel="next">Troubleshooting →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

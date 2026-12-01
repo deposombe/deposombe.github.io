@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collecting — Cinnamon Help</title>
+  <meta name="description" content="Drag anything onto Cinnamon&#x27;s icon in the menu bar to keep it.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/collecting/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Collecting — Cinnamon Help">
+  <meta property="og:description" content="Drag anything onto Cinnamon&#x27;s icon in the menu bar to keep it.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/collecting/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Collecting</h1>
+    <p class="intro">Drag anything onto Cinnamon's icon in the menu bar to keep it. Cinnamon saves the real file, not a still picture of it, and gives it a code at once.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#dropping-on-the-icon">Dropping on the icon</a>
+        <a href="#what-is-kept">What is kept</a>
+        <a href="#folders">Folders</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="dropping-on-the-icon">Dropping on the icon</h2>
+      <ol>
+        <li>Start dragging a GIF on a website, a video or picture in a chat, or a file in the Finder.</li>
+        <li>A zone appears under Cinnamon's icon in the menu bar. Drop on it: what you dropped goes to the top of your Inbox, and the zone says what it added.</li>
+      </ol>
+      <p>To put it straight into a set, hold it over the zone for a moment, or press your picker shortcut while dragging. The picker opens; drop on a tab.</p>
+      <p class="note">Copying a link or a file and pressing ⌘V in the picker adds it to the Inbox too.</p>
+      <p class="note">If a download fails because you're offline or the site is having trouble, Cinnamon keeps the link and tries again by itself when the connection is back. Download a Copy in the item's menu asks at once. In Low Data Mode, nothing over 10 MB is downloaded until you're on another network.</p>
+
+      <h2 id="what-is-kept">What is kept</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>GIFs and pictures from websites</strong></td><td>Cinnamon downloads the real, moving file from the site and keeps a copy in your library, so it still works if the site removes it. Sites that send only a still picture are refused, and Cinnamon says why.</td></tr>
+            <tr><td><strong>Files from the Finder</strong></td><td>Cinnamon remembers where the file is; nothing is copied. Moving or deleting the file breaks the link.</td></tr>
+            <tr><td><strong>Video pages (YouTube and others)</strong></td><td>Kept as links, with a preview picture. Sending one sends the link.</td></tr>
+            <tr><td><strong>Uploads in Discord</strong></td><td>Their links stop working after about a day, so Cinnamon keeps a copy on this Mac at once. A timer on the item shows it isn't in your library yet: click the timer, or press ⌘K, to keep it in your library.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="folders">Folders</h2>
+      <p>Drop a folder from the Finder on the icon or on the picker to watch it: the picker asks for its name and prefix first.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/sets-and-folders/">Sets and Watched Folders</a>: Your library has up to 12 tabs: the Inbox, sets you make and fill, and folders on your Mac that Cinnamon watches.</li>
+        <li><a href="/cinnamon/docs/library/">Your Library and Sync</a>: Your library is an ordinary folder, Cinnamon Library in your home folder unless you choose another. Put it in any sync tool and it works on your other Macs too.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/pause/" rel="prev">← Pause to Show</a>
+        <a href="/cinnamon/docs/gif-search/" rel="next">GIF Search →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

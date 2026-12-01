@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Deposombe</title>
-  <meta name="description" content="How deposombe.com, email to Deposombe and the app Rapidfire handle personal data: who is responsible, where data goes, and your rights.">
+  <meta name="description" content="How deposombe.com, email to Deposombe and the apps Rapidfire and Cinnamon handle personal data: who is responsible, where data goes, your rights.">
   <link rel="canonical" href="https://deposombe.com/privacy/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Deposombe">
   <meta property="og:title" content="Privacy Policy — Deposombe">
-  <meta property="og:description" content="How deposombe.com, email to Deposombe and the app Rapidfire handle personal data: who is responsible, where data goes, and your rights.">
+  <meta property="og:description" content="How deposombe.com, email to Deposombe and the apps Rapidfire and Cinnamon handle personal data: who is responsible, where data goes, your rights.">
   <meta property="og:url" content="https://deposombe.com/privacy/">
   <meta property="og:image" content="https://deposombe.com/og.png">
   <meta property="og:image:width" content="1200">
@@ -48,8 +48,8 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe and in Rapidfire.</p>
-    <p class="updated">Last updated 23 November 2026</p>
+    <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe, in Rapidfire and in Cinnamon.</p>
+    <p class="updated">Last updated 1 December 2026</p>
 
     <div class="doc">
       <ul class="summary">
@@ -57,6 +57,7 @@
         <li>Personal data is never sold or used for advertising.</li>
         <li>Deposombe sees only what you send by email and, after a purchase, what Polar shares about it.</li>
         <li>Rapidfire keeps its data on the Mac. It has no account and no analytics. A crash report leaves the Mac only as an email you send yourself.</li>
+        <li>Cinnamon keeps its data on the Mac. It has no account and no analytics. What you type is never recorded or sent anywhere.</li>
       </ul>
 
       <nav class="toc" aria-label="On this page">
@@ -64,6 +65,7 @@
         <a href="#website">This website</a>
         <a href="#email">Email</a>
         <a href="#rapidfire">Rapidfire</a>
+        <a href="#cinnamon">Cinnamon</a>
         <a href="#purchases">Purchases</a>
         <a href="#recipients">Recipients and transfers</a>
         <a href="#security">Security</a>
@@ -145,8 +147,88 @@
         <li>Deposombe has no access to the hosts' logs and keeps no record of update checks. Legal basis: legitimate interests in delivering updates and security fixes (Art. 6(1)(f) GDPR).</li>
       </ul>
 
+      <h2 id="cinnamon">Cinnamon</h2>
+      <p>What Cinnamon 1.0 and later do.</p>
+
+      <h3>What stays on the Mac</h3>
+      <ul>
+        <li>The library is an ordinary folder, <code>Cinnamon Library</code> in the home folder unless you choose another: the files Cinnamon kept, and its own records in <code>_Cinnamon</code> inside.</li>
+        <li>On the Mac only, never in the library folder: a daily copy of those records for 30 days, copies of files whose links expire until they are kept, preview pictures, and settings.</li>
+        <li>Cinnamon has no account and no server of its own. None of this is sent to Deposombe.</li>
+        <li>No analytics and no advertising. Cinnamon shares no data with third parties, except what GIF search sends to KLIPY while it is on (below).</li>
+        <li>Cinnamon sends nothing after a crash, and has no crash or problem reports.</li>
+      </ul>
+
+      <h3>Typing</h3>
+      <ul>
+        <li>To notice a code, Cinnamon reads the keys typed in every app (Input Monitoring in macOS). To put the file in, it erases the code and pastes (Accessibility in macOS).</li>
+        <li>Each key is checked against the codes in the library as it is typed, and then forgotten. What is typed is never recorded, kept or sent anywhere. Only the count of keys pressed is held, in memory, to tell whether you typed again after a code.</li>
+        <li>While a password field has the keyboard, macOS hides typing from every app, Cinnamon included.</li>
+        <li>Paused (from the menu or with the pause shortcut), Cinnamon looks at no keys at all.</li>
+        <li>While a Chinese, Japanese or Korean input method is composing, Cinnamon matches no keys, unless you turn that check off. It learns from macOS which input source is selected; it never reads what is being composed.</li>
+        <li>Pause to Show never opens the picker in the apps listed in Settings › Typing: by default terminals, code editors, password managers, remote screens and virtual machines.</li>
+      </ul>
+
+      <h3>The clipboard</h3>
+      <ul>
+        <li>Cinnamon pastes for you, so for a moment the file or link is on the clipboard. What was there before is put back about a second and a half later, unless you copied something else meanwhile.</li>
+        <li>What Cinnamon puts there is marked as passing, so clipboard managers that follow that convention don't keep it.</li>
+        <li>The clipboard's contents are held in memory for that moment only: never written to disk, never sent.</li>
+      </ul>
+
+      <h3>When Cinnamon uses the network</h3>
+      <ul>
+        <li><strong>Links that are dropped or kept.</strong> A link dropped from a website or a chat is downloaded from where it came from, so a copy can be kept in the library and a preview shown. Only over HTTPS, also after a redirect; no cookies are sent or kept; never to an address on the Mac itself or the local network; nothing larger than 100 MB. The request carries what every web request does: the IP address and the app's name and version.</li>
+        <li><strong>Preview pictures.</strong> For a link that isn't downloaded, such as a video page, Cinnamon fetches its preview picture the same way: for YouTube from YouTube's thumbnail address, otherwise the picture the page showed when it was dragged.</li>
+        <li><strong>A download that failed</strong> for want of a connection is tried again when the connection is back. Which copies are still owed is noted on the Mac only.</li>
+        <li>With GIF search off, no license key and nothing dropped, the daily update check (below) is the only connection Cinnamon makes.</li>
+      </ul>
+
+      <h3>GIF search</h3>
+      <ul>
+        <li>Off until it is turned on in Settings › GIFs. While it is on, Cinnamon asks KLIPY (Kikliko, Inc., USA; <code>api.klipy.com</code>) for GIFs and sends: the search words; the Mac's region, so results suit it; the safety filter chosen; and which GIF was put in, with the words it was found with. Copying a GIF's link isn't reported.</li>
+        <li>Each request carries a KLIPY key. Cinnamon 1.0 has none of its own: GIF search works with a free KLIPY key of your own, entered in Settings › GIFs. KLIPY can tie the searches made with it to your KLIPY account; what KLIPY does with them is between you and KLIPY, under <a href="https://klipy.com/support/api-terms">KLIPY's terms</a>.</li>
+        <li>Your key is kept in the Mac's Keychain, never in the library folder, settings, logs or backups. Entering it sends one request to KLIPY to check that it is accepted. Remove Key deletes it.</li>
+        <li>Nothing else goes to KLIPY from Cinnamon: no account, no name, and no ID of Cinnamon's own that ties searches together.</li>
+        <li>The GIFs' pictures load straight from KLIPY. Some are kept in a cache on the Mac for up to a day, 64 MB at most. The results of the last few searches are held in memory for up to ten minutes, so the same words aren't sent twice.</li>
+        <li>A GIF from search goes in as a link; nothing is saved to the library. Cinnamon is independent and isn't made or endorsed by KLIPY.</li>
+      </ul>
+
+      <h3>Sync</h3>
+      <ul>
+        <li>Cinnamon has no sync of its own. The library folder can be put in any sync tool (iCloud Drive, Dropbox, Syncthing, a shared drive); what travels, and where, is between you and that tool. Deposombe cannot see it.</li>
+        <li>Backups, held copies, previews and settings are not in the library folder and are never synced by it.</li>
+      </ul>
+
+      <h3>Watched folders and permissions</h3>
+      <ul>
+        <li>No folder is watched until you choose one. A watched folder is only read: Cinnamon lists its newest 80 files, shows previews of them and pastes the one asked for. It never changes, moves or uploads anything in it.</li>
+        <li>Permissions Cinnamon asks for: Input Monitoring, to see the codes typed; Accessibility, to erase the code and paste the file; Files and Folders, only for a watched folder that macOS protects (Downloads, Desktop, Documents); Login Items, only when Open at login is turned on.</li>
+        <li>Cinnamon writes only to the log macOS keeps on the Mac. The log never holds what was typed, search words, links or keys, and the names of your files and folders are marked private, so macOS doesn't keep them.</li>
+      </ul>
+
+      <h3>License</h3>
+      <ul>
+        <li>Without a license key, nothing is sent to Polar.</li>
+        <li>When a license key is entered, Cinnamon sends it to Polar (Polar Software, Inc., USA) to activate it, together with a name for that Mac made of the word “Mac” and eight random characters (never the Mac's own name), and Cinnamon's identifiers at Polar. About once a day while it runs, it asks Polar whether the key still holds, sending the key, the ID Polar gave that Mac's activation, and the same identifiers. Nothing about the library, files or typing is sent.</li>
+        <li>Like every web request, these carry the IP address.</li>
+        <li>The key, the activation's ID, the Mac's random name and the date of the last confirmation are stored in the Mac's Keychain. A confirmation counts for 30 days without a connection.</li>
+        <li>The stored license is tied to the Mac it was activated on: Cinnamon keeps a check value with it, computed on the Mac from the stored license and the Mac's hardware identifier. The identifier itself is not stored and is never sent anywhere.</li>
+        <li>Remove License deactivates that Mac at Polar and deletes the key from the Keychain.</li>
+        <li>Kept by Polar with the license: the key, each Mac's random name and the time of activation. Legal basis: the contract (Art. 6(1)(b) GDPR).</li>
+        <li>The Buy button in Settings › License opens Cinnamon's page on this site with <code>?ref=settings</code> in the address, which says only that the visitor came from the app's Settings.</li>
+      </ul>
+
+      <h3>Updates</h3>
+      <ul>
+        <li>Once a day Cinnamon asks deposombe.com whether a newer version exists, and downloads an update from GitHub when you confirm it, or by itself if you turned that on. The daily check is on by default and can be turned off in Settings › General; Check for Updates… asks at once.</li>
+        <li>These requests carry the app's name and version and the updater's own version and, like every web request, the IP address. Nothing about the Mac or the library is sent.</li>
+        <li>Updates are signed; a download that does not carry Deposombe's signature is not installed.</li>
+        <li>Deposombe has no access to the hosts' logs and keeps no record of update checks. Legal basis: legitimate interests in delivering updates and security fixes (Art. 6(1)(f) GDPR).</li>
+      </ul>
+
       <h2 id="purchases">Purchases</h2>
-      <p>Rapidfire is sold by Polar (Polar Software, Inc., USA), the merchant of record. Polar collects payment details, billing address and email, handles tax and invoices, and is responsible for that data under the <a href="https://polar.sh/legal/privacy-policy">Polar privacy policy</a>. Deposombe never sees card details.</p>
+      <p>Rapidfire and Cinnamon are sold by Polar (Polar Software, Inc., USA), the reseller and merchant of record. Polar collects payment details, billing address and email, handles tax and invoices, and is responsible for that data under the <a href="https://polar.sh/legal/privacy-policy">Polar privacy policy</a>. Deposombe never sees card details.</p>
       <p>Polar shares with Deposombe: name and email if given, country, what was bought, and the license key with its activations. Deposombe uses them to deliver and restore a license, answer support and handle refunds. Legal basis: the contract (Art. 6(1)(b) GDPR).</p>
       <p>Retention: kept while the license exists, so a lost key can be restored. Polar keeps its own records for as long as tax law requires.</p>
 
@@ -159,19 +241,21 @@
             <tr><td>Porkbun, LLC</td><td>Domain and email forwarding</td><td>USA</td></tr>
             <tr><td>Google Ireland Limited / Google LLC (Gmail)</td><td>Storing support email</td><td>Ireland / USA</td></tr>
             <tr><td>Polar Software, Inc.</td><td>Sales, payments, license keys</td><td>USA</td></tr>
-            <tr><td>Apple</td><td>iCloud sync in your own account</td><td>Ireland / USA</td></tr>
+            <tr><td>Apple</td><td>Rapidfire's iCloud sync in your own account</td><td>Ireland / USA</td></tr>
+            <tr><td>Kikliko, Inc. (KLIPY)</td><td>Cinnamon's GIF search, only while it is on</td><td>USA</td></tr>
+            <tr><td>The site a link dropped on Cinnamon points to</td><td>Downloading that file or its preview</td><td>Wherever that site is</td></tr>
           </tbody>
         </table>
       </div>
-      <p>There are no other recipients. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies.</p>
+      <p>There are no other recipients. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies. The same holds for KLIPY: GIF searches go from Cinnamon on your Mac straight to KLIPY, with your own KLIPY key, under KLIPY's terms and privacy policy.</p>
 
       <h2 id="security">Security</h2>
-      <p>Every connection Rapidfire makes is encrypted (HTTPS). The license key and the AI assistants' token are kept in the Mac's Keychain.</p>
+      <p>Every connection Rapidfire and Cinnamon make is encrypted (HTTPS). License keys, Rapidfire's token for AI assistants and a KLIPY key entered in Cinnamon are kept in the Mac's Keychain. Cinnamon checks what it downloads by its first bytes before keeping it: a web page sent in place of a GIF is never saved as one.</p>
 
       <h2 id="rights">Your rights</h2>
       <p>Under the GDPR you have the right of access to your data (Art. 15), to rectification (Art. 16), to erasure (Art. 17) and to restriction of processing (Art. 18), and the right to object to processing based on legitimate interests (Art. 21). Write to <a href="mailto:support@deposombe.com">support@deposombe.com</a>. You'll get an answer within one month.</p>
       <p>You also have the right to lodge a complaint with the supervisory authority in Poland, the President of the Personal Data Protection Office (<span lang="pl">Prezes Urzędu Ochrony Danych Osobowych</span>, UODO), <span lang="pl">ul. Stawki 2, 00-193 Warszawa</span>, <a href="https://uodo.gov.pl">uodo.gov.pl</a>.</p>
-      <p>There is no automated decision-making or profiling. Neither this site nor Rapidfire is directed at children.</p>
+      <p>There is no automated decision-making or profiling. This site, Rapidfire and Cinnamon are not directed at children.</p>
 
       <h2 id="changes">Changes to this policy</h2>
       <p>The date at the top changes with every update. Every earlier version of this page is public in the <a href="https://github.com/deposombe/deposombe.github.io/commits/main/privacy/index.html">site's history on GitHub</a>.</p>

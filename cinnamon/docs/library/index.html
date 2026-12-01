@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Library and Sync — Cinnamon Help</title>
+  <meta name="description" content="Your library is an ordinary folder, Cinnamon Library in your home folder unless you choose another.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/library/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Your Library and Sync — Cinnamon Help">
+  <meta property="og:description" content="Your library is an ordinary folder, Cinnamon Library in your home folder unless you choose another.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/library/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
+    <h1>Your Library and Sync</h1>
+    <p class="intro">Your library is an ordinary folder, Cinnamon Library in your home folder unless you choose another. Put it in any sync tool and it works on your other Macs too.</p>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#choosing-the-folder">Choosing the folder</a>
+        <a href="#what-s-in-the-folder">What's in the folder</a>
+        <a href="#using-it-on-several-macs">Using it on several Macs</a>
+        <a href="#files-kept-only-online">Files kept only online</a>
+        <a href="#backups">Backups</a>
+      </nav>
+
+      <h2 id="choosing-the-folder">Choosing the folder</h2>
+      <p>Settings › Library shows where the library is. Choose… picks another folder: one that has a library is opened; one without asks whether to copy your library there or start a new one. A folder with other things in it, like the Dropbox folder itself, gets a Cinnamon Library folder inside it.</p>
+      <ul>
+        <li>Nothing is ever moved or deleted: the library you leave stays where it was. Choose it again to go back.</li>
+        <li>A copy is checked file by file, and Cinnamon uses it only once it's complete. Cancel, or a failure, removes what was copied.</li>
+        <li>On another Mac, choose the synced folder there too. Each Mac remembers its own choice.</li>
+        <li>If you moved or renamed the folder in the Finder, choose it again in its new place. The menu bar icon's menu offers Choose Library Folder… while it's missing.</li>
+      </ul>
+
+      <h2 id="what-s-in-the-folder">What's in the folder</h2>
+      <p>The files Cinnamon keeps for you sit side by side, with readable names, because people you send them to see those names. Cinnamon's own records are in the _Cinnamon folder inside: one small file for each set and one for the list of tabs.</p>
+      <p class="note">Leave _Cinnamon as it is. Its files are rewritten whole, never in part, so a sync tool always carries a complete copy.</p>
+
+      <h2 id="using-it-on-several-macs">Using it on several Macs</h2>
+      <p>Syncthing, Dropbox, iCloud Drive or a shared drive: any of them works. Cinnamon never writes over a change another Mac made: before every change, it reads the library again and adds yours on top.</p>
+      <ul>
+        <li>Two Macs changing the same set at the same moment can make a conflict copy. Your sync app keeps one version aside as a separate file; Cinnamon uses the other, never changes or removes the one kept aside, and tells you when it opens. The menu bar icon's menu then has Show Sync Conflict Copies in Finder. Nothing is lost: what the other Mac added is in that file.</li>
+        <li>Files Cinnamon kept for you travel with the library. A file it only points to (one dropped from the Finder) stays on the Mac it came from, so another Mac can't put it in.</li>
+        <li>If the library's folder is missing (a drive not connected, a sync not finished), Cinnamon changes nothing and opens it as soon as it's back.</li>
+      </ul>
+
+      <h2 id="files-kept-only-online">Files kept only online</h2>
+      <p>iCloud Drive (with Optimize Mac Storage), Dropbox, OneDrive and Google Drive can keep files only online to save space. Cinnamon is ready for that:</p>
+      <ul>
+        <li>A code downloads its file before putting it in. It waits up to 5 seconds, while the menu bar icon shows a cloud; if that's not enough, nothing is erased, and typing the code again in a moment works.</li>
+        <li>The picker downloads small files (up to 10 MB) to show them, never in Low Data Mode. Bigger ones show a cloud until you preview them with Space or put them in.</li>
+        <li>If Cinnamon's own records are only online, it downloads them first and changes nothing until they're here.</li>
+      </ul>
+      <p class="note">To keep the whole library on this Mac, Control-click its folder in the Finder: Keep Downloaded (iCloud Drive), Make Available Offline (Dropbox), Always Keep on This Device (OneDrive), or available offline (Google Drive).</p>
+
+      <h2 id="backups">Backups</h2>
+      <p>Every day, before the first change, Cinnamon copies its records to a folder on this Mac, never into the synced folder: Library › Application Support › Cinnamon › Backups in your home folder. Copies are kept 30 days. So is any version another app changed, before Cinnamon writes over it.</p>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/keys/" rel="prev">← Keyboard Shortcuts</a>
+        <a href="/cinnamon/docs/settings/" rel="next">Settings →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
