@@ -6,6 +6,18 @@
     <description>Updates of Cinnamon.</description>
     <language>en</language>
     <item>
+        <title>Cinnamon 1.0.1</title>
+        <sparkle:version>2</sparkle:version>
+        <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+        <pubDate>Tue, 01 Dec 2026 20:17:06 +0000</pubDate>
+        <description><![CDATA[<ul>
+    <li>Fixed Cinnamon quitting as it opened on some Macs, when its Welcome window came up. If it happened to you, this version opens normally, with your library and settings as you left them.</li>
+    <li>Help and the Welcome window now say what to do when Cinnamon isn't in the Input Monitoring list in System Settings.</li>
+    </ul>]]></description>
+        <enclosure url="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.1/Cinnamon-1.0.1.dmg" sparkle:edSignature="iWT8ZAPaMyu076vGcSXGQJPgKf47AQEa6GOSWaYM1xmtZC52UBXTbFrHVmhk2wZGVEwZO9JEUTiNaIp4a3vGCg==" length="5151389" type="application/octet-stream" />
+    </item>
+    <item>
         <title>Cinnamon 1.0</title>
         <sparkle:version>1</sparkle:version>
         <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
