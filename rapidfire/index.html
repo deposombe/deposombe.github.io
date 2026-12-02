@@ -16,10 +16,10 @@
   <meta property="og:title" content="Rapidfire — a keyboard launcher for the Mac">
   <meta property="og:description" content="Rapidfire is an AI-first, MCP-ready keyboard launcher for the Mac. It shows every link, app and file with the keys that open it. For macOS 15 or later.">
   <meta property="og:url" content="https://deposombe.com/rapidfire/">
-  <meta property="og:image" content="https://deposombe.com/og.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta property="og:image" content="https://deposombe.com/rapidfire/hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Rapidfire: your apps, sites and files, two letters away. Beside it, the overlay lists triggers with the letter to type marked in each name.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@deposombe">
   <script type="application/ld+json">
@@ -43,7 +43,9 @@
   <script src="/bats.js" defer></script>
   <script src="/shots.js" defer></script>
   <script src="/copy.js" defer></script>
-  <link rel="stylesheet" href="/style.css?v=2">
+  <script src="/film.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <link rel="stylesheet" href="/style.css?v=3">
   <script>
     try {
       const saved = localStorage.getItem("theme");
@@ -60,6 +62,7 @@
       <a href="https://x.com/deposombe">X</a>
       <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
       <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
       <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
     </nav>
   </header>
@@ -78,7 +81,19 @@
       <p class="get-note">Free to download, or installed with Homebrew. A license adds more palettes.</p>
     </div>
 
+    <figure class="film" data-autoplay>
+      <div class="film-frame">
+        <video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+        <button class="film-toggle" type="button" aria-label="Pause the film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+      </div>
+      <figcaption>Without sound: Mail, a calendar, a budget and a chat, opened with two letters each, then a link dragged in from a browser. <a href="#tour">Watch the full tour (4:22)</a></figcaption>
+    </figure>
+
     <div class="doc">
+      <p>Press a hotkey. Rapidfire shows the links, apps, files and Shortcuts kept in it and marks, in each name, the letters that tell it apart. Type them, and it opens. There is no Return to press and no name to recall.</p>
+      <p>Rapidfire is AI-first and MCP-ready, so you can make it exactly as you want it. Connect an AI assistant and ask it, in plain words, to build palettes, shorten names or move triggers. Every change it makes is listed and can be reverted. Rapidfire contains no AI of its own and generates nothing: the assistant is a program of your choice on your Mac, and connects to Rapidfire there.</p>
+      <p class="links"><a href="/rapidfire/docs/">Read the documentation</a></p>
+
       <div class="shots">
         <div class="shots-strip" tabindex="0" role="group" aria-label="Rapidfire screenshots">
         <figure>
@@ -92,9 +107,6 @@
         </div>
         <p class="shots-dots"><button type="button" aria-pressed="true" aria-label="Screenshot 1: the overlay"></button><button type="button" aria-pressed="false" aria-label="Screenshot 2: the drop zone"></button></p>
       </div>
-      <p>Press a hotkey. Rapidfire shows the links, apps, files and Shortcuts kept in it and marks, in each name, the letters that tell it apart. Type them, and it opens. There is no Return to press and no name to recall.</p>
-      <p>Rapidfire is AI-first and MCP-ready, so you can make it exactly as you want it. Connect an AI assistant and ask it, in plain words, to build palettes, shorten names or move triggers. Every change it makes is listed and can be reverted. Rapidfire contains no AI of its own and generates nothing: the assistant is a program of your choice on your Mac, and connects to Rapidfire there.</p>
-      <p class="links"><a href="/rapidfire/docs/">Read the documentation</a></p>
 
       <h2 id="keys">Keys without setup</h2>
       <ul>
@@ -136,6 +148,15 @@
         <li>An AI assistant can read and edit the library through Rapidfire's MCP server; every change it makes is listed and can be reverted.</li>
         <li>VoiceOver, Voice Control, Switch Control and keyboard-only use are supported.</li>
       </ul>
+
+      <h2 id="tour">The full tour</h2>
+      <p>Four minutes and 22 seconds in the real app, without sound, in ten chapters: from opening an app with two letters to folders and Show All.</p>
+      <figure class="film">
+        <div class="film-frame">
+          <video src="/rapidfire/tour.mp4" poster="/rapidfire/tour.jpg" width="1920" height="1080" controls playsinline preload="none"></video>
+        </div>
+      </figure>
+      <p class="links"><a href="/rapidfire/tour/">The tour with its chapters</a> <a href="https://www.youtube.com/watch?v=hN4kdBPKvN4">Also on YouTube</a></p>
 
       <h2 id="download">Download</h2>
       <p><a href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Rapidfire 1.1.0</a> is a disk image of 8.1 MB. Open it and drag Rapidfire to the Applications folder. Rapidfire updates itself from then on.</p>

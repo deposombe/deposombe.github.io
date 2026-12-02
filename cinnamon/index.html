@@ -16,10 +16,10 @@
   <meta property="og:title" content="Cinnamon — your files, one short code away on the Mac">
   <meta property="og:description" content="Cinnamon puts your own GIFs, videos, sounds and files where you're typing: type a short code in any Mac app and the file lands there. For macOS 15 or later.">
   <meta property="og:url" content="https://deposombe.com/cinnamon/">
-  <meta property="og:image" content="https://deposombe.com/og.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta property="og:image" content="https://deposombe.com/cinnamon/hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Cinnamon: your own GIFs and files, one short code away. Beside it, a chat message with a GIF put in by typing ;oops;.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@deposombe">
   <script type="application/ld+json">
@@ -42,7 +42,9 @@
   <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
   <script src="/bats.js" defer></script>
   <script src="/copy.js" defer></script>
-  <link rel="stylesheet" href="/style.css?v=2">
+  <script src="/film.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <link rel="stylesheet" href="/style.css?v=3">
   <script>
     try {
       const saved = localStorage.getItem("theme");
@@ -59,6 +61,7 @@
       <a href="https://x.com/deposombe">X</a>
       <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
       <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
       <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
     </nav>
   </header>
@@ -76,6 +79,14 @@
       </div>
       <p class="get-note">Free to download, or installed with Homebrew. A license opens all twelve tabs.</p>
     </div>
+
+    <figure class="film" data-autoplay>
+      <div class="film-frame">
+        <video src="/cinnamon/hero.mp4" poster="/cinnamon/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+        <button class="film-toggle" type="button" aria-label="Pause the film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+      </div>
+      <figcaption>Without sound: a GIF put into a chat by its code, the picker for a code you forgot, files dragged in once, a book from another set, and Mail. <a href="https://www.youtube.com/watch?v=wf9_3Y4HdL4">Also on YouTube</a></figcaption>
+    </figure>
 
     <div class="doc">
       <p>Type a short code like <code>;c1;</code> in any app. Cinnamon erases the code and puts your file in its place, as if you had dragged it in: a GIF in a chat, a video in an email, a sound, a picture, any file.</p>
