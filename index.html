@@ -74,10 +74,10 @@
   <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <script src="vendor/canvas-confetti/confetti.browser.js" defer></script>
   <script src="bats.js" defer></script>
-  <script src="shots.js" defer></script>
   <script src="copy.js" defer></script>
+  <script src="film.js?v=2" defer></script>
   <script src="ref.js" defer></script>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <script>
     try {
       const saved = localStorage.getItem("theme");
@@ -104,19 +104,12 @@
     <p class="intro">Deposombe makes small Mac apps that take the unnecessary steps out of everyday work.</p>
     <ol class="apps" id="apps">
       <li class="app">
-        <div class="shots">
-          <div class="shots-strip" tabindex="0" role="group" aria-label="Rapidfire screenshots">
-            <figure>
-              <img src="rapidfire/overlay.jpg" alt="Rapidfire's overlay over the desktop: three columns of triggers with the key to type marked in each name, and the folders Apps, Mac Settings and Start the Day opened" width="1330" height="976">
-              <figcaption>The overlay, the launcher itself. A hotkey shows every trigger with the key that opens it marked in its name; here Show All has opened the folders.</figcaption>
-            </figure>
-            <figure>
-              <img src="rapidfire/drop-zone.jpg" alt="A file dragged toward the menu bar, where a panel under Rapidfire's icon reads Drop to add" width="1330" height="976" loading="lazy">
-              <figcaption>The drop zone. Dragging a URL from a browser, or a file, a folder or an app, to Rapidfire’s icon in the menu bar opens Quick Add, filled in and waiting to be confirmed.</figcaption>
-            </figure>
+        <figure class="film" data-autoplay data-film="the Rapidfire film">
+          <div class="film-frame">
+            <a href="/rapidfire/" tabindex="-1" aria-hidden="true"><video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="Pause the Rapidfire film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
           </div>
-          <p class="shots-dots"><button type="button" aria-pressed="true" aria-label="Screenshot 1: the overlay"></button><button type="button" aria-pressed="false" aria-label="Screenshot 2: the drop zone"></button></p>
-        </div>
+        </figure>
         <div>
           <p class="app-status">Nº 01 · Released</p>
           <h2><a href="/rapidfire/">Rapidfire</a></h2>
@@ -135,6 +128,12 @@
         </div>
       </li>
       <li class="app">
+        <figure class="film" data-autoplay data-film="the Cinnamon film">
+          <div class="film-frame">
+            <a href="/cinnamon/" tabindex="-1" aria-hidden="true"><video src="/cinnamon/hero.mp4" poster="/cinnamon/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="Pause the Cinnamon film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
         <div>
           <p class="app-status">Nº 02 · Released</p>
           <h2><a href="/cinnamon/">Cinnamon</a></h2>

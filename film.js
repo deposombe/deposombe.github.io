@@ -13,7 +13,7 @@
 
     const show = () => {
       button.dataset.state = wanted ? "playing" : "paused";
-      button.setAttribute("aria-label", wanted ? "Pause the film" : "Play the film");
+      button.setAttribute("aria-label", `${wanted ? "Pause" : "Play"} ${film.dataset.film || "the film"}`);
       film.classList.toggle("is-idle", !wanted && (video.ended || video.currentTime === 0));
     };
     const play = () => {
@@ -29,7 +29,7 @@
       show();
     };
     button.addEventListener("click", toggle);
-    video.addEventListener("click", toggle);
+    if (!video.closest("a")) video.addEventListener("click", toggle);
     video.addEventListener("ended", () => {
       wanted = false;
       show();
