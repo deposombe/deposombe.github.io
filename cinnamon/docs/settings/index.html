@@ -42,6 +42,7 @@
       <a href="https://x.com/deposombe">X</a>
       <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
       <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
       <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
     </nav>
   </header>
@@ -50,7 +51,7 @@
     <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
     <h1>Settings</h1>
     <p class="intro">Open Settings with the gear at the bottom of the picker, with ⌘, in the picker, or from the menu bar icon's menu.</p>
-    <p class="updated">Last updated 1 December 2026</p>
+    <p class="updated">Last updated 3 December 2026</p>
 
     <div class="doc">
       <nav class="toc" aria-label="On this page">
@@ -68,7 +69,7 @@
         <table>
           <tbody>
             <tr><td><strong>Open at login</strong></td><td>Opens Cinnamon when you log in to your Mac, so your codes work without starting it yourself. Off by default. If macOS asks, allow Cinnamon in System Settings › General › Login Items.</td></tr>
-            <tr><td><strong>Press Return after a typed code</strong></td><td>Sends the message right after a typed code puts its file in, in the apps listed, after the wait you choose. Off by default.</td></tr>
+            <tr><td><strong>Press Return after a typed code</strong></td><td>Sends the message right after a typed code puts its file in, in the apps listed, after the wait you choose. Off by default. Return is pressed once, only for a code you typed, and not if you typed anything else meanwhile or switched apps. A large file needs a longer wait, or the message goes without it. Add a web browser only with care: there Return may submit a form.</td></tr>
             <tr><td><strong>Check for updates automatically</strong></td><td>Cinnamon looks for a new version once a day on deposombe.com. One that is found waits as the first item in the menu bar icon's menu, with a dot on the icon; nothing opens by itself. On by default.</td></tr>
             <tr><td><strong>Download and install updates automatically</strong></td><td>Installs a new version without asking. Off by default.</td></tr>
             <tr><td><strong>Check for Updates…</strong></td><td>Looks now and shows what it finds. Also in the menu bar icon's menu. Updates are signed by Deposombe; one that isn't is never installed.</td></tr>
@@ -92,9 +93,9 @@
         <table>
           <tbody>
             <tr><td><strong>Code Symbols</strong></td><td>The symbols codes are typed between. Every symbol that's on works for every code. Add one of your own; it can't be a letter, a digit, - or a space.</td></tr>
-            <tr><td><strong>Show the picker when I pause after a prefix</strong></td><td>Pause to Show. On by default.</td></tr>
+            <tr><td><strong>Show the picker after a pause on a prefix</strong></td><td>Pause to Show. On by default.</td></tr>
             <tr><td><strong>Not in these apps</strong></td><td>Where a pause never opens the picker. Codes still work there.</td></tr>
-            <tr><td><strong>Input Methods</strong></td><td>Shown on a Mac with a Chinese, Japanese or Korean input method switched on. Typed codes are off while such a method is composing; this switch turns that check off.</td></tr>
+            <tr><td><strong>Input Methods</strong></td><td>Shown on a Mac with a Chinese, Japanese or Korean input method switched on. While such a method is composing, the keys pressed aren't the text that appears, so typed codes are off: switch to ABC to type one (Caps Lock can do it), or pick from the picker. Turn the switch on only if your input method types plain letters while Cinnamon thinks it is composing.</td></tr>
           </tbody>
         </table>
       </div>
@@ -105,8 +106,8 @@
           <tbody>
             <tr><td><strong>Appearance</strong></td><td>Light, Dark or System, for everything Cinnamon shows. System follows your Mac.</td></tr>
             <tr><td><strong>Size</strong></td><td>How tall the picker may grow before it scrolls: Small shows five rows, Medium seven, Large ten. Small is the default. With more tabs than fit, the tabs scroll too.</td></tr>
-            <tr><td><strong>Look</strong></td><td>How the picker and the drop zone are drawn: Standard (the Mac's own see-through material), Balanced (see-through with a tint, so text stays readable whatever is behind) or Studio (a solid panel that nothing shows through). Balanced is the default.</td></tr>
-            <tr><td><strong>Show covers</strong></td><td>Pictures on the tabs. Off: every tab shows its letter.</td></tr>
+            <tr><td><strong>Look</strong></td><td>How the picker and the drop zone are drawn: Standard (the Mac's own see-through material), Balanced (see-through with a tint, so text stays readable whatever is behind) or Studio (a solid panel that nothing shows through). Balanced is the default. Balanced and Studio keep all text at a contrast of 4.5:1 or more.</td></tr>
+            <tr><td><strong>Show covers</strong></td><td>Pictures on the tabs: a tab's first picture, or the one chosen with Use as Cover. Right-click a tab for Letter Only or Animate Cover. Off: every tab shows its letter.</td></tr>
             <tr><td><strong>Show prefixes</strong></td><td>A small badge with the prefix on each tab.</td></tr>
             <tr><td><strong>Show names</strong></td><td>Names beside the tabs; the tabs get wider.</td></tr>
           </tbody>
@@ -117,11 +118,11 @@
       <div class="table">
         <table>
           <tbody>
-            <tr><td><strong>KLIPY key</strong></td><td>A KLIPY API key of your own, kept in this Mac's Keychain. Needed when this version of Cinnamon has no key of its own; otherwise optional, and used in place of Cinnamon's. Use Key checks it with KLIPY before keeping it; Remove Key takes it off this Mac.</td></tr>
             <tr><td><strong>Search KLIPY for GIFs</strong></td><td>GIF search: ;;words; in any app, and GIF in the picker. Off by default; while it's off, nothing goes to KLIPY.</td></tr>
-            <tr><td><strong>Play every result</strong></td><td>Every GIF in the picker's results moves, as in your own sets. On by default. Off: only the highlighted one moves.</td></tr>
-            <tr><td><strong>Safety filter</strong></td><td>Which GIFs KLIPY may show, for every search and for what's trending: Strict, Moderate, Low or Off, each described in Settings. Strict by default: family-friendly only. KLIPY rates the GIFs and does the filtering.</td></tr>
+            <tr><td><strong>Play every result</strong></td><td>Every GIF in the picker's results moves, as in your own sets. On by default. Off: only the highlighted one moves. Results stand still with Reduce Motion, in Low Power Mode and in Low Data Mode; a mark at the bottom of the picker says why.</td></tr>
+            <tr><td><strong>Safety filter</strong></td><td>Which GIFs KLIPY may show, for every search and for what's trending: Strict, Moderate, Low or Off, each described in Settings. Strict by default: family-friendly only. KLIPY rates the GIFs and does the filtering, so a GIF can still slip through.</td></tr>
             <tr><td><strong>Wait for a second digit</strong></td><td>How long ;;cat;2 waits for a second digit before putting in the second GIF.</td></tr>
+            <tr><td><strong>Own KLIPY key (optional)</strong></td><td>A KLIPY API key of your own, kept in this Mac's Keychain. Used only while KLIPY isn't accepting Cinnamon's own key, so GIF search keeps working. Use Key checks it with KLIPY before keeping it; Remove Key takes it off this Mac. See GIF Search.</td></tr>
           </tbody>
         </table>
       </div>
@@ -147,6 +148,7 @@
           </tbody>
         </table>
       </div>
+      <p class="note">Click a shortcut, then press the new keys. Escape cancels; Delete removes the shortcut.</p>
 
       <nav class="pager" aria-label="More help">
         <a href="/cinnamon/docs/library/" rel="prev">← Your Library and Sync</a>

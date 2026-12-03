@@ -42,6 +42,7 @@
       <a href="https://x.com/deposombe">X</a>
       <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
       <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
       <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
     </nav>
   </header>
@@ -50,11 +51,12 @@
     <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
     <h1>GIF Search</h1>
     <p class="intro">Find a GIF you've never saved: type ;; and a few words in any app, and the GIF goes in as a link. It comes from KLIPY, it's free and it has no ads. Set it up in Settings › GIFs.</p>
-    <p class="updated">Last updated 1 December 2026</p>
+    <p class="updated">Last updated 3 December 2026</p>
 
     <div class="doc">
       <nav class="toc" aria-label="On this page">
         <a href="#setting-it-up">Setting it up</a>
+        <a href="#a-key-of-your-own-optional">A key of your own (optional)</a>
         <a href="#typing-a-search">Typing a search</a>
         <a href="#looking-before-you-pick">Looking before you pick</a>
         <a href="#in-the-picker">In the picker</a>
@@ -64,13 +66,16 @@
       </nav>
 
       <h2 id="setting-it-up">Setting it up</h2>
-      <p>GIF search is off until you turn it on in Settings › GIFs. If Settings shows a field for a KLIPY key, this version of Cinnamon needs a key of your own first. The key is free:</p>
+      <p>Turn on Search KLIPY for GIFs in Settings › GIFs. Nothing else is needed: Cinnamon comes with its own KLIPY key.</p>
+
+      <h2 id="a-key-of-your-own-optional">A key of your own (optional)</h2>
+      <p>If KLIPY ever stops accepting Cinnamon's key, GIF search can go on with a free key of your own. Cinnamon uses it only then: every ten minutes it tries its own key again, and goes back to it as soon as KLIPY accepts it.</p>
       <ul>
-        <li>Click Get a Free Key from KLIPY in Settings › GIFs and sign in at KLIPY's partner panel.</li>
-        <li>Add an app there and copy its API key.</li>
-        <li>Paste the key into Settings › GIFs and click Use Key. Cinnamon asks KLIPY once to check it, keeps it if KLIPY accepts it, and turns GIF search on.</li>
+        <li>In Settings › GIFs, open Add a Key and click Get a Free Key from KLIPY. Sign in at KLIPY's partner panel, add an app and copy its API key.</li>
+        <li>Paste the key and click Use Key. Cinnamon asks KLIPY once to check it and keeps it only if KLIPY accepts it.</li>
+        <li>A new key from KLIPY is a test key, limited to 100 searches an hour. When KLIPY asks to wait, Cinnamon waits as long as KLIPY says.</li>
       </ul>
-      <p class="note">Your key is kept in this Mac's Keychain. It isn't in your library folder, so it doesn't sync: enter it on each Mac. Remove Key in Settings › GIFs takes it off this Mac.</p>
+      <p class="note">The key is kept in this Mac's Keychain. It isn't in your library folder, so it doesn't sync: enter it on each Mac. Remove Key in Settings › GIFs takes it off this Mac.</p>
 
       <h2 id="typing-a-search">Typing a search</h2>
       <p>Type two semicolons, the words, a semicolon and the number of the GIF you want: ;;happy cat;12 puts in the twelfth GIF KLIPY finds, as you type the 2. What you typed is erased and the GIF's link takes its place; chat apps like Discord and Slack show it as a moving GIF.</p>
@@ -111,13 +116,16 @@
 
       <h2 id="what-goes-to-klipy">What goes to KLIPY</h2>
       <p>Only while GIF search is on: the words you search for, your region (so results suit it), and which GIF you sent. Cinnamon sends no account, no name and no ID of its own. Nothing is saved to your library. Cinnamon is independent and isn't made or endorsed by KLIPY.</p>
-      <p>With a key of your own, every search carries that key, so KLIPY can tell that those searches came from your KLIPY account.</p>
+      <p>A key of your own goes to KLIPY only while it stands in for Cinnamon's. Then KLIPY can tell that those searches came from your KLIPY account.</p>
 
       <h2 id="when-nothing-goes-in">When nothing goes in</h2>
-      <p>If KLIPY finds nothing, there's no GIF at the number you typed, you're offline, or KLIPY doesn't answer in time, nothing is erased: your text stays exactly as you typed it, the Mac's alert sound plays, and the menu bar icon's menu says why.</p>
-      <p>If it says KLIPY doesn't accept the key, the key was removed or changed at KLIPY. Remove it in Settings › GIFs and enter a new one.</p>
+      <p>If KLIPY finds nothing, there's no GIF at the number you typed, you're offline, or KLIPY doesn't answer in time, nothing is erased: your text stays exactly as you typed it, the Mac's alert sound plays, a dot appears on the menu bar icon, and the icon's menu says why. VoiceOver says why at once.</p>
+      <p>If it says KLIPY isn't accepting Cinnamon's key, GIF search can go on with a key of your own (see above). If it says KLIPY doesn't accept the key in Settings, that key was removed or changed at KLIPY: remove it in Settings › GIFs and enter a new one.</p>
+      <p>If it says KLIPY asks to wait, there were too many searches for now. The picker says how long; until then Cinnamon sends KLIPY nothing, so the wait isn't made longer. When the wait is over, the picker searches again by itself.</p>
       <ul>
         <li>Cinnamon waits at most five seconds for KLIPY. Keys you type while it waits aren't lost: they land afterwards, in order.</li>
+        <li>If more results don't come at the end of the grid, a line there says why. Scroll to the end again in a moment to try again.</li>
+        <li>An ad, or a result KLIPY sent without a link, can't be put in; the picker says which.</li>
         <li>In the picker, a search that failed because you were offline tries again by itself when the connection comes back. Otherwise press Return, or click Try Again.</li>
         <li>In Low Data Mode, with Low Power Mode on or while your Mac runs hot, the results stand still. A mark at the bottom of the picker says which it is.</li>
       </ul>

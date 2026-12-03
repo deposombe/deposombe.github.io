@@ -50,7 +50,7 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe, in Rapidfire and in Cinnamon.</p>
-    <p class="updated">Last updated 2 December 2026</p>
+    <p class="updated">Last updated 3 December 2026</p>
 
     <div class="doc">
       <ul class="summary">
@@ -189,8 +189,8 @@
       <h3>GIF search</h3>
       <ul>
         <li>Off until it is turned on in Settings › GIFs. While it is on, Cinnamon asks KLIPY (Kikliko, Inc., USA; <code>api.klipy.com</code>) for GIFs and sends: the search words; the Mac's region, so results suit it; the safety filter chosen; and which GIF was put in, with the words it was found with. Copying a GIF's link isn't reported.</li>
-        <li>Each request carries a KLIPY key. Cinnamon 1.0 has none of its own: GIF search works with a free KLIPY key of your own, entered in Settings › GIFs. KLIPY can tie the searches made with it to your KLIPY account; what KLIPY does with them is between you and KLIPY, under <a href="https://klipy.com/support/api-terms">KLIPY's terms</a>.</li>
-        <li>Your key is kept in the Mac's Keychain, never in the library folder, settings, logs or backups. Entering it sends one request to KLIPY to check that it is accepted. Remove Key deletes it.</li>
+        <li>Each request carries a KLIPY key: Cinnamon's own, since 1.0.2. A key of your own, optional in Settings › GIFs, is sent only while KLIPY isn't accepting Cinnamon's key; Cinnamon asks with its own key again every ten minutes while you search, and goes back to it as soon as KLIPY accepts it. While a key of your own is in use, KLIPY can tie the searches made with it to your KLIPY account; what KLIPY does with them is between you and KLIPY, under <a href="https://klipy.com/support/api-terms">KLIPY's terms</a>. What KLIPY last answered about each key is kept in memory only, and forgotten when Cinnamon quits.</li>
+        <li>A key of your own is kept in the Mac's Keychain, never in the library folder, settings, logs or backups. Entering it sends one request to KLIPY to check that it is accepted. Remove Key deletes it.</li>
         <li>Nothing else goes to KLIPY from Cinnamon: no account, no name, and no ID of Cinnamon's own that ties searches together.</li>
         <li>The GIFs' pictures load straight from KLIPY. Some are kept in a cache on the Mac for up to a day, 64 MB at most. The results of the last few searches are held in memory for up to ten minutes, so the same words aren't sent twice.</li>
         <li>A GIF from search goes in as a link; nothing is saved to the library. Cinnamon is independent and isn't made or endorsed by KLIPY.</li>
@@ -250,7 +250,7 @@
           </tbody>
         </table>
       </div>
-      <p>There are no other recipients. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies. The same holds for KLIPY: GIF searches go from Cinnamon on your Mac straight to KLIPY, with your own KLIPY key, under KLIPY's terms and privacy policy.</p>
+      <p>There are no other recipients. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies. The same holds for KLIPY: GIF searches go from Cinnamon on your Mac straight to KLIPY, under KLIPY's terms and privacy policy.</p>
 
       <h2 id="security">Security</h2>
       <p>Every connection Rapidfire and Cinnamon make is encrypted (HTTPS). License keys, Rapidfire's token for AI assistants and a KLIPY key entered in Cinnamon are kept in the Mac's Keychain. Cinnamon checks what it downloads by its first bytes before keeping it: a web page sent in place of a GIF is never saved as one.</p>

@@ -42,6 +42,7 @@
       <a href="https://x.com/deposombe">X</a>
       <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
       <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
       <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
     </nav>
   </header>
@@ -50,7 +51,7 @@
     <p class="crumb"><a href="/cinnamon/docs/">Cinnamon Help</a></p>
     <h1>Troubleshooting</h1>
     <p class="intro">If a code doesn't put anything in, the cause is usually one of these.</p>
-    <p class="updated">Last updated 1 December 2026</p>
+    <p class="updated">Last updated 3 December 2026</p>
 
     <div class="doc">
       <nav class="toc" aria-label="On this page">
@@ -66,11 +67,11 @@
 
       <h2 id="nothing-happens-when-i-type-a-code">Nothing happens when I type a code</h2>
       <ul>
-        <li>Check the menu bar icon's menu. It says when a permission is missing, when Cinnamon is paused, or when a password field has the keyboard.</li>
+        <li>Check the menu bar icon's menu. It says when a permission is missing, when Cinnamon is paused, or when a password field has the keyboard. A dot on the icon means a code didn't go in, and the menu says why; the icon is dimmed while Cinnamon is paused or a password field has the keyboard.</li>
         <li>Cinnamon needs Input Monitoring and Accessibility in System Settings › Privacy &amp; Security. Choose Allow Typing… in the icon's menu to open the right page, or Help › Welcome to Cinnamon to see which one is missing.</li>
         <li>If Cinnamon isn't in the list at all, add it: click + under the list and choose Cinnamon in Applications, or drag Cinnamon there from the Finder, then turn its switch on. macOS offers to add an app only the first time it asks, so the list stays without Cinnamon if that question was closed.</li>
         <li>If Cinnamon's switch is already on there and codes still do nothing, turn the switch off and on, then quit Cinnamon and open it again. macOS can keep an old permission that no longer fits after an update.</li>
-        <li>While a password field or a password manager is in front, macOS hides all typing from every app, Cinnamon included (Secure Input). Click elsewhere and try again.</li>
+        <li>While a password field or a password manager is in front, macOS hides all typing from every app, Cinnamon included (Secure Input), and the menu bar icon is dimmed. Click elsewhere and try again. If the icon stays dimmed, an app in the background still holds Secure Input: Terminal's Secure Keyboard Entry, or a password manager left open; close or quit it.</li>
         <li>The code must start at the beginning of a line or after a space: in the middle of a word it's ignored, by design.</li>
         <li>Another tool may use the same keys: a text replacement, a snippet app or a keyboard tool. Cinnamon can't see them; give one of them other keys.</li>
         <li>With a Chinese, Japanese or Korean input method selected (Pinyin, Zhuyin, Cangjie, Wubi, kana, Hangul), typed codes are off: the keys you press aren't the text that appears, and Cinnamon could erase the wrong characters. Switch to ABC to type a code, or pick from the picker, which works in every input method. The menu bar icon's menu says so while it applies, and Settings › Typing › Input Methods can turn the check off.</li>
@@ -80,7 +81,7 @@
       <ul>
         <li>Chats limit file sizes, and in Discord the limit depends on your subscription. A file over it never arrives.</li>
         <li>Some apps take pictures but not videos or sounds: try dragging the same file from the Finder to see what the app accepts.</li>
-        <li>A file kept only online (iCloud Optimize Mac Storage, Dropbox online-only) is downloaded first. If that takes more than 5 seconds, nothing goes in and the menu bar icon's menu says so: type the code again in a moment. See Your Library and Sync.</li>
+        <li>A file kept only online (iCloud Optimize Mac Storage, Dropbox online-only) is downloaded first. If that takes more than 5 seconds, nothing goes in, the alert sound plays and the menu bar icon's menu says so: type the code again in a moment. See Your Library and Sync.</li>
       </ul>
 
       <h2 id="the-picker-opens-when-i-don-t-want-it-to">The picker opens when I don't want it to</h2>

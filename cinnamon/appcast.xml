@@ -6,6 +6,20 @@
     <description>Updates of Cinnamon.</description>
     <language>en</language>
     <item>
+        <title>Cinnamon 1.0.2</title>
+        <sparkle:version>3</sparkle:version>
+        <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+        <pubDate>Thu, 03 Dec 2026 10:47:56 +0000</pubDate>
+        <description><![CDATA[<ul>
+    <li>GIF search needs no setup now: Cinnamon comes with its own KLIPY key. Turn it on in Settings › GIFs. A key of your own is optional, and used only if KLIPY ever stops accepting Cinnamon's.</li>
+    <li>When a code or a GIF doesn't go in, Cinnamon says why: the alert sound, a dot on the menu bar icon, and the reason in its menu. VoiceOver says it at once.</li>
+    <li>Items kept only as a link are marked in the picker, so a copy can be kept before the link stops working: click the mark, or press ⌘K. A Discord upload whose link has expired no longer puts in a dead link.</li>
+    <li>The menu bar icon dims while a password field keeps Cinnamon from seeing what you type. GIF search says why when more results can't load, and searches again by itself once KLIPY's wait is over.</li>
+    </ul>]]></description>
+        <enclosure url="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.2/Cinnamon-1.0.2.dmg" sparkle:edSignature="ecoqs5Ji/OuIOXXRG726BDPZM9Y4bUKEtDnCIrE/XxMYbzwVVWkHZO53U+Gbtu9Vf0rP/u5yn8GARRlaDLH9CQ==" length="5261829" type="application/octet-stream" />
+    </item>
+    <item>
         <title>Cinnamon 1.0.1</title>
         <sparkle:version>2</sparkle:version>
         <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
