@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rapidfire — a keyboard launcher for the Mac</title>
-  <meta name="description" content="Rapidfire is an AI-first, MCP-ready keyboard launcher for the Mac. It shows every link, app and file with the keys that open it. For macOS 15 or later.">
+  <title>Rapidfire for Mac — a keyboard launcher that shows the keys</title>
+  <meta name="description" content="Press a hotkey and Rapidfire shows your apps, links, files and Shortcuts with the letters that open each one. Two or three keys, no Return. Free to download.">
   <link rel="canonical" href="https://deposombe.com/rapidfire/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Deposombe">
-  <meta property="og:title" content="Rapidfire — a keyboard launcher for the Mac">
-  <meta property="og:description" content="Rapidfire is an AI-first, MCP-ready keyboard launcher for the Mac. It shows every link, app and file with the keys that open it. For macOS 15 or later.">
+  <meta property="og:title" content="Rapidfire for Mac — a keyboard launcher that shows the keys">
+  <meta property="og:description" content="Press a hotkey and Rapidfire shows your apps, links, files and Shortcuts with the letters that open each one. Two or three keys, no Return. Free to download.">
   <meta property="og:url" content="https://deposombe.com/rapidfire/">
   <meta property="og:image" content="https://deposombe.com/rapidfire/hero.jpg">
   <meta property="og:image:width" content="1920">
@@ -27,7 +27,7 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Rapidfire",
-      "description": "A keyboard launcher made for you.",
+      "description": "A keyboard launcher that shows the keys. Nothing to memorize.",
       "operatingSystem": "macOS 15 or later",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://deposombe.com/rapidfire/",
@@ -47,7 +47,7 @@
   <script src="/ref.js" defer></script>
   <script src="/visits.js" defer></script>
   <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
-  <link rel="stylesheet" href="/style.css?v=3">
+  <link rel="stylesheet" href="/style.css?v=5">
   <script>
     try {
       const saved = localStorage.getItem("theme");
@@ -72,16 +72,17 @@
   <main>
     <p class="crumb"><a href="/#apps">Apps</a> › Rapidfire · Released</p>
     <h1>Rapidfire</h1>
-    <p class="intro">A keyboard launcher made for you.</p>
-    <p class="facts">Version 1.1.0, released 28 November 2026. Free to download; a license is $20, one-time, for 3 Macs.</p>
+    <p class="intro">Nothing to memorize. The keys are on screen.</p>
+    <p class="lead">Rapidfire is a keyboard launcher for the Mac. Press a hotkey and it shows your apps, links, files and Shortcuts, with the letters that open each one marked in its name. Type two or three letters and it opens: no search box, no Return.</p>
     <div class="get" id="buy">
-      <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Download for Mac</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">Buy a license · $20</a></p>
+      <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Download free</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">Buy a license · $20</a></p>
       <div class="brew">
         <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
         <button class="copy" type="button" aria-label="Copy the Homebrew commands" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">Copy</button>
       </div>
-      <p class="get-note">Free to download, or installed with Homebrew. A license adds more palettes.</p>
+      <p class="get-note">Free with one palette, General: complete, with no time limit. A license adds more palettes, each with its own hotkeys.</p>
     </div>
+    <p class="facts facts-after">Version 1.1.0, released 28 November 2026. Free to download; a license is $20, one-time, for 3 Macs.</p>
 
     <figure class="film" data-autoplay>
       <div class="film-frame">
@@ -92,8 +93,6 @@
     </figure>
 
     <div class="doc">
-      <p>Press a hotkey. Rapidfire shows the links, apps, files and Shortcuts kept in it and marks, in each name, the letters that tell it apart. Type them, and it opens. There is no Return to press and no name to recall.</p>
-      <p>Rapidfire is AI-first and MCP-ready, so you can make it exactly as you want it. Connect an AI assistant and ask it, in plain words, to build palettes, shorten names or move triggers. Every change it makes is listed and can be reverted. Rapidfire contains no AI of its own and generates nothing: the assistant is a program of your choice on your Mac, and connects to Rapidfire there.</p>
       <p class="links"><a href="/rapidfire/docs/">Read the documentation</a></p>
 
       <div class="shots">
@@ -139,6 +138,9 @@
         <li>Show All unfolds every folder, so the whole library is on screen at once.</li>
         <li>A dynamic palette shows a different palette by time, network or the app in front.</li>
       </ul>
+
+      <h2 id="assistant">An AI assistant can set it up</h2>
+      <p>Rapidfire has an MCP server, the standard way for an AI assistant to work with an app. Connect an assistant and ask it, in plain words, to build palettes, shorten names or move triggers. Every change it makes is listed and can be reverted. Rapidfire contains no AI of its own and generates nothing: the assistant is a program of your choice on your Mac, and connects to Rapidfire there.</p>
 
       <h2 id="one-hand">One hand is enough</h2>
       <p>With one hand on the mouse, every key of the far half of the keyboard is typed with its mirror key on the near half.</p>

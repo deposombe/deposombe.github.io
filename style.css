@@ -220,6 +220,8 @@ footer a { text-decoration: none; }
 .app h2 a { text-decoration: none; }
 
 .facts { margin: 1.5rem 0 0; color: var(--ink); font-weight: 500; }
+.facts-after { margin: 0 0 1.5rem; color: var(--muted); font-size: 0.8rem; font-weight: 400; }
+.lead { max-width: 34em; margin: 1rem 0 0; font-size: 1.05rem; line-height: 1.55; }
 .doc .links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-weight: 500; }
 
 .updated { margin: 1rem 0 0; color: var(--muted); font-size: 0.82rem; }
