@@ -25,6 +25,8 @@
   <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
   <script src="/bats.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
   <link rel="stylesheet" href="/style.css">
   <script>
     try {
@@ -50,13 +52,13 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe, in Rapidfire and in Cinnamon.</p>
-    <p class="updated">Last updated 3 December 2026</p>
+    <p class="updated">Last updated 7 December 2026</p>
 
     <div class="doc">
       <ul class="summary">
-        <li>No cookies, analytics or tracking on this site.</li>
+        <li>No cookies or tracking on this site. Visits are counted as totals, with nothing stored on your device.</li>
         <li>Personal data is never sold or used for advertising.</li>
-        <li>Deposombe sees only what you send by email and, after a purchase, what Polar shares about it.</li>
+        <li>Deposombe sees only what you send by email, what Polar shares about a purchase, and visit totals that name no one.</li>
         <li>Rapidfire keeps its data on the Mac. It has no account and no analytics. A crash report leaves the Mac only as an email you send yourself.</li>
         <li>Cinnamon keeps its data on the Mac. It has no account and no analytics. What you type is never recorded or sent anywhere.</li>
       </ul>
@@ -84,8 +86,12 @@
       <p>Write to this address about anything on this page.</p>
 
       <h2 id="website">This website</h2>
-      <p>deposombe.com sets no cookies and loads nothing from other sites: no analytics, trackers, embedded media or third-party fonts. If you switch between light and dark, that choice is saved in your browser's local storage and never sent anywhere.</p>
-      <p>A link to this site can carry a tag that says where the visitor came from, such as <code>?ref=youtube</code> under a video or <code>?ref=settings</code> from an app. The page reads it in your browser and adds it to its Buy buttons and to its links to the app pages. The tag isn't stored, and the site sends it nowhere: it reaches Polar only if you click Buy, with the checkout, so that a purchase shows where it came from. It says only that, never who you are.</p>
+      <p>deposombe.com sets no cookies and loads nothing from other sites: no trackers, embedded media or third-party fonts. Its only request to another site is the visit count below. If you switch between light and dark, that choice is saved in your browser's local storage and never sent anywhere.</p>
+      <p>A link to this site can carry a tag that says where the visitor came from, such as <code>?ref=youtube</code> under a video or <code>?ref=settings</code> from an app. The page reads it in your browser and adds it to its Buy buttons and to its links to the app pages. The tag isn't stored. It is counted with the visit as where you came from (below), and it reaches Polar only if you click Buy, with the checkout, so that a purchase shows where it came from. It says only that, never who you are.</p>
+      <h3 id="visit-counts">Visit counts</h3>
+      <p>The site counts visits with GoatCounter, run by Martin Tournoij in Ireland, on servers in Finland and Germany. When a page opens, and when you click a download, Buy, Copy, a film's play or pause button, a chapter of the tour, a link to another site or one of a few links between the site's pages, your browser sends GoatCounter the page's address and title, what was clicked and where on the page, the address of the page you came from or its tag, the screen width, and what every web request carries: the IP address, the browser's name and version, and its language. While the tour plays, it also sends how far it got (a quarter, half, three quarters, the end). When an app page's price comes into view, it sends that once.</p>
+      <p>GoatCounter turns this into totals, such as "12 visits from Firefox on macOS today" or "3 downloads from the home page", and the IP address into a country and region. It keeps neither the IP address nor the browser's details. To count a visitor once rather than at every reload, it keeps a random number tied to the IP address and browser in memory for 8 hours, then forgets it. Nothing is stored on your device and no cookie is used. Deposombe sees only the totals, never an individual visitor, and keeps them without a time limit, since they name no one.</p>
+      <p>Nothing is counted if your browser sends Global Privacy Control or Do Not Track, or if a content blocker stops the request. To stop it in a browser that sends neither, open <a href="/#toggle-goatcounter">deposombe.com/#toggle-goatcounter</a> once: GoatCounter's script saves a note in that browser's local storage and counts nothing there until you open the link again. Legal basis: legitimate interests in knowing whether the site, its pages and the links to it work (Art. 6(1)(f) GDPR).</p>
       <p>The site is hosted on GitHub Pages by GitHub, Inc. (USA). GitHub logs the IP address of every visitor for security purposes. Deposombe has no access to these logs, and GitHub decides how long it keeps them. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Legal basis: legitimate interests in running a secure website (Art. 6(1)(f) GDPR).</p>
 
       <h2 id="email">Email to Deposombe</h2>
@@ -241,6 +247,7 @@
           <thead><tr><th>Who</th><th>For what</th><th>Where</th></tr></thead>
           <tbody>
             <tr><td>GitHub, Inc.</td><td>Website hosting, update downloads</td><td>USA</td></tr>
+            <tr><td>GoatCounter (Martin Tournoij)</td><td>Counting visits to this site</td><td>EU (Ireland; servers in Finland and Germany)</td></tr>
             <tr><td>Porkbun, LLC</td><td>Domain and email forwarding</td><td>USA</td></tr>
             <tr><td>Google Ireland Limited / Google LLC (Gmail)</td><td>Storing support email</td><td>Ireland / USA</td></tr>
             <tr><td>Polar Software, Inc.</td><td>Sales, payments, license keys</td><td>USA</td></tr>
@@ -250,13 +257,13 @@
           </tbody>
         </table>
       </div>
-      <p>There are no other recipients. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies. The same holds for KLIPY: GIF searches go from Cinnamon on your Mac straight to KLIPY, under KLIPY's terms and privacy policy.</p>
+      <p>There are no other recipients. GoatCounter is in the EU, so the visit counts do not leave it. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies. The same holds for KLIPY: GIF searches go from Cinnamon on your Mac straight to KLIPY, under KLIPY's terms and privacy policy.</p>
 
       <h2 id="security">Security</h2>
       <p>Every connection Rapidfire and Cinnamon make is encrypted (HTTPS). License keys, Rapidfire's token for AI assistants and a KLIPY key entered in Cinnamon are kept in the Mac's Keychain. Cinnamon checks what it downloads by its first bytes before keeping it: a web page sent in place of a GIF is never saved as one.</p>
 
       <h2 id="rights">Your rights</h2>
-      <p>Under the GDPR you have the right of access to your data (Art. 15), to rectification (Art. 16), to erasure (Art. 17) and to restriction of processing (Art. 18), and the right to object to processing based on legitimate interests (Art. 21). Write to <a href="mailto:support@deposombe.com">support@deposombe.com</a>. You'll get an answer within one month.</p>
+      <p>Under the GDPR you have the right of access to your data (Art. 15), to rectification (Art. 16), to erasure (Art. 17) and to restriction of processing (Art. 18) and to data portability for what you gave under a contract, such as a purchase (Art. 20), and the right to object to processing based on legitimate interests (Art. 21). Write to <a href="mailto:support@deposombe.com">support@deposombe.com</a>. You'll get an answer within one month.</p>
       <p>You also have the right to lodge a complaint with the supervisory authority in Poland, the President of the Personal Data Protection Office (<span lang="pl">Prezes Urzędu Ochrony Danych Osobowych</span>, UODO), <span lang="pl">ul. Stawki 2, 00-193 Warszawa</span>, <a href="https://uodo.gov.pl">uodo.gov.pl</a>.</p>
       <p>There is no automated decision-making or profiling. This site, Rapidfire and Cinnamon are not directed at children.</p>
 
