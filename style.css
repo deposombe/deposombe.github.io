@@ -356,3 +356,4 @@ nav { flex-wrap: wrap; }
 .doc .chapters { list-style: none; padding-left: 0; }
 .chapters li { display: flex; gap: 1rem; }
 .chapters a { flex: none; min-width: 2.6rem; font-variant-numeric: tabular-nums; }
+.get-app { margin: 2rem 0 0; color: var(--muted); }

@@ -18,11 +18,15 @@
   const counter = document.querySelector("script[data-goatcounter]");
   const notFound = document.currentScript?.dataset.page === "404";
 
-  let tag;
-  for (const key of ["ref", "utm_source"]) {
-    const value = query.get(key);
-    if (value && /^[\w.-]{1,64}$/.test(value)) { tag = value; break; }
+  // ref.js (loaded first) decides the visit's tag: an explicit ?ref=/utm_source, else the referring site's name.
+  let tag = window.deposombeRef?.tag;
+  if (tag === undefined) {
+    for (const key of ["ref", "utm_source"]) {
+      const value = query.get(key);
+      if (value && /^[\w.-]{1,64}$/.test(value)) { tag = value; break; }
+    }
   }
+  tag = tag || undefined;
   const external = (() => {
     try {
       const from = new URL(document.referrer);
@@ -42,6 +46,7 @@
   const page = notFound ? "404" : path.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home";
 
   const placeOf = (element) => {
+    if (path.includes("/docs/")) return page;
     let section = "";
     document.querySelectorAll("main h2[id]").forEach((heading) => {
       if (heading.compareDocumentPosition(element) & Node.DOCUMENT_POSITION_FOLLOWING) section = heading.id;
@@ -72,6 +77,7 @@
     if (url.origin === location.origin) {
       const target = url.pathname;
       const app = target.match(/^\/(rapidfire|cinnamon)\/$/);
+      if (app && target !== path && url.hash === "#buy") return event(`get-${app[1]}@${place}`);
       if (app && target !== path) return event(`open-${app[1]}@${place}`);
       const docs = target.match(/^\/(rapidfire|cinnamon)\/docs\/$/);
       if (docs && !path.includes("/docs/")) return event(`docs-${docs[1]}@${place}`);
