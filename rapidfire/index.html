@@ -47,7 +47,7 @@
   <script src="/ref.js" defer></script>
   <script src="/visits.js" defer></script>
   <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
-  <link rel="stylesheet" href="/style.css?v=5">
+  <link rel="stylesheet" href="/style.css?v=8">
   <script>
     try {
       const saved = localStorage.getItem("theme");
@@ -70,27 +70,30 @@
   </header>
 
   <main>
-    <p class="crumb"><a href="/#apps">Apps</a> › Rapidfire · Released</p>
-    <h1>Rapidfire</h1>
-    <p class="intro">Nothing to memorize. The keys are on screen.</p>
-    <p class="lead">Rapidfire is a keyboard launcher for the Mac. Press a hotkey and it shows your apps, links, files and Shortcuts, with the letters that open each one marked in its name. Type two or three letters and it opens: no search box, no Return.</p>
-    <div class="get" id="buy">
-      <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Download free</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">Buy a license · $20</a></p>
-      <div class="brew">
-        <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
-        <button class="copy" type="button" aria-label="Copy the Homebrew commands" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">Copy</button>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="crumb"><a href="/#apps">Apps</a> › Rapidfire · Released</p>
+        <h1>Rapidfire</h1>
+        <p class="intro">Nothing to memorize. The keys are on screen.</p>
+        <p class="lead">Rapidfire is a keyboard launcher for the Mac. Press a hotkey and it shows your apps, links, files and Shortcuts, with the letters that open each one marked in its name. Type two or three letters and it opens: no search box, no Return.</p>
+        <div class="get" id="buy">
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Download free</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">Buy a license · $20</a></p>
+          <div class="brew">
+            <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
+            <button class="copy" type="button" aria-label="Copy the Homebrew commands" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">Copy</button>
+          </div>
+          <p class="get-note">Free with one palette, General: complete, with no time limit. A license adds more palettes, each with its own hotkeys.</p>
+        </div>
+        <p class="facts facts-after">Version 1.1.0, released 28 November 2026. Free to download; a license is $20, one-time, for 3 Macs.</p>
       </div>
-      <p class="get-note">Free with one palette, General: complete, with no time limit. A license adds more palettes, each with its own hotkeys.</p>
+      <figure class="film" data-autoplay>
+        <div class="film-frame">
+          <video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+          <button class="film-toggle" type="button" aria-label="Pause the film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+        </div>
+        <figcaption>Without sound: Mail, a calendar, a budget and a chat, opened with two letters each, then a link dragged in from a browser. <a href="#tour">Watch the full tour (4:22)</a></figcaption>
+      </figure>
     </div>
-    <p class="facts facts-after">Version 1.1.0, released 28 November 2026. Free to download; a license is $20, one-time, for 3 Macs.</p>
-
-    <figure class="film" data-autoplay>
-      <div class="film-frame">
-        <video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
-        <button class="film-toggle" type="button" aria-label="Pause the film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
-      </div>
-      <figcaption>Without sound: Mail, a calendar, a budget and a chat, opened with two letters each, then a link dragged in from a browser. <a href="#tour">Watch the full tour (4:22)</a></figcaption>
-    </figure>
 
     <div class="doc">
       <p class="links"><a href="/rapidfire/docs/">Read the documentation</a></p>
