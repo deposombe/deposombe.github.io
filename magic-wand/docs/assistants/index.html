@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Assistants — Magic Wand Help</title>
+  <meta name="description" content="Allow an AI assistant on your Mac to find and use your items.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/assistants/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="AI Assistants — Magic Wand Help">
+  <meta property="og:description" content="Allow an AI assistant on your Mac to find and use your items.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/assistants/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>AI Assistants</h1>
+    <p class="intro">Allow an AI assistant on your Mac to find and use your items.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#set-up-an-assistant">Set up an assistant</a>
+        <a href="#work-with-an-assistant">Work with an assistant</a>
+        <a href="#limits">Limits</a>
+        <a href="#security">Security</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="set-up-an-assistant">Set up an assistant</h2>
+      <ol>
+        <li>In Settings › AI Assistants, turn on “Allow AI assistants”.</li>
+        <li>For Claude Code, click Copy Claude Code Command, paste the command into Terminal and press Return. For another assistant, click Copy Setup JSON and add the text to that assistant's MCP settings.</li>
+        <li>Start a new conversation in the assistant.</li>
+      </ol>
+      <p>To turn access on or off, you can also click the Magic Wand icon in the menu bar and choose Allow AI Assistants.</p>
+
+      <h2 id="work-with-an-assistant">Work with an assistant</h2>
+      <p>Capture one or more controls, then describe what you want to do. For example:</p>
+      <ul>
+        <li>Assign ⌃⌥⌘K and ⌃⌥⌘O to the last two controls I captured.</li>
+        <li>Write a script that presses this button, waits, then presses that one.</li>
+        <li>List the items that need review.</li>
+      </ul>
+      <p>An assistant can view your captures and items, save captures, rename, repair and delete items, assign shortcuts and use items.</p>
+
+      <h2 id="limits">Limits</h2>
+      <ul>
+        <li>If an assistant changes which control an item uses, your own shortcut asks you to confirm the change the first time.</li>
+        <li>A shortcut assigned by an assistant must include both ⌃ and ⌥ and can't be used by another item.</li>
+        <li>An assistant can't make a shortcut that doesn't include both ⌃ and ⌥ work in more places.</li>
+        <li>An assistant can't confirm an item for you.</li>
+      </ul>
+      <p>To undo an assistant's changes, choose Edit › Undo in the library before you quit Magic Wand.</p>
+
+      <h2 id="security">Security</h2>
+      <p>Only assistants on this Mac can connect, and they need the access token. Information that an assistant receives may be sent to that assistant's service. See the service's privacy policy.</p>
+      <p>Keep the token private. When you copy the token, the command or the setup JSON, it's removed from the clipboard after two minutes, unless you copy something else first.</p>
+      <p>To stop all assistants that use the current token, click New Token…. To use an assistant again, set it up with the new token.</p>
+      <p>Access turns off after 15 minutes without a request. To change this, choose an option from “Turn off after” in Settings › AI Assistants.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/links/">Links and Other Apps</a>: Use items in other apps, scripts and Terminal.</li>
+        <li><a href="/magic-wand/docs/privacy/">Privacy and Your Data</a>: What Magic Wand reads, saves and sends, and how to restore deleted items.</li>
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/shortcuts-app/" rel="prev">← Shortcuts App</a>
+        <a href="/magic-wand/docs/settings/" rel="next">Settings →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings — Magic Wand Help</title>
+  <meta name="description" content="Change how Magic Wand captures controls, works with AI assistants and opens.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/settings/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Settings — Magic Wand Help">
+  <meta property="og:description" content="Change how Magic Wand captures controls, works with AI assistants and opens.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/settings/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Settings</h1>
+    <p class="intro">Change how Magic Wand captures controls, works with AI assistants and opens.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#open-settings">Open Settings</a>
+        <a href="#wand">Wand</a>
+        <a href="#ai-assistants">AI Assistants</a>
+        <a href="#general">General</a>
+        <a href="#license">License</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="open-settings">Open Settings</h2>
+      <p>Click the Magic Wand icon in the menu bar and choose Settings…, or press ⌘, in a Magic Wand window.</p>
+
+      <h2 id="wand">Wand</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Wand shortcut</strong></td><td>The shortcut that captures a control. The default is ⌃⌥⌘W.</td></tr>
+            <tr><td><strong>X-ray shortcut</strong></td><td>The shortcut that shows every control in a window. The default is ⌃⌥⌘X.</td></tr>
+            <tr><td><strong>Aim before capturing</strong></td><td>Outlines the control under the pointer until you click. If turned off, the wand's shortcut captures the control immediately. On by default.</td></tr>
+            <tr><td><strong>Save with number keys</strong></td><td>Saves a control with a quick key when you press a number from 1 to 9 with the wand or in X-ray. On by default.</td></tr>
+            <tr><td><strong>Open the name card after each capture</strong></td><td>Opens the name card for every capture, so that you can enter a name and a shortcut. Off by default.</td></tr>
+            <tr><td><strong>Delete unsaved captures</strong></td><td>How long captures that you don't save are kept: an hour, a day or a week. The default is a day.</td></tr>
+            <tr><td><strong>Check items when their app becomes active</strong></td><td>Checks whether the items you use most have moved, and saves new locations that are certain. On by default.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="ai-assistants">AI Assistants</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Allow AI assistants</strong></td><td>Allows assistants on this Mac to find and use your items. Off by default.</td></tr>
+            <tr><td><strong>Status</strong></td><td>Shows whether access is on, the port it uses and when it turns off.</td></tr>
+            <tr><td><strong>Turn off after</strong></td><td>Turns off access after 5, 15, 30 or 60 minutes without a request, or never. The default is 15 minutes.</td></tr>
+            <tr><td><strong>Address</strong></td><td>The address that assistants use to connect.</td></tr>
+            <tr><td><strong>Copy Claude Code Command</strong></td><td>Copies a Terminal command that adds Magic Wand to Claude Code.</td></tr>
+            <tr><td><strong>Copy Setup JSON</strong></td><td>Copies the configuration for another assistant.</td></tr>
+            <tr><td><strong>Copy Token</strong></td><td>Copies only the access token.</td></tr>
+            <tr><td><strong>New Token…</strong></td><td>Replaces the access token. Assistants that use the current token must be set up again.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="general">General</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Accessibility</strong></td><td>Shows whether Magic Wand has access to other apps. To allow access, click Allow….</td></tr>
+            <tr><td><strong>Open at login</strong></td><td>Opens Magic Wand when you log in. If Magic Wand isn't in the Applications folder, move it there first.</td></tr>
+            <tr><td><strong>Open Login Items Settings…</strong></td><td>Opens System Settings, where you can allow Magic Wand to open at login. Appears when macOS requires it.</td></tr>
+            <tr><td><strong>Check for updates automatically</strong></td><td>Checks once a day for a new version. When one is available, the Magic Wand icon shows a dot, and the version appears at the top of its menu.</td></tr>
+            <tr><td><strong>Install updates automatically</strong></td><td>Downloads new versions and installs them when you quit Magic Wand.</td></tr>
+            <tr><td><strong>Check for Updates…</strong></td><td>Checks for a new version now.</td></tr>
+            <tr><td><strong>Offer to send a crash report</strong></td><td>Offers to send a report when Magic Wand opens after quitting unexpectedly. If turned off, crash records aren't kept.</td></tr>
+            <tr><td><strong>Send Feedback…</strong></td><td>Opens a window where you can report a problem or suggest a feature.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="license">License</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Items</strong></td><td>Shows how many free items are used. Appears without a license.</td></tr>
+            <tr><td><strong>License key, Activate</strong></td><td>Enter the key from the email you received from Polar, then click Activate.</td></tr>
+            <tr><td><strong>Buy Magic Wand…</strong></td><td>Opens the Magic Wand page on deposombe.com.</td></tr>
+            <tr><td><strong>Find in Customer Portal…</strong></td><td>Opens Polar's customer portal, where you can find your license key and remove Macs.</td></tr>
+            <tr><td><strong>This Mac, Last confirmed</strong></td><td>The name of this Mac in the customer portal, and when the license was last confirmed.</td></tr>
+            <tr><td><strong>Check Again</strong></td><td>Confirms the license again. Appears when the license needs attention.</td></tr>
+            <tr><td><strong>Remove License…</strong></td><td>Removes the license from this Mac, so that you can use it on another Mac.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/wand/">Capture with the Wand</a>: Point at a control in any app or web page and capture it.</li>
+        <li><a href="/magic-wand/docs/assistants/">AI Assistants</a>: Allow an AI assistant on your Mac to find and use your items.</li>
+        <li><a href="/magic-wand/docs/license/">License</a>: Use Magic Wand for free with up to 20 items, or buy a license for an unlimited number of items.</li>
+        <li><a href="/magic-wand/docs/privacy/">Privacy and Your Data</a>: What Magic Wand reads, saves and sends, and how to restore deleted items.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/assistants/" rel="prev">← AI Assistants</a>
+        <a href="/magic-wand/docs/license/" rel="next">License →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

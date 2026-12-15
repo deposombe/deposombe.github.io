@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility — Magic Wand Help</title>
+  <meta name="description" content="Use Magic Wand with VoiceOver, Voice Control, Switch Control and Full Keyboard Access.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/accessibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Accessibility — Magic Wand Help">
+  <meta property="og:description" content="Use Magic Wand with VoiceOver, Voice Control, Switch Control and Full Keyboard Access.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/accessibility/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Accessibility</h1>
+    <p class="intro">Use Magic Wand with VoiceOver, Voice Control, Switch Control and Full Keyboard Access.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#voiceover">VoiceOver</a>
+        <a href="#voice-control">Voice Control</a>
+        <a href="#keyboard">Keyboard</a>
+        <a href="#time-to-respond">Time to respond</a>
+        <a href="#display">Display</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="voiceover">VoiceOver</h2>
+      <ul>
+        <li>Capture a control: Move VoiceOver to the control and press the wand's shortcut.</li>
+        <li>Repair an item: Choose Item › Repair…, move VoiceOver to the control and press the wand's shortcut.</li>
+        <li>Name or test the most recent capture: Click the Magic Wand icon in the menu bar and choose Name Last Capture… or Test Last Capture.</li>
+        <li>Confirm an item that was used by a link or another app: Click the Magic Wand icon in the menu bar and choose Review Changed Item….</li>
+        <li>Find a control by name: Open X-ray. The list of controls opens with the keyboard focus in the search field.</li>
+      </ul>
+      <p>VoiceOver announces captured, saved and used items, and the reason when an item can't be used.</p>
+
+      <h2 id="voice-control">Voice Control</h2>
+      <p>Say the name of a button as it appears on screen, such as “Click Allow” or “Click Record Shortcut”.</p>
+
+      <h2 id="keyboard">Keyboard</h2>
+      <p>To capture controls, use the menu of the Magic Wand icon in the menu bar. For the selected item, use the Item menu. Other controls, such as the settings in the inspector, are available with the Tab key when Full Keyboard Access is on.</p>
+
+      <h2 id="time-to-respond">Time to respond</h2>
+      <p>When VoiceOver, Switch Control or Full Keyboard Access is on, messages and cards stay on screen longer, and capturing ends after two minutes without activity. The most recent message also stays in the Magic Wand icon's menu for five minutes.</p>
+
+      <h2 id="display">Display</h2>
+      <p>Magic Wand uses the Reduce Motion and Increase Contrast settings in System Settings › Accessibility.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/keys/">Keyboard Shortcuts</a>: Keyboard shortcuts and other keys you can use in Magic Wand.</li>
+        <li><a href="/magic-wand/docs/wand/">Capture with the Wand</a>: Point at a control in any app or web page and capture it.</li>
+        <li><a href="/magic-wand/docs/changes/">When an App Changes</a>: How Magic Wand finds an item after its app moves, renames or hides the control.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/privacy/" rel="prev">← Privacy and Your Data</a>
+        <a href="/magic-wand/docs/troubleshooting/" rel="next">Troubleshooting →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

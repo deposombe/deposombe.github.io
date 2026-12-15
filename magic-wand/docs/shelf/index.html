@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelf and Name Card — Magic Wand Help</title>
+  <meta name="description" content="Test, name and save new captures at the bottom right of the screen.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/shelf/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Shelf and Name Card — Magic Wand Help">
+  <meta property="og:description" content="Test, name and save new captures at the bottom right of the screen.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/shelf/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Shelf and Name Card</h1>
+    <p class="intro">Test, name and save new captures at the bottom right of the screen.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#use-the-shelf">Use the shelf</a>
+        <a href="#test-a-capture">Test a capture</a>
+        <a href="#name-a-capture">Name a capture</a>
+        <a href="#after-you-save">After you save</a>
+        <a href="#unsaved-captures">Unsaved captures</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="use-the-shelf">Use the shelf</h2>
+      <p>Each new capture appears on the shelf with a suggested name and its app. To show Edit and Hide, move the pointer over the capture.</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Save</strong></td><td>Saves the capture as an item with the suggested name.</td></tr>
+            <tr><td><strong>Test</strong></td><td>Presses the control once and shows what changed.</td></tr>
+            <tr><td><strong>Edit</strong></td><td>Opens the name card.</td></tr>
+            <tr><td><strong>Hide</strong></td><td>Removes the capture from the shelf.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Captures leave the shelf after a few seconds. They remain in the library, under Unsaved.</p>
+      <p class="note">“No name” means that the control doesn't have a name, so Magic Wand can identify it only by its position. Test the capture before you save it.</p>
+
+      <h2 id="test-a-capture">Test a capture</h2>
+      <p>Click Test. Magic Wand presses the control and shows the result, such as “Pressed. The page changed.”</p>
+      <p>If you captured the wrong control, click Delete. To restore the capture, choose Edit › Undo in the library.</p>
+
+      <h2 id="name-a-capture">Name a capture</h2>
+      <ol>
+        <li>Click the capture on the shelf to open the name card.</li>
+        <li>Enter a name. To add a shortcut, record it, then choose where it works.</li>
+        <li>To save the list that contains the control, select “Save as a list”.</li>
+        <li>Press Return to save, or press Escape to close the name card without saving.</li>
+      </ol>
+      <p>To open the name card for the most recent unsaved capture, click the Magic Wand icon in the menu bar and choose Name Last Capture…. To test the capture, choose Test Last Capture.</p>
+
+      <h2 id="after-you-save">After you save</h2>
+      <p>The shelf shows the item's shortcut and where it works. Click Copy Link to use the item in another app, or click the item to show it in the library.</p>
+      <p>If another item uses the quick key, the new item is saved without a shortcut. To assign the quick key to the new item, click Replace.</p>
+
+      <h2 id="unsaved-captures">Unsaved captures</h2>
+      <p>Unsaved captures are deleted after one day. To keep them for an hour or a week, change “Delete unsaved captures” in Settings › Wand. Saved items are kept.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+        <li><a href="/magic-wand/docs/library/">Library</a>: Find, change, use and repair the items you saved.</li>
+        <li><a href="/magic-wand/docs/lists/">Lists</a>: Save a sidebar, tab bar or other list as one item, then move through its entries.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/xray/" rel="prev">← X-ray</a>
+        <a href="/magic-wand/docs/quick-keys/" rel="next">Quick Keys →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

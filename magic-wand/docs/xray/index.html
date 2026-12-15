@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X-ray — Magic Wand Help</title>
+  <meta name="description" content="Show every control in a window, then capture controls or find them by name.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/xray/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="X-ray — Magic Wand Help">
+  <meta property="og:description" content="Show every control in a window, then capture controls or find them by name.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/xray/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>X-ray</h1>
+    <p class="intro">Show every control in a window, then capture controls or find them by name.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#open-x-ray">Open X-ray</a>
+        <a href="#capture-controls">Capture controls</a>
+        <a href="#find-a-control-by-name">Find a control by name</a>
+        <a href="#if-no-controls-appear">If no controls appear</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="open-x-ray">Open X-ray</h2>
+      <ol>
+        <li>Point at a window and press ⌃⌥⌘X, or click the Magic Wand icon in the menu bar and choose X-ray.</li>
+        <li>Move the pointer over an outlined control to show its name and type.</li>
+      </ol>
+      <p>Controls that you saved appear in the accent color with their names and shortcuts.</p>
+      <p>To close X-ray, press Escape or ⌃⌥⌘X, click Done, or click outside the window. X-ray also closes when you switch apps or Spaces, close or minimize the window, use an item or lock the screen, and after one minute without activity.</p>
+
+      <h2 id="capture-controls">Capture controls</h2>
+      <ul>
+        <li>Capture a control: Click it, or point at it and press Return. X-ray stays open.</li>
+        <li>Save a control with a quick key: Point at it and press a number from 1 to 9.</li>
+        <li>Capture the exact element under the pointer: Option-click it. To show all elements in the window, hold Option or press ↓.</li>
+        <li>Capture a list: Point at an entry in the list, press ↑, then click.</li>
+        <li>Show other commands: Control-click a control.</li>
+      </ul>
+      <p>Captured controls show a checkmark until you close X-ray. To name a capture, click it on the shelf.</p>
+      <p class="note">While a password field is active, the X-ray bar shows “Keys paused”. Click controls or use the list. Escape and ⌘R remain available.</p>
+
+      <h2 id="find-a-control-by-name">Find a control by name</h2>
+      <ol>
+        <li>Press Tab, or click List in the X-ray bar.</li>
+        <li>Enter a name. Use ↑ and ↓ to select a control, which is outlined in the window.</li>
+        <li>Press Return to capture the control, or press a number to save it with a quick key.</li>
+      </ol>
+      <p>The list also shows items saved for the app or website that aren't in the window or aren't visible.</p>
+      <p class="note">When VoiceOver, Switch Control or Full Keyboard Access is on, the list opens automatically, and X-ray closes after three minutes without activity.</p>
+
+      <h2 id="if-no-controls-appear">If no controls appear</h2>
+      <ul>
+        <li>Some apps, such as games and some design tools, don't provide information about their controls. These controls can't be captured.</li>
+        <li>Some web pages take a moment to provide their controls. Wait a moment, then click Try Again.</li>
+        <li>If another window covers the controls, move that window, then click Try Again.</li>
+      </ul>
+      <p>X-ray reads up to 2,000 elements in a window. If part of the window couldn't be read, the X-ray bar shows why. To read the window again, press ⌘R.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/wand/">Capture with the Wand</a>: Point at a control in any app or web page and capture it.</li>
+        <li><a href="/magic-wand/docs/quick-keys/">Quick Keys</a>: Save a control with a number from 1 to 9, then use it with ⌃⌥ and that number.</li>
+        <li><a href="/magic-wand/docs/keys/">Keyboard Shortcuts</a>: Keyboard shortcuts and other keys you can use in Magic Wand.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/wand/" rel="prev">← Capture with the Wand</a>
+        <a href="/magic-wand/docs/shelf/" rel="next">Shelf and Name Card →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Pages — Magic Wand Help</title>
+  <meta name="description" content="Magic Wand Help: Use controls on web pages in any browser.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/web-pages/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Web Pages — Magic Wand Help">
+  <meta property="og:description" content="Magic Wand Help: Use controls on web pages in any browser.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/web-pages/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Web Pages</h1>
+    <p class="intro">Use controls on web pages in any browser.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#items-and-websites">Items and websites</a>
+        <a href="#where-a-shortcut-works">Where a shortcut works</a>
+        <a href="#pages-that-are-still-loading">Pages that are still loading</a>
+        <a href="#saved-addresses">Saved addresses</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="items-and-websites">Items and websites</h2>
+      <p>An item saved on a web page works only on that website. Each subdomain is a separate website: example.com and blog.example.com are different, while example.com and www.example.com are the same. The inspector shows the item's site.</p>
+      <p>If the browser is showing a different website, the item isn't used, and the library shows “Site not open”.</p>
+
+      <h2 id="where-a-shortcut-works">Where a shortcut works</h2>
+      <p>An item on a web page can have a shortcut for the page, for the website or for any app. With “From any app”, the website must still be open in the browser.</p>
+      <p>A control in embedded content, such as a video player, belongs to the page that contains it. Buttons in the browser's toolbar work on every website.</p>
+
+      <h2 id="pages-that-are-still-loading">Pages that are still loading</h2>
+      <p>If the page's address isn't available yet, the item isn't used, and the library shows “Site unknown”. Try again when the page has loaded.</p>
+
+      <h2 id="saved-addresses">Saved addresses</h2>
+      <p>Magic Wand saves web addresses without the part after ? or #, and without user names and passwords. Addresses of files on your Mac aren't saved.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+        <li><a href="/magic-wand/docs/changes/">When an App Changes</a>: How Magic Wand finds an item after its app moves, renames or hides the control.</li>
+        <li><a href="/magic-wand/docs/privacy/">Privacy and Your Data</a>: What Magic Wand reads, saves and sends, and how to restore deleted items.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/changes/" rel="prev">← When an App Changes</a>
+        <a href="/magic-wand/docs/links/" rel="next">Links and Other Apps →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

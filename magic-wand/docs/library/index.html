@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library — Magic Wand Help</title>
+  <meta name="description" content="Magic Wand Help: Find, change, use and repair the items you saved.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/library/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Library — Magic Wand Help">
+  <meta property="og:description" content="Magic Wand Help: Find, change, use and repair the items you saved.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/library/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Library</h1>
+    <p class="intro">Find, change, use and repair the items you saved.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#open-the-library">Open the library</a>
+        <a href="#find-an-item">Find an item</a>
+        <a href="#name-site-and-shortcut">Name, site and shortcut</a>
+        <a href="#last-used">Last Used</a>
+        <a href="#use-in-other-apps">Use in Other Apps</a>
+        <a href="#list">List</a>
+        <a href="#if-the-control-changes">If the Control Changes</a>
+        <a href="#use-commands-and-keys">Use commands and keys</a>
+        <a href="#results">Results</a>
+        <a href="#undo-changes">Undo changes</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="open-the-library">Open the library</h2>
+      <p>Press ⌃⌥⌘L in any app, or click the Magic Wand icon in the menu bar and choose Library.</p>
+
+      <h2 id="find-an-item">Find an item</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>All Items</strong></td><td>Every saved item.</td></tr>
+            <tr><td><strong>Shortcuts</strong></td><td>Items and list commands that have a shortcut.</td></tr>
+            <tr><td><strong>Apps</strong></td><td>The items in each app.</td></tr>
+            <tr><td><strong>Unsaved</strong></td><td>Captures that aren't saved. Select a capture, then choose Item › Name and Save… or Item › Test.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>To search by name, app or website, press ⌘F. To sort items or captures, click a column heading.</p>
+
+      <h2 id="name-site-and-shortcut">Name, site and shortcut</h2>
+      <p>Select an item to show its settings in the inspector. To show or hide the inspector, press ⌥⌘I.</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Name</strong></td><td>The item's name in the library. Changing it doesn't affect the item's shortcut or link.</td></tr>
+            <tr><td><strong>App, Kind</strong></td><td>The app that contains the control, and the type of control.</td></tr>
+            <tr><td><strong>Site</strong></td><td>For an item on a web page, the website where the item works.</td></tr>
+            <tr><td><strong>Keyboard shortcut</strong></td><td>The shortcut that uses the item. For a list, you can record shortcuts for the next, previous, first and last entries.</td></tr>
+            <tr><td><strong>Works in</strong></td><td>Where the shortcut works: in any app, only in the item's app, or only on its website or page. Appears when the item has a shortcut.</td></tr>
+            <tr><td><strong>License Settings…</strong></td><td>Opens Settings › License. Appears when the item is locked.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="last-used">Last Used</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Result</strong></td><td>What happened the last time the item was used. See Results below.</td></tr>
+            <tr><td><strong>History</strong></td><td>How many times the item was used and found again, and how many times confirmation was requested.</td></tr>
+            <tr><td><strong>Put Back</strong></td><td>Returns to the control that the item used before its most recent repair or automatic change.</td></tr>
+            <tr><td><strong>Use Now</strong></td><td>Uses the item. Its app stays in the background.</td></tr>
+            <tr><td><strong>Repair…</strong></td><td>Lets you select the control again. The item keeps its name, shortcut and link.</td></tr>
+            <tr><td><strong>Report a Problem…</strong></td><td>Opens a feedback message about an item that can't be found. The item's name isn't included.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="use-in-other-apps">Use in Other Apps</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Link</strong></td><td>The item's address for other apps and scripts.</td></tr>
+            <tr><td><strong>Copy Link</strong></td><td>Copies the link. For a list, the link goes to the next entry.</td></tr>
+            <tr><td><strong>Copy As</strong></td><td>Copies the link in the format of a script, a command that waits for a result or, for a list, a link to the previous, first or last entry. See Links and Other Apps.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="list">List</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Make List</strong></td><td>Saves the whole list that contains the control.</td></tr>
+            <tr><td><strong>Entries</strong></td><td>The number of entries and, if it's known, the current one.</td></tr>
+            <tr><td><strong>Previous, Next, Go To</strong></td><td>Go to an entry in the list.</td></tr>
+            <tr><td><strong>Use a Single Entry</strong></td><td>Changes the list back to an item for the entry you captured.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="if-the-control-changes">If the Control Changes</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Find it automatically</strong></td><td>Uses the control in its new location when the match is certain, and saves the location. If turned off, Magic Wand asks first.</td></tr>
+            <tr><td><strong>Use it when its name changes</strong></td><td>Uses the control in the item's position even if its name is different.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>See When an App Changes.</p>
+
+      <h2 id="use-commands-and-keys">Use commands and keys</h2>
+      <p>Select one or more items and use the Item menu, or Control-click an item.</p>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Return</kbd></td><td>Edits the item's name. Press Return again to save it, or Escape to cancel.</td></tr>
+            <tr><td><kbd>⌘↩</kbd></td><td>Uses the item now.</td></tr>
+            <tr><td><kbd>⌘R</kbd></td><td>Repairs the item.</td></tr>
+            <tr><td><kbd>⌥⌘C</kbd></td><td>Copies the items' links.</td></tr>
+            <tr><td><kbd>Delete</kbd></td><td>Deletes the items. You can also Control-click them or click Delete Item in the inspector.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="results">Results</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Found</strong></td><td>The item was found.</td></tr>
+            <tr><td><strong>Found by position</strong></td><td>The item's name was different, and the control in the same position was found.</td></tr>
+            <tr><td><strong>Multiple matches</strong></td><td>More than one control matched. Repair the item.</td></tr>
+            <tr><td><strong>Not found</strong></td><td>The control wasn't on screen.</td></tr>
+            <tr><td><strong>App not open</strong></td><td>The item's app wasn't open.</td></tr>
+            <tr><td><strong>App not responding</strong></td><td>The app didn't respond in time. Try again.</td></tr>
+            <tr><td><strong>Site not open</strong></td><td>The browser was showing a different website.</td></tr>
+            <tr><td><strong>Site unknown</strong></td><td>The page's address wasn't available. Try again when the page has loaded.</td></tr>
+            <tr><td><strong>Not determined</strong></td><td>Part of the window couldn't be read. Try again.</td></tr>
+            <tr><td><strong>Needs review</strong></td><td>The control changed in its app. Use the item to review possible matches, or repair it.</td></tr>
+            <tr><td><strong>Needs confirmation</strong></td><td>An AI assistant changed the item. Use the item to confirm the change.</td></tr>
+            <tr><td><strong>Locked</strong></td><td>The item isn't available without a license. See License.</td></tr>
+            <tr><td><strong>Not used yet</strong></td><td>The item hasn't been used.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="undo-changes">Undo changes</h2>
+      <p>Choose Edit › Undo to undo changes to items and captures, including changes by AI assistants. You can undo changes until you quit Magic Wand. To restore an older version, see Privacy and Your Data.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+        <li><a href="/magic-wand/docs/changes/">When an App Changes</a>: How Magic Wand finds an item after its app moves, renames or hides the control.</li>
+        <li><a href="/magic-wand/docs/links/">Links and Other Apps</a>: Use items in other apps, scripts and Terminal.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/quick-keys/" rel="prev">← Quick Keys</a>
+        <a href="/magic-wand/docs/item-shortcuts/" rel="next">Shortcuts for Items →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

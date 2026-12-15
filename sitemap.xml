@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deposombe.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/rapidfire/</loc>
@@ -17,12 +17,16 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://deposombe.com/magic-wand/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
     <loc>https://deposombe.com/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/support/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/rapidfire/docs/</loc>
@@ -159,5 +163,85 @@
   <url>
     <loc>https://deposombe.com/cinnamon/docs/troubleshooting/</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/start/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/wand/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/xray/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/shelf/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/quick-keys/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/library/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/item-shortcuts/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/lists/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/changes/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/web-pages/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/links/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/shortcuts-app/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/assistants/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/settings/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/license/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/keys/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/accessibility/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/magic-wand/docs/troubleshooting/</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>

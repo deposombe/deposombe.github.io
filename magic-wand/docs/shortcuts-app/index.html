@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shortcuts App — Magic Wand Help</title>
+  <meta name="description" content="Use Magic Wand items in the shortcuts you create with the Shortcuts app.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/shortcuts-app/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Shortcuts App — Magic Wand Help">
+  <meta property="og:description" content="Use Magic Wand items in the shortcuts you create with the Shortcuts app.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/shortcuts-app/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Shortcuts App</h1>
+    <p class="intro">Use Magic Wand items in the shortcuts you create with the Shortcuts app.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#add-a-magic-wand-action">Add a Magic Wand action</a>
+        <a href="#actions">Actions</a>
+        <a href="#if-an-action-fails">If an action fails</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="add-a-magic-wand-action">Add a Magic Wand action</h2>
+      <ol>
+        <li>In the Shortcuts app, create a shortcut.</li>
+        <li>Search the actions for Magic Wand.</li>
+        <li>Add an action, then choose an item.</li>
+      </ol>
+      <p>If Magic Wand isn't open when an action runs, it opens in the background.</p>
+
+      <h2 id="actions">Actions</h2>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>Use Item</strong></td><td>Uses an item. For a list, goes to the next entry.</td></tr>
+            <tr><td><strong>Focus Item</strong></td><td>Makes the item's app active and moves the keyboard focus to the item, so that a later action can enter text.</td></tr>
+            <tr><td><strong>Move in List</strong></td><td>Goes to the next, previous, first or last entry, or to an entry by number or name, and returns its name.</td></tr>
+            <tr><td><strong>Get List Entries</strong></td><td>Returns the names of the entries in a list.</td></tr>
+            <tr><td><strong>Get Current List Entry</strong></td><td>Returns the name of the current entry, if the app reports it.</td></tr>
+            <tr><td><strong>Check If Item Is on Screen</strong></td><td>Returns whether an item is on screen at its saved location.</td></tr>
+            <tr><td><strong>Wait for Item</strong></td><td>Waits from 1 to 30 seconds for an item to appear, become available or disappear, and returns whether it did.</td></tr>
+            <tr><td><strong>Get Item's Text</strong></td><td>Returns an item's value or, if it has none, its name. Password fields aren't read.</td></tr>
+            <tr><td><strong>Find Items</strong></td><td>Returns all items, or the items whose name or app contains the text you enter.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="if-an-action-fails">If an action fails</h2>
+      <p>Use Item and Focus Item have the option Stop on Failure. If it's turned on, the shortcut stops and shows the reason. If it's turned off, the shortcut continues and the action returns No.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/links/">Links and Other Apps</a>: Use items in other apps, scripts and Terminal.</li>
+        <li><a href="/magic-wand/docs/lists/">Lists</a>: Save a sidebar, tab bar or other list as one item, then move through its entries.</li>
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/links/" rel="prev">← Links and Other Apps</a>
+        <a href="/magic-wand/docs/assistants/" rel="next">AI Assistants →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

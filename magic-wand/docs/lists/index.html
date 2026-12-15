@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lists — Magic Wand Help</title>
+  <meta name="description" content="Save a sidebar, tab bar or other list as one item, then move through its entries.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/lists/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Lists — Magic Wand Help">
+  <meta property="og:description" content="Save a sidebar, tab bar or other list as one item, then move through its entries.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/lists/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Lists</h1>
+    <p class="intro">Save a sidebar, tab bar or other list as one item, then move through its entries.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#save-a-list">Save a list</a>
+        <a href="#move-through-a-list">Move through a list</a>
+        <a href="#how-the-current-entry-is-determined">How the current entry is determined</a>
+        <a href="#folders-in-a-list">Folders in a list</a>
+        <a href="#use-a-list-in-other-apps">Use a list in other apps</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="save-a-list">Save a list</h2>
+      <ol>
+        <li>Press ⌃⌥⌘W and point at an entry in the list.</li>
+        <li>Press ↑ until the whole list is outlined.</li>
+        <li>Click, then click Save on the shelf.</li>
+      </ol>
+      <p>You can also select “Save as a list” in the name card. To change a saved item into a list, select it in the library and click Make List. To change it back, click Use a Single Entry.</p>
+
+      <h2 id="move-through-a-list">Move through a list</h2>
+      <p>Select the list in the library. Click Previous or Next, or choose an entry from the Go To menu.</p>
+      <p>Under Shortcuts in the inspector, you can record shortcuts for the next, previous, first and last entries.</p>
+      <p>Next stops at the last entry, and Previous stops at the first. If a list shows more than 300 entries, it can't be read.</p>
+
+      <h2 id="how-the-current-entry-is-determined">How the current entry is determined</h2>
+      <p>Next and Previous start from the current entry. Magic Wand uses the first of the following that's available:</p>
+      <ol>
+        <li>The entry that the app reports as selected.</li>
+        <li>The entry that links to the open page.</li>
+        <li>The entry whose name is in the window's title.</li>
+        <li>The entry that Magic Wand last used, if the window hasn't changed since.</li>
+      </ol>
+      <p>If none is available, Next goes to the first entry and Previous goes to the last.</p>
+
+      <h2 id="folders-in-a-list">Folders in a list</h2>
+      <p>Next, Previous, First and Last skip folders. Entries in an open folder are included. To include the entries in a closed folder, open the folder.</p>
+      <p>To open or close a folder, go to it by number or name.</p>
+
+      <h2 id="use-a-list-in-other-apps">Use a list in other apps</h2>
+      <p>In the inspector, Copy Link copies a link to the next entry. The Copy As menu has links to the previous, first and last entries. To go to an entry by number or name, use the Move in List action in the Shortcuts app, or write the link as described in Links and Other Apps.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/links/">Links and Other Apps</a>: Use items in other apps, scripts and Terminal.</li>
+        <li><a href="/magic-wand/docs/shortcuts-app/">Shortcuts App</a>: Use Magic Wand items in the shortcuts you create with the Shortcuts app.</li>
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/item-shortcuts/" rel="prev">← Shortcuts for Items</a>
+        <a href="/magic-wand/docs/changes/" rel="next">When an App Changes →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting — Magic Wand Help</title>
+  <meta name="description" content="Solve problems with Accessibility access, shortcuts and items, and contact support.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/troubleshooting/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Troubleshooting — Magic Wand Help">
+  <meta property="og:description" content="Solve problems with Accessibility access, shortcuts and items, and contact support.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/troubleshooting/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Troubleshooting</h1>
+    <p class="intro">Solve problems with Accessibility access, shortcuts and items, and contact support.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#magic-wand-doesn-t-have-accessibility-access">Magic Wand doesn't have Accessibility access</a>
+        <a href="#a-control-isn-t-outlined">A control isn't outlined</a>
+        <a href="#a-shortcut-doesn-t-work">A shortcut doesn't work</a>
+        <a href="#an-item-isn-t-found">An item isn't found</a>
+        <a href="#an-item-often-needs-confirmation">An item often needs confirmation</a>
+        <a href="#a-message-about-a-file-appears-in-the-menu">A message about a file appears in the menu</a>
+        <a href="#an-update-can-t-be-installed">An update can't be installed</a>
+        <a href="#magic-wand-quit-unexpectedly">Magic Wand quit unexpectedly</a>
+        <a href="#send-feedback">Send feedback</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="magic-wand-doesn-t-have-accessibility-access">Magic Wand doesn't have Accessibility access</h2>
+      <ol>
+        <li>Open System Settings › Privacy &amp; Security › Accessibility.</li>
+        <li>Turn on Magic Wand. If it isn't listed, click + and add it.</li>
+        <li>If Magic Wand is turned on but still doesn't have access, select it, click −, then add it again. This can be necessary after an update.</li>
+      </ol>
+
+      <h2 id="a-control-isn-t-outlined">A control isn't outlined</h2>
+      <p>Hold Option to outline the exact element under the pointer, or press ↑ to outline the list that contains it. Some apps, such as games, don't provide information about their controls. These controls can't be captured.</p>
+
+      <h2 id="a-shortcut-doesn-t-work">A shortcut doesn't work</h2>
+      <ul>
+        <li>Make sure that Magic Wand is open. To open it automatically, turn on “Open at login” in Settings › General.</li>
+        <li>Make sure that the item's app or website is open.</li>
+        <li>Select the item in the library and check Works in. The shortcut may work only in one app or on one website or page.</li>
+        <li>Check for a message under the shortcut in the inspector. Another app may use the shortcut.</li>
+        <li>If the item is locked, enter a license key or delete another item.</li>
+      </ul>
+
+      <h2 id="an-item-isn-t-found">An item isn't found</h2>
+      <p>Select the item in the library and check Result. If the control is in a menu, another tab or a closed pane, show it and try again. If the app changed, choose Item › Repair… and click the control.</p>
+
+      <h2 id="an-item-often-needs-confirmation">An item often needs confirmation</h2>
+      <p>Select the item in the library, choose Item › Repair… and click the control. To learn how items are matched, see When an App Changes.</p>
+
+      <h2 id="a-message-about-a-file-appears-in-the-menu">A message about a file appears in the menu</h2>
+      <p>Magic Wand can't read or save one of its files. Click Show in Finder to locate the file. To restore a backup, see Privacy and Your Data.</p>
+
+      <h2 id="an-update-can-t-be-installed">An update can't be installed</h2>
+      <ul>
+        <li>Make sure that Magic Wand is in the Applications folder. If you opened it from a disk image or the Downloads folder, quit it, move it to Applications and open it again.</li>
+        <li>Make sure your Mac is connected to the internet, and that a firewall or network filter doesn't block deposombe.com or github.com.</li>
+        <li>If the problem continues, download Magic Wand from deposombe.com and replace the copy in the Applications folder. Your items and settings are kept.</li>
+      </ul>
+
+      <h2 id="magic-wand-quit-unexpectedly">Magic Wand quit unexpectedly</h2>
+      <p>When you open Magic Wand again, it offers to send a crash report. Click Send Report, then send the message that opens in your mail app. To read the report first, click Show Report. To close the window without sending, click Don't Send.</p>
+      <p>To stop these offers, turn off “Offer to send a crash report” in Settings › General. If Magic Wand quits several times soon after opening, the offers stop until you update Magic Wand or macOS.</p>
+      <p>If Magic Wand doesn't open, download it again from deposombe.com and replace the copy in the Applications folder. Your items and settings are kept. If the problem continues, open Console, select Crash Reports and send the most recent Magic Wand report to support@deposombe.com.</p>
+
+      <h2 id="send-feedback">Send feedback</h2>
+      <ol>
+        <li>Choose Help › Send Feedback….</li>
+        <li>Select Problem, Idea or Other, then enter your message.</li>
+        <li>Click Send Feedback, then send the message that opens in your mail app.</li>
+      </ol>
+      <p>To use email in a web browser, click Copy Message, then paste it into a message to support@deposombe.com.</p>
+      <p>A problem report includes technical details, such as software versions, the number of items and recent crash records. To view them, click Show Details. To leave them out, deselect “Include technical details”.</p>
+      <p>Support replies within two days.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/privacy/">Privacy and Your Data</a>: What Magic Wand reads, saves and sends, and how to restore deleted items.</li>
+        <li><a href="/magic-wand/docs/changes/">When an App Changes</a>: How Magic Wand finds an item after its app moves, renames or hides the control.</li>
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/accessibility/" rel="prev">← Accessibility</a>
+        <span></span>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

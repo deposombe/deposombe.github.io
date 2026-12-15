@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When an App Changes — Magic Wand Help</title>
+  <meta name="description" content="How Magic Wand finds an item after its app moves, renames or hides the control.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/changes/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="When an App Changes — Magic Wand Help">
+  <meta property="og:description" content="How Magic Wand finds an item after its app moves, renames or hides the control.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/changes/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>When an App Changes</h1>
+    <p class="intro">How Magic Wand finds an item after its app moves, renames or hides the control.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#controls-that-moved">Controls that moved</a>
+        <a href="#confirm-an-item">Confirm an item</a>
+        <a href="#if-an-item-isn-t-on-screen">If an item isn't on screen</a>
+        <a href="#repair-an-item">Repair an item</a>
+        <a href="#if-an-item-s-name-changes">If an item's name changes</a>
+        <a href="#automatic-checks">Automatic checks</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="controls-that-moved">Controls that moved</h2>
+      <p>If a control has moved and Magic Wand identifies it with certainty, it uses the control and saves the new location. To undo the change, select the item in the library and choose Item › Put Back.</p>
+      <p>To confirm each new location yourself, select the item and turn off “Find it automatically” under If the Control Changes.</p>
+
+      <h2 id="confirm-an-item">Confirm an item</h2>
+      <p>If the match isn't certain, a card appears with a question such as Is this “Send”? Nothing is pressed until you respond. Check the control shown on the card, then do any of the following:</p>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Return</kbd></td><td>Use This: uses the control and saves its location.</td></tr>
+            <tr><td><kbd>← →</kbd></td><td>Show other possible matches.</td></tr>
+            <tr><td><kbd>P</kbd></td><td>Point at It…: lets you select the control.</td></tr>
+            <tr><td><kbd>Escape</kbd></td><td>Not Now: closes the card.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>To show the control in its window, click Show.</p>
+      <p>When you confirm a control, Magic Wand also saves what changed. The same kind of change doesn't need confirmation again, unless several controls have the same name.</p>
+      <p>If you click Not Now twice for the same control, it's no longer suggested. Repair the item in the library.</p>
+      <p class="note">The card closes after 30 seconds, or after 45 seconds when VoiceOver, Switch Control or Full Keyboard Access is on. If the item was used by a link or another app, click the card before you use the keyboard.</p>
+
+      <h2 id="if-an-item-isn-t-on-screen">If an item isn't on screen</h2>
+      <p>If no control matches, the card shows the closest similar control. The item may be in a menu, another tab or a closed pane. Show the control in its app, then use the item again.</p>
+      <p>If the app renamed and moved the control and the card shows the correct one, click Use This. The Return key isn't available on this card.</p>
+      <p class="note">If a button is sometimes inside a menu, save two items: one for the button that opens the menu and one for the menu item.</p>
+
+      <h2 id="repair-an-item">Repair an item</h2>
+      <ol>
+        <li>Select the item in the library and press ⌘R.</li>
+        <li>Click the control in its app.</li>
+      </ol>
+      <p>The item keeps its name, shortcut and link. To return to the previous control, choose Item › Put Back or Edit › Undo.</p>
+
+      <h2 id="if-an-item-s-name-changes">If an item's name changes</h2>
+      <p>To use the control in the item's position even if its name is different, select the item and turn on “Use it when its name changes” under If the Control Changes. The library then shows the result “Found by position”.</p>
+
+      <h2 id="automatic-checks">Automatic checks</h2>
+      <p>When you switch to an app, Magic Wand checks the location of the items you use most in that app, and saves new locations that are certain. Items aren't checked in Low Power Mode. To turn off these checks, turn off “Check items when their app becomes active” in Settings › Wand.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/library/">Library</a>: Find, change, use and repair the items you saved.</li>
+        <li><a href="/magic-wand/docs/web-pages/">Web Pages</a>: Use controls on web pages in any browser.</li>
+        <li><a href="/magic-wand/docs/troubleshooting/">Troubleshooting</a>: Solve problems with Accessibility access, shortcuts and items, and contact support.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/lists/" rel="prev">← Lists</a>
+        <a href="/magic-wand/docs/web-pages/" rel="next">Web Pages →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

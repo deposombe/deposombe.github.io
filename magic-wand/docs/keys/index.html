@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard Shortcuts — Magic Wand Help</title>
+  <meta name="description" content="Keyboard shortcuts and other keys you can use in Magic Wand.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/keys/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Keyboard Shortcuts — Magic Wand Help">
+  <meta property="og:description" content="Keyboard shortcuts and other keys you can use in Magic Wand.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/keys/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Keyboard Shortcuts</h1>
+    <p class="intro">Keyboard shortcuts and other keys you can use in Magic Wand.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#in-any-app">In any app</a>
+        <a href="#with-the-wand">With the wand</a>
+        <a href="#in-x-ray">In X-ray</a>
+        <a href="#in-cards">In cards</a>
+        <a href="#in-the-library">In the library</a>
+        <a href="#in-help-and-feedback">In Help and feedback</a>
+        <a href="#in-all-magic-wand-windows">In all Magic Wand windows</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="in-any-app">In any app</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>⌃⌥⌘W</kbd></td><td>Captures a control. You can change this shortcut in Settings › Wand.</td></tr>
+            <tr><td><kbd>⌃⌥⌘X</kbd></td><td>Shows or hides X-ray. You can change this shortcut in Settings › Wand.</td></tr>
+            <tr><td><kbd>⌃⌥⌘L</kbd></td><td>Opens the library.</td></tr>
+            <tr><td><kbd>⌃⌥1 to ⌃⌥9</kbd></td><td>Use the quick keys saved for the app or website.</td></tr>
+            <tr><td><kbd>⌃⌥0</kbd></td><td>Shows the quick keys for the app or website. Available after you save a quick key.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="with-the-wand">With the wand</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Click or Return</kbd></td><td>Captures the outlined control.</td></tr>
+            <tr><td><kbd>1 to 9</kbd></td><td>Saves the outlined control with a quick key.</td></tr>
+            <tr><td><kbd>⌥ (hold) or ↓</kbd></td><td>Outlines the exact element under the pointer.</td></tr>
+            <tr><td><kbd>↑</kbd></td><td>Returns to the suggested control. Press again to outline the list that contains it.</td></tr>
+            <tr><td><kbd>⌥-click</kbd></td><td>Captures the exact element under the pointer.</td></tr>
+            <tr><td><kbd>Escape</kbd></td><td>Cancels the capture.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="in-x-ray">In X-ray</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Click or Return</kbd></td><td>Captures the control under the pointer. X-ray stays open.</td></tr>
+            <tr><td><kbd>1 to 9</kbd></td><td>Saves the control under the pointer with a quick key.</td></tr>
+            <tr><td><kbd>⌥ (hold) or ↓</kbd></td><td>Shows all elements in the window and outlines the exact element under the pointer.</td></tr>
+            <tr><td><kbd>↑</kbd></td><td>Outlines the list that contains the control.</td></tr>
+            <tr><td><kbd>Tab</kbd></td><td>Opens the list of controls.</td></tr>
+            <tr><td><kbd>⌘R</kbd></td><td>Reads the window again.</td></tr>
+            <tr><td><kbd>Escape</kbd></td><td>Closes X-ray.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In the list of controls, press ↑ or ↓ to select a control, Return to capture it, a number to save it with a quick key, and ⌘F to search. Escape clears the search, then closes X-ray.</p>
+
+      <h2 id="in-cards">In cards</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Return</kbd></td><td>Saves the item in the name card, uses the control when you confirm an item, or uses the selected item in a list of items.</td></tr>
+            <tr><td><kbd>Escape</kbd></td><td>Closes the card.</td></tr>
+            <tr><td><kbd>← →</kbd></td><td>Show other possible matches when you confirm an item.</td></tr>
+            <tr><td><kbd>P</kbd></td><td>Lets you select the control when you confirm an item.</td></tr>
+            <tr><td><kbd>↑ ↓</kbd></td><td>Select an item when several items share a shortcut.</td></tr>
+            <tr><td><kbd>1 to 9</kbd></td><td>Uses an item when several items share a shortcut, or in the list of quick keys.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="in-the-library">In the library</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>⌘F</kbd></td><td>Moves to the search field.</td></tr>
+            <tr><td><kbd>Return</kbd></td><td>Edits the name of the selected item, or opens the name card for the selected capture.</td></tr>
+            <tr><td><kbd>⌘↩</kbd></td><td>Uses the selected item.</td></tr>
+            <tr><td><kbd>⌘R</kbd></td><td>Repairs the selected item.</td></tr>
+            <tr><td><kbd>⌥⌘C</kbd></td><td>Copies the links of the selected items.</td></tr>
+            <tr><td><kbd>⌘C</kbd></td><td>Copies the names of the selected items.</td></tr>
+            <tr><td><kbd>Delete</kbd></td><td>Deletes the selected items or captures.</td></tr>
+            <tr><td><kbd>⌘Z</kbd></td><td>Undoes the last change.</td></tr>
+            <tr><td><kbd>⇧⌘Z</kbd></td><td>Redoes the last change.</td></tr>
+            <tr><td><kbd>⌃⌘S</kbd></td><td>Shows or hides the sidebar.</td></tr>
+            <tr><td><kbd>⌥⌘I</kbd></td><td>Shows or hides the inspector.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="in-help-and-feedback">In Help and feedback</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>⌘F</kbd></td><td>Searches Help.</td></tr>
+            <tr><td><kbd>⌘[</kbd></td><td>Goes back to the previous page.</td></tr>
+            <tr><td><kbd>⌘]</kbd></td><td>Goes to the next page, after you go back.</td></tr>
+            <tr><td><kbd>⌃⌘S</kbd></td><td>Shows or hides the sidebar.</td></tr>
+            <tr><td><kbd>⌘↩</kbd></td><td>Sends the report or the message in the crash report and feedback windows.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="in-all-magic-wand-windows">In all Magic Wand windows</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>⌘,</kbd></td><td>Opens Settings.</td></tr>
+            <tr><td><kbd>⌘?</kbd></td><td>Opens Magic Wand Help.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Your shortcuts are available only while Magic Wand is open, so ⌘Q isn't assigned. To quit, choose Magic Wand › Quit Magic Wand, or click the Magic Wand icon in the menu bar and choose Quit Magic Wand.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/quick-keys/">Quick Keys</a>: Save a control with a number from 1 to 9, then use it with ⌃⌥ and that number.</li>
+        <li><a href="/magic-wand/docs/item-shortcuts/">Shortcuts for Items</a>: Assign a keyboard shortcut to an item and choose where it works.</li>
+        <li><a href="/magic-wand/docs/accessibility/">Accessibility</a>: Use Magic Wand with VoiceOver, Voice Control, Switch Control and Full Keyboard Access.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/license/" rel="prev">← License</a>
+        <a href="/magic-wand/docs/privacy/" rel="next">Privacy and Your Data →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

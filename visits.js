@@ -4,6 +4,7 @@
   const CHECKOUTS = {
     polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW: "rapidfire",
     polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR: "cinnamon",
+    polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT: "magic-wand",
   };
   const OUTBOUND = {
     "youtube.com": "youtube", "www.youtube.com": "youtube", "github.com": "github", "x.com": "x",
@@ -76,10 +77,10 @@
     if (url.protocol === "mailto:") return event(`email-support@${place}`);
     if (url.origin === location.origin) {
       const target = url.pathname;
-      const app = target.match(/^\/(rapidfire|cinnamon)\/$/);
+      const app = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
       if (app && target !== path && url.hash === "#buy") return event(`get-${app[1]}@${place}`);
       if (app && target !== path) return event(`open-${app[1]}@${place}`);
-      const docs = target.match(/^\/(rapidfire|cinnamon)\/docs\/$/);
+      const docs = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/docs\/$/);
       if (docs && !path.includes("/docs/")) return event(`docs-${docs[1]}@${place}`);
       if (target === "/rapidfire/tour/" && target !== path) return event(`open-tour@${place}`);
       if (target === "/" && path.includes("/docs/")) return event(`docs-to-home@${page}`);
@@ -166,7 +167,7 @@
     });
 
     const price = document.querySelector("main h2#price");
-    const app = path.match(/^\/(rapidfire|cinnamon)\/$/);
+    const app = path.match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
     if (price && app && "IntersectionObserver" in window) {
       const watch = new IntersectionObserver(([entry]) => {
         if (!entry.isIntersecting) return;

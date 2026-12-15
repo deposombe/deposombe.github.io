@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — Deposombe</title>
-  <meta name="description" content="How to reach Deposombe, and answers for Rapidfire and Cinnamon: where their data is, removing it, licenses, refunds and invoices.">
+  <meta name="description" content="How to reach Deposombe, and answers for Rapidfire, Cinnamon and Magic Wand: where their data is, removing it, licenses and refunds.">
   <link rel="canonical" href="https://deposombe.com/support/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Deposombe">
   <meta property="og:title" content="Support — Deposombe">
-  <meta property="og:description" content="How to reach Deposombe, and answers for Rapidfire and Cinnamon: where their data is, removing it, licenses, refunds and invoices.">
+  <meta property="og:description" content="How to reach Deposombe, and answers for Rapidfire, Cinnamon and Magic Wand: where their data is, removing it, licenses and refunds.">
   <meta property="og:url" content="https://deposombe.com/support/">
   <meta property="og:image" content="https://deposombe.com/og.png">
   <meta property="og:image:width" content="1200">
@@ -56,9 +56,10 @@
 
     <div class="doc">
       <p>From Rapidfire 1.0.5, the quickest way is Help › Report a Problem in the app (also in its menu bar icon's menu): it writes the email with the versions filled in. After a crash, Rapidfire offers the same the next time it opens.</p>
+      <p>In Magic Wand it is <strong>Send Feedback…</strong>, in the menu bar icon's menu and the Help menu.</p>
       <p>Writing by hand, helpful to include:</p>
       <ul>
-        <li>the app and its version (About Rapidfire or About Cinnamon, in the menu bar icon's menu) and the macOS version,</li>
+        <li>the app and its version (About Rapidfire, About Cinnamon or About Magic Wand, in the menu bar icon's menu) and the macOS version,</li>
         <li>what was done, what was expected, and what happened instead,</li>
         <li>a screenshot or a short screen recording, if it shows the problem,</li>
         <li>for sync problems in Rapidfire: Settings › Sync › Copy Sync Report, pasted into the mail,</li>
@@ -69,6 +70,7 @@
       <nav class="toc" aria-label="On this page">
         <a href="#rapidfire">Rapidfire</a>
         <a href="#cinnamon">Cinnamon</a>
+        <a href="#magic-wand">Magic Wand</a>
         <a href="#licenses">Licenses and refunds</a>
         <a href="#press">Press and reviews</a>
       </nav>
@@ -168,8 +170,54 @@
         <li>In System Settings › Privacy &amp; Security, remove Cinnamon from Input Monitoring and from Accessibility.</li>
       </ol>
 
+      <h2 id="magic-wand">Magic Wand</h2>
+      <p>Magic Wand 1.0 was released on 15 December 2026. Requires macOS 15 Sequoia or later.</p>
+      <p class="links"><a href="/magic-wand/#download">Download</a> <a href="/magic-wand/docs/">Magic Wand Help</a> <a href="/magic-wand/docs/keys/">Keyboard shortcuts</a> <a href="/magic-wand/docs/troubleshooting/">Troubleshooting</a></p>
+
+      <h3>Known issues</h3>
+      <ul>
+        <li>Some apps, such as games and some design tools, don't tell macOS about their controls. Those controls can't be captured.</li>
+        <li>While a password field has the keyboard, number keys are paused. Click controls instead.</li>
+        <li>A list that shows more than 300 entries can't be read.</li>
+      </ul>
+
+      <h3>How to install and update?</h3>
+      <p>Open the disk image and drag Magic Wand to the Applications folder, then open it from there. Or with Homebrew, the two lines on <a href="/magic-wand/">Magic Wand's page</a>. Magic Wand looks for a new version once a day and offers it in the menu bar icon's menu; <strong>Check for Updates…</strong> looks at once. A copy run from the disk image or from the Downloads folder can't update itself.</p>
+
+      <h3>A shortcut does nothing.</h3>
+      <p>See <a href="/magic-wand/docs/troubleshooting/">Troubleshooting</a> in Magic Wand Help. Most often the Accessibility permission is missing. If Magic Wand's switch is already on in System Settings › Privacy &amp; Security › Accessibility, turn it off and on.</p>
+
+      <h3>The app changed, and an item isn't found.</h3>
+      <p>Select the item in the library, press ⌘R and click the control in its app. The item keeps its name, shortcut and link. See <a href="/magic-wand/docs/changes/">When an App Changes</a>.</p>
+
+      <h3>Where are the items stored?</h3>
+      <p>In one file, <code>library.json</code>, in <code>~/Library/Application Support/Magic Wand</code> (in Finder: Go › Go to Folder…). Copies are in the <code>Backups</code> folder next to it, for 30 days: one from before the first change of each day, and one from before items were deleted.</p>
+
+      <h3>How to get deleted items back?</h3>
+      <p><strong>Edit › Undo</strong> in the library, until Magic Wand quits. After that, from a backup: quit Magic Wand, move <code>library.json</code> aside, copy the backup wanted from <code>Backups</code> into its place, name it <code>library.json</code>, and open Magic Wand again.</p>
+
+      <h3>“The library can't be changed”.</h3>
+      <p>Magic Wand couldn't read or save its file, and doesn't write over it. <strong>Show in Finder</strong>, beside the message in the menu bar icon's menu, shows it. If the file is a link to a drive that isn't connected, connect it, then quit and open Magic Wand. Otherwise put a backup back as above.</p>
+
+      <h3>Magic Wand doesn't open.</h3>
+      <p>Download it again and replace the one in Applications. Items and settings are kept. If it still doesn't open, open the Console app, choose Crash Reports, select the latest one named Magic Wand, and send it to support@deposombe.com.</p>
+
+      <h3>What works without a license?</h3>
+      <p>Every feature, for up to 20 items, with no time limit. A list counts as one item, and unsaved captures don't count. If there are more than 20 items and no license, the 20 saved first work; the others are kept, locked, and work again with a license.</p>
+
+      <h3>Does Magic Wand need to be online?</h3>
+      <p>Only to activate a key and to remove a license. A connection is also used to look for updates once a day and, with a license key, to confirm the license about once a day. A license works for 30 days without a connection.</p>
+
+      <h3>How to remove Magic Wand and all its data?</h3>
+      <ol>
+        <li>If a license is on the Mac, use <strong>Remove License…</strong> (Settings › License) first, to free its place for another Mac.</li>
+        <li>If Open at login is on, turn it off (Settings › General). Quit Magic Wand and move it from Applications to the Trash.</li>
+        <li>In Finder choose Go › Go to Folder… and move these to the Trash: <code>~/Library/Application Support/Magic Wand</code>, <code>~/Library/Caches/com.deposombe.MagicWand</code> and <code>~/Library/Preferences/com.deposombe.MagicWand.plist</code>.</li>
+        <li>In System Settings › Privacy &amp; Security › Accessibility, remove Magic Wand.</li>
+      </ol>
+
       <h2 id="licenses">Licenses and refunds</h2>
-      <p>For Rapidfire and Cinnamon alike. Each app has its own license: Rapidfire $20, Cinnamon $15, each one-time and for 3 Macs.</p>
+      <p>For Rapidfire, Cinnamon and Magic Wand alike. Each app has its own license: Rapidfire $20, Cinnamon $15, Magic Wand $20, each one-time and for 3 Macs.</p>
       <ul>
         <li><strong>Lost license key:</strong> it is in the email from Polar and in the <a href="https://polar.sh/deposombe/portal">Polar customer portal</a>, under the email used to pay. Or write to support@deposombe.com from that email.</li>
         <li><strong>New Mac:</strong> one license works on 3 Macs. Remove License on a Mac no longer in use frees its place (that Mac must be online); so does the customer portal, where each Mac is listed under the name Settings › License shows as This Mac. Write to support@deposombe.com if that Mac is gone.</li>
@@ -186,7 +234,7 @@
       </ul>
 
       <h2 id="press">Press and reviews</h2>
-      <p>Free licenses for Rapidfire and Cinnamon are available for reviewers and press. Write to support@deposombe.com with a link to where the review will appear.</p>
+      <p>Free licenses for Rapidfire, Cinnamon and Magic Wand are available for reviewers and press. Write to support@deposombe.com with a link to where the review will appear.</p>
     </div>
   </main>
 

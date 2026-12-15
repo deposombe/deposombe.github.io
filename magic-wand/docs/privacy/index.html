@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy and Your Data — Magic Wand Help</title>
+  <meta name="description" content="What Magic Wand reads, saves and sends, and how to restore deleted items.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/privacy/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Privacy and Your Data — Magic Wand Help">
+  <meta property="og:description" content="What Magic Wand reads, saves and sends, and how to restore deleted items.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/privacy/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Privacy and Your Data</h1>
+    <p class="intro">What Magic Wand reads, saves and sends, and how to restore deleted items.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#information-that-magic-wand-reads">Information that Magic Wand reads</a>
+        <a href="#where-information-is-saved">Where information is saved</a>
+        <a href="#information-that-is-sent">Information that is sent</a>
+        <a href="#restore-items-from-a-backup">Restore items from a backup</a>
+        <a href="#if-a-file-can-t-be-read">If a file can't be read</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="information-that-magic-wand-reads">Information that Magic Wand reads</h2>
+      <p>Magic Wand uses macOS accessibility features to read the names, types and locations of controls in other apps. It reads them when you capture a control, use an item or open X-ray, when an AI assistant makes a request and, if automatic checks are on, when you switch to an app.</p>
+      <ul>
+        <li>What you type isn't recorded, and password fields aren't read.</li>
+        <li>The contents of text fields aren't saved, except for a field that is the name of a list entry, such as a file name.</li>
+        <li>Screenshots aren't taken.</li>
+        <li>Web addresses are saved without the part after ? or #, and without user names and passwords.</li>
+        <li>Information that X-ray reads is discarded when X-ray closes, except for the controls you capture.</li>
+        <li>Magic Wand doesn't read its own windows.</li>
+      </ul>
+
+      <h2 id="where-information-is-saved">Where information is saved</h2>
+      <p>Items, captures and settings are saved on your Mac, in ~/Library/Application Support/Magic Wand.</p>
+      <p>Crash records are kept for 30 days. They don't contain the names of items, apps, windows or pages. If you turn off “Offer to send a crash report” in Settings › General, crash records aren't kept.</p>
+
+      <h2 id="information-that-is-sent">Information that is sent</h2>
+      <p>If you enter a license key, Magic Wand confirms it with Polar's license server. To learn what is sent, see License.</p>
+      <p>To check for updates, Magic Wand connects to deposombe.com. Updates are downloaded from github.com. These servers receive your internet address and the version of Magic Wand, but no information about your items or apps. To stop automatic checks, turn off “Check for updates automatically” in Settings › General.</p>
+      <p>Crash reports and feedback are sent by email when you send the message in your mail app or web browser.</p>
+      <p>AI assistants on this Mac receive information only while “Allow AI assistants” is on. See AI Assistants.</p>
+
+      <h2 id="restore-items-from-a-backup">Restore items from a backup</h2>
+      <p>To undo recent changes, choose Edit › Undo in the library before you quit Magic Wand. For older changes, use a copy from the Backups folder. Magic Wand copies a file before the first change of each day, before items are deleted, when the file can't be read and when the file was changed outside Magic Wand. Copies are kept for 30 days, up to the 50 most recent of each kind. Unsaved captures aren't included in the daily copies.</p>
+      <ol>
+        <li>Quit Magic Wand.</li>
+        <li>In the Finder, choose Go › Go to Folder… and enter ~/Library/Application Support/Magic Wand.</li>
+        <li>Move library.json to another folder.</li>
+        <li>Copy a backup from the Backups folder to the Magic Wand folder, and rename the copy library.json.</li>
+        <li>Open Magic Wand.</li>
+      </ol>
+
+      <h2 id="if-a-file-can-t-be-read">If a file can't be read</h2>
+      <p>If Magic Wand can't read the library file, a message appears in the Magic Wand icon's menu, and the library can't be changed. Click Show in Finder, then repair the file or restore a backup. If the file is on a disk that isn't connected, connect the disk and open Magic Wand again.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/web-pages/">Web Pages</a>: Use controls on web pages in any browser.</li>
+        <li><a href="/magic-wand/docs/assistants/">AI Assistants</a>: Allow an AI assistant on your Mac to find and use your items.</li>
+        <li><a href="/magic-wand/docs/troubleshooting/">Troubleshooting</a>: Solve problems with Accessibility access, shortcuts and items, and contact support.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/keys/" rel="prev">← Keyboard Shortcuts</a>
+        <a href="/magic-wand/docs/accessibility/" rel="next">Accessibility →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

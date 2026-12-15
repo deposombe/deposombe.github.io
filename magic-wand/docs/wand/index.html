@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capture with the Wand — Magic Wand Help</title>
+  <meta name="description" content="Point at a control in any app or web page and capture it.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/wand/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Capture with the Wand — Magic Wand Help">
+  <meta property="og:description" content="Point at a control in any app or web page and capture it.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/wand/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Capture with the Wand</h1>
+    <p class="intro">Point at a control in any app or web page and capture it.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#capture-a-control">Capture a control</a>
+        <a href="#select-a-different-control">Select a different control</a>
+        <a href="#capture-without-the-pointer">Capture without the pointer</a>
+        <a href="#while-a-password-field-is-active">While a password field is active</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="capture-a-control">Capture a control</h2>
+      <ol>
+        <li>Press ⌃⌥⌘W, or click the Magic Wand icon in the menu bar and choose Capture….</li>
+        <li>Move the pointer over a control. The control is outlined, and a label shows its name and type.</li>
+        <li>Click, or press Return. The capture appears on the shelf at the bottom right of the screen.</li>
+      </ol>
+      <p>To cancel, press Escape. Capturing also ends after 30 seconds without pointer movement.</p>
+      <p class="note">You can change the wand's shortcut in Settings › Wand. These pages show the default shortcuts.</p>
+
+      <h2 id="select-a-different-control">Select a different control</h2>
+      <p>Magic Wand outlines the control that contains the pointer, such as a button when you point at its text. To change the selection, do any of the following:</p>
+      <ul>
+        <li>Outline the exact element under the pointer: Hold Option, or press ↓.</li>
+        <li>Return to the suggested control: Release Option, or press ↑.</li>
+        <li>Outline the list that contains the control: Press ↑ again.</li>
+        <li>Capture the exact element under the pointer: Option-click it.</li>
+      </ul>
+      <p>If you keep the pointer still, the label shows the other elements you can select and their keys.</p>
+
+      <h2 id="capture-without-the-pointer">Capture without the pointer</h2>
+      <p>Click the Magic Wand icon in the menu bar and choose Capture Keyboard Focus. Magic Wand captures the control that has the keyboard focus or, in a sidebar or table, the selected row.</p>
+      <p>When VoiceOver is on, the wand's shortcut captures the control that VoiceOver is on.</p>
+
+      <h2 id="while-a-password-field-is-active">While a password field is active</h2>
+      <p>The label shows “Keys paused”. Option and Escape remain available. To capture a control, click it.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/shelf/">Shelf and Name Card</a>: Test, name and save new captures at the bottom right of the screen.</li>
+        <li><a href="/magic-wand/docs/xray/">X-ray</a>: Show every control in a window, then capture controls or find them by name.</li>
+        <li><a href="/magic-wand/docs/quick-keys/">Quick Keys</a>: Save a control with a number from 1 to 9, then use it with ⌃⌥ and that number.</li>
+        <li><a href="/magic-wand/docs/lists/">Lists</a>: Save a sidebar, tab bar or other list as one item, then move through its entries.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/start/" rel="prev">← Getting Started</a>
+        <a href="/magic-wand/docs/xray/" rel="next">X-ray →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

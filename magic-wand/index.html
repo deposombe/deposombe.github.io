@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magic Wand for Mac — a keyboard shortcut for any button</title>
+  <meta name="description" content="Point at a button in any app or web page, press a number, and it has a keyboard shortcut. Free for 20 items. macOS 15 or later.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Magic Wand for Mac — a keyboard shortcut for any button">
+  <meta property="og:description" content="Point at a button in any app or web page, press a number, and it has a keyboard shortcut. Free for 20 items. macOS 15 or later.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/">
+  <meta property="og:image" content="https://deposombe.com/magic-wand/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="X-ray in Magic Wand: every button, row and link in an example music player is outlined and named, and the saved ones show their keyboard shortcuts.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Magic Wand",
+      "description": "Point at a button in any app or web page and give it a keyboard shortcut.",
+      "operatingSystem": "macOS 15 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://deposombe.com/magic-wand/",
+      "softwareVersion": "1.0",
+      "datePublished": "2026-12-15",
+      "downloadUrl": "https://github.com/deposombe/MagicWand-releases/releases/download/v1.0/MagicWand-1.0.dmg",
+      "offers": { "@type": "Offer", "price": "20.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT" },
+      "publisher": { "@type": "Organization", "name": "Deposombe", "url": "https://deposombe.com/" }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/copy.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=8">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="crumb"><a href="/#apps">Apps</a> › Magic Wand · Released</p>
+        <h1>Magic Wand</h1>
+        <p class="intro">Point at any button. Now it has a keyboard shortcut.</p>
+        <p class="lead">Press ⌃⌥⌘W, point at a button in any app or web page, and press a number. From then on ⌃⌥ and that number press the button for you. Magic Wand finds it again each time, also after the app has moved it.</p>
+        <div class="get" id="buy">
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0/MagicWand-1.0.dmg">Download free</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT">Buy a license · $20</a></p>
+          <div class="brew">
+            <code>brew trust --cask deposombe/tap/magic-wand<br>brew install --cask deposombe/tap/magic-wand</code>
+            <button class="copy" type="button" aria-label="Copy the Homebrew commands" data-copy="brew trust --cask deposombe/tap/magic-wand&#10;brew install --cask deposombe/tap/magic-wand">Copy</button>
+          </div>
+          <p class="get-note">Free for 20 items, with every feature and no time limit. One payment for as many as you like.</p>
+        </div>
+        <p class="facts facts-after">Version 1.0, released 15 December 2026. Free to download; a license is $20, one-time, for 3 Macs.</p>
+      </div>
+      <div class="film">
+        <div class="shots-strip">
+          <figure>
+            <img src="/magic-wand/xray.jpg" width="1760" height="1280" alt="X-ray in Magic Wand: every button, row and link in an example music player is outlined and named, and the saved ones show their keyboard shortcuts.">
+            <figcaption>X-ray, over an example music player: everything that can have a shortcut, outlined. Saved ones show theirs.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc">
+      <p class="links"><a href="/magic-wand/docs/">Read the documentation</a></p>
+
+      <h2 id="privacy">Privacy and permissions</h2>
+      <ul>
+        <li>Magic Wand asks for one permission: Accessibility, to read what macOS says about a control and to press it for you.</li>
+        <li>No screenshots. It doesn't record what you type, and never reads what is in a password field.</li>
+        <li>Your items stay on your Mac. No account, no analytics, no advertising.</li>
+        <li>The only connections are the daily update check and, once a license key is entered, confirming the key with Polar.</li>
+      </ul>
+      <p class="links"><a href="/privacy/#magic-wand">Privacy in full</a></p>
+
+      <h2 id="wand">Point, press a number</h2>
+      <ul>
+        <li>Every app and every website has nine quick keys of its own: ⌃⌥1 can be Mute in one app and Archive in another.</li>
+        <li>Forgot which is which? ⌃⌥0 shows them.</li>
+        <li>Or record any shortcut you like, for one app, one website or everywhere.</li>
+      </ul>
+
+      <h2 id="x-ray">X-ray shows what's there</h2>
+      <ul>
+        <li>⌃⌥⌘X outlines every control in a window, with its name.</li>
+        <li>Click one to capture it, or press a number to give it a quick key.</li>
+        <li>Press Tab and type to find a control by name.</li>
+      </ul>
+
+      <h2 id="moves">When an app changes</h2>
+      <ul>
+        <li>An item is known by its name, its kind and what's around it, not by a spot on the screen. Windows can move and resize.</li>
+        <li>When a button has moved and there's no doubt which one it is, Magic Wand uses it and remembers the new place.</li>
+        <li>When there is doubt, it asks first and presses nothing.</li>
+        <li>An item that's lost is repaired by pointing once. Its name, shortcut and link stay.</li>
+      </ul>
+
+      <h2 id="lists">A whole sidebar, with two shortcuts</h2>
+      <p>Save a sidebar, a tab bar or another list as one item, and shortcuts for next and previous go through its entries.</p>
+
+      <h2 id="other-apps">Use it from the apps you already have</h2>
+      <ul>
+        <li>Actions for Apple's Shortcuts app.</li>
+        <li>A link for every item, for BetterTouchTool, Keyboard Maestro or anything else that opens a link.</li>
+        <li>A command for scripts that waits, and says whether it worked.</li>
+        <li>An AI assistant on your Mac can find and use your items, if you let it. Off until you turn it on.</li>
+        <li>Repair an item once, and everything that uses it works again.</li>
+      </ul>
+
+      <h2 id="accessibility">For every way of using a Mac</h2>
+      <p>With VoiceOver on, the wand captures what VoiceOver is on. Voice Control, Switch Control and keyboard-only use are supported. The <a href="/magic-wand/docs/accessibility/">accessibility page</a> has the details.</p>
+
+      <h2 id="download">Download</h2>
+      <p><a href="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0/MagicWand-1.0.dmg">Magic Wand 1.0</a> is a disk image of 7.2 MB. Open it and drag Magic Wand to the Applications folder. Magic Wand looks for new versions from then on.</p>
+      <p>With <a href="https://brew.sh">Homebrew</a>, the two lines at the top of this page do the same. Homebrew 7 and later install a cask from outside Homebrew's own collection only after it has been trusted; that is the first line. Older versions need only the second.</p>
+
+      <h2 id="price">Price</h2>
+      <p><strong>$20, one-time.</strong> One license works on 3 Macs.</p>
+      <table>
+        <thead><tr><th>Free</th><th>With a license</th></tr></thead>
+        <tbody>
+          <tr><td>20 items; a whole list counts as one</td><td>As many items as you like</td></tr>
+          <tr><td>Every feature, with no time limit</td><td>Nothing else is locked</td></tr>
+        </tbody>
+      </table>
+      <p><a class="btn" href="https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT">Buy a license · $20</a></p>
+      <p>The license key is sent by email as soon as the payment is made, and is also in <a href="https://polar.sh/deposombe/portal">Polar's customer portal</a>. It is entered in Settings › License.</p>
+      <p>Licenses are sold by <a href="https://polar.sh">Polar</a> (Polar Software, Inc.), the reseller and merchant of record: Polar is the seller, takes the payment and handles tax and invoices. It is a single payment; nothing renews.</p>
+      <p>Refunds within 14 days of the purchase, no reason needed: write to <a href="mailto:support@deposombe.com">support@deposombe.com</a>. Refunds are paid by Polar to the original payment method.</p>
+
+      <h2 id="questions">Questions</h2>
+      <h3>Does it work with every app?</h3>
+      <p>Magic Wand works with apps that tell macOS about their buttons. Most do. Some games and design tools don't. Try it free with yours.</p>
+      <h3>Does it work on web pages?</h3>
+      <p>Yes, in any browser. An item saved on a website works on that website only, and the same number can do something else on the next one.</p>
+      <h3>Does it record macros?</h3>
+      <p>No. Magic Wand finds and presses one control at a time. For several steps in a row, use its items in the Shortcuts app, a script or an automation app.</p>
+      <h3>Why does it need Accessibility?</h3>
+      <p>It is the permission macOS gives apps that read and press controls in other apps. Without it Magic Wand can't find a button. It is the only one it asks for.</p>
+      <h3>What exactly is free?</h3>
+      <p>Everything, for up to 20 items, with no time limit. A license removes the number. If a license is removed, the first 20 items saved go on working; the others are kept and work again with a license.</p>
+      <h3>Who makes Magic Wand?</h3>
+      <p>Deposombe, an independent software business registered in the EU; the <a href="/privacy/">privacy page</a> names it. Magic Wand is signed with Deposombe's Apple Developer ID and notarized by Apple. Licenses are sold through Polar, and <a href="/support/#magic-wand">support</a> answers within 48 hours.</p>
+
+      <h2 id="requirements">Requirements</h2>
+      <p>macOS 15 Sequoia or later. Made for Macs with Apple silicon; an Intel build is included in the same app.</p>
+
+      <h2 id="changes">Changes</h2>
+      <p><strong>1.0</strong>, 15 December 2026. The first release.</p>
+
+      <h2 id="more">More</h2>
+      <p class="links"><a href="/magic-wand/docs/">Documentation</a> <a href="/magic-wand/docs/keys/">Keyboard shortcuts</a> <a href="/privacy/#magic-wand">Privacy</a> <a href="/support/#magic-wand">Support</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

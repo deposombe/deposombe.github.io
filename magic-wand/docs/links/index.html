@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Links and Other Apps — Magic Wand Help</title>
+  <meta name="description" content="Magic Wand Help: Use items in other apps, scripts and Terminal.">
+  <link rel="canonical" href="https://deposombe.com/magic-wand/docs/links/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Links and Other Apps — Magic Wand Help">
+  <meta property="og:description" content="Magic Wand Help: Use items in other apps, scripts and Terminal.">
+  <meta property="og:url" content="https://deposombe.com/magic-wand/docs/links/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
+    <h1>Links and Other Apps</h1>
+    <p class="intro">Use items in other apps, scripts and Terminal.</p>
+    <p class="updated">Last updated 15 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#copy-a-link">Copy a link</a>
+        <a href="#use-a-link">Use a link</a>
+        <a href="#link-formats">Link formats</a>
+        <a href="#use-commands-in-a-script">Use commands in a script</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="copy-a-link">Copy a link</h2>
+      <ol>
+        <li>Select an item in the library.</li>
+        <li>Press ⌥⌘C, or click Copy Link in the inspector.</li>
+      </ol>
+      <p>The link continues to work after you rename or repair the item.</p>
+
+      <h2 id="use-a-link">Use a link</h2>
+      <ul>
+        <li>In BetterTouchTool, Keyboard Maestro or a similar app: Add an action that opens a URL, then paste the link.</li>
+        <li>In Terminal: Enter open -g followed by the link in quotation marks.</li>
+        <li>In a script: Choose Python, AppleScript, JavaScript (Node) or Terminal Command from the Copy As menu in the inspector.</li>
+      </ul>
+      <pre class="example"><code>open -g &quot;magicwand://use/ITEM-ID&quot;</code></pre>
+      <p>The -g option keeps Magic Wand in the background.</p>
+      <p class="note">If many links are opened at once, some are ignored. In a script, leave time between links, or use commands.</p>
+
+      <h2 id="link-formats">Link formats</h2>
+      <p>ITEM-ID is the item's identifier. It's included when you copy a link.</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><code>magicwand://use/ITEM-ID</code></td><td>Uses an item. For a list, goes to the next entry.</td></tr>
+            <tr><td><code>magicwand://list/ITEM-ID/next</code></td><td>Goes to the next entry in a list. You can also use previous, first and last.</td></tr>
+            <tr><td><code>magicwand://list/ITEM-ID/at/2</code></td><td>Goes to an entry by number. The first entry is 1.</td></tr>
+            <tr><td><code>magicwand://list/ITEM-ID/named/Archive</code></td><td>Goes to an entry by name. Encode spaces and special characters, as in My%20Files.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="use-commands-in-a-script">Use commands in a script</h2>
+      <p>A link doesn't return a result. In a script with several steps, use the magicwand command, which waits for each step and returns whether it succeeded.</p>
+      <p>In the inspector, choose one of these from the Copy As menu: Command That Returns the Result, Command That Moves the Keyboard Focus or Command That Returns the Location. In the table, COMMAND is the path at the beginning of the copied text.</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><code>COMMAND use ITEM-ID</code></td><td>Uses the item.</td></tr>
+            <tr><td><code>COMMAND focus ITEM-ID</code></td><td>Makes the item's app active and moves the keyboard focus to the item, such as a text field.</td></tr>
+            <tr><td><code>COMMAND where ITEM-ID</code></td><td>Prints the item's left, top, width and height. To print its center, add --center.</td></tr>
+            <tr><td><code>COMMAND text ITEM-ID</code></td><td>Prints the item's text. Password fields aren't read.</td></tr>
+            <tr><td><code>COMMAND entries ITEM-ID</code></td><td>Prints the names of a list's entries, one on each line.</td></tr>
+            <tr><td><code>COMMAND list ITEM-ID named Archive</code></td><td>Goes to an entry by name. You can also use next, previous, first and last, or at with a number.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The command exits with 0 if the step succeeded, 1 if it didn't, 2 if Magic Wand didn't respond and 64 if the command is incorrect. It waits up to 15 seconds. To change this, add --timeout and a number of seconds. To stop a shell script when a step fails, begin the script with set -e.</p>
+      <p class="note">To enter text, use focus first, and continue only if it exits with 0.</p>
+      <p class="note">The command is inside the Magic Wand app. If you move the app, copy the command again.</p>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/magic-wand/docs/shortcuts-app/">Shortcuts App</a>: Use Magic Wand items in the shortcuts you create with the Shortcuts app.</li>
+        <li><a href="/magic-wand/docs/lists/">Lists</a>: Save a sidebar, tab bar or other list as one item, then move through its entries.</li>
+        <li><a href="/magic-wand/docs/assistants/">AI Assistants</a>: Allow an AI assistant on your Mac to find and use your items.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/magic-wand/docs/web-pages/" rel="prev">← Web Pages</a>
+        <a href="/magic-wand/docs/shortcuts-app/" rel="next">Shortcuts App →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Magic Wand</strong> is free to download. <a href="/magic-wand/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

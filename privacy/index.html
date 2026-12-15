@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Deposombe</title>
-  <meta name="description" content="How deposombe.com, email to Deposombe and the apps Rapidfire and Cinnamon handle personal data: who is responsible, where data goes, your rights.">
+  <meta name="description" content="How deposombe.com, email to Deposombe, Rapidfire, Cinnamon and Magic Wand handle personal data: who is responsible, where data goes, your rights.">
   <link rel="canonical" href="https://deposombe.com/privacy/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Deposombe">
   <meta property="og:title" content="Privacy Policy — Deposombe">
-  <meta property="og:description" content="How deposombe.com, email to Deposombe and the apps Rapidfire and Cinnamon handle personal data: who is responsible, where data goes, your rights.">
+  <meta property="og:description" content="How deposombe.com, email to Deposombe, Rapidfire, Cinnamon and Magic Wand handle personal data: who is responsible, where data goes, your rights.">
   <meta property="og:url" content="https://deposombe.com/privacy/">
   <meta property="og:image" content="https://deposombe.com/og.png">
   <meta property="og:image:width" content="1200">
@@ -52,8 +52,8 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe, in Rapidfire and in Cinnamon.</p>
-    <p class="updated">Last updated 7 December 2026</p>
+    <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe, in Rapidfire, in Cinnamon and in Magic Wand.</p>
+    <p class="updated">Last updated 15 December 2026</p>
 
     <div class="doc">
       <ul class="summary">
@@ -62,6 +62,7 @@
         <li>Deposombe sees only what you send by email, what Polar shares about a purchase, and visit totals that name no one.</li>
         <li>Rapidfire keeps its data on the Mac. It has no account and no analytics. A crash report leaves the Mac only as an email you send yourself.</li>
         <li>Cinnamon keeps its data on the Mac. It has no account and no analytics. What you type is never recorded or sent anywhere.</li>
+        <li>Magic Wand keeps its data on the Mac. It has no account and no analytics, and takes no screenshots. A crash report leaves the Mac only as an email you send yourself.</li>
       </ul>
 
       <nav class="toc" aria-label="On this page">
@@ -70,6 +71,7 @@
         <a href="#email">Email</a>
         <a href="#rapidfire">Rapidfire</a>
         <a href="#cinnamon">Cinnamon</a>
+        <a href="#magic-wand">Magic Wand</a>
         <a href="#purchases">Purchases</a>
         <a href="#recipients">Recipients and transfers</a>
         <a href="#security">Security</a>
@@ -236,8 +238,68 @@
         <li>Deposombe has no access to the hosts' logs and keeps no record of update checks. Legal basis: legitimate interests in delivering updates and security fixes (Art. 6(1)(f) GDPR).</li>
       </ul>
 
+      <h2 id="magic-wand">Magic Wand</h2>
+      <p>What Magic Wand 1.0 and later do.</p>
+
+      <h3>What it reads on the screen</h3>
+      <ul>
+        <li>Magic Wand uses the Accessibility permission, which you give it in System Settings, to read what macOS says about the controls on screen: what kind each one is, what it's called, where it is and what is around it. It is the only permission it asks for.</li>
+        <li>It reads when you point with the wand, use an item, open X-ray or look at a list in the library, and when a script, a Shortcut or an AI assistant you let in asks. It also checks an app's saved items when that app comes to the front, to notice the ones that moved; Settings › Wand turns that off.</li>
+        <li>It takes no screenshots and no recordings of the screen. X-ray draws its outlines over the window and keeps nothing of what it read, except the controls you capture.</li>
+        <li>It doesn't record what you type, and never reads what is in a password field. What is typed in a text field is never kept with a capture or given to an AI assistant.</li>
+        <li>After it presses something, it looks for about a second at what changed, such as the window's title or the page's address. It compares them in memory and keeps only which kind of thing changed.</li>
+      </ul>
+
+      <h3>What stays on the Mac</h3>
+      <ul>
+        <li>The items you save, and for a while the captures you don't save: a day, unless you choose an hour or a week. At most 300 captures are kept.</li>
+        <li>With each, what is needed to find the control again: its name, label and kind, its state (such as a checkbox being on), where it is in the window, the names of a few controls around it, where a link leads, its app and the app's version, its window's title and, on a web page, the site and the page's address without the part after ? or #. These names come from your screen, so they can hold whatever the app showed there.</li>
+        <li>All of it is in Magic Wand's own folder, <code>Library/Application Support/Magic Wand</code> in the home folder, with daily copies of the items and settings for 30 days. A deleted item can stay in those copies that long. Captures aren't in the daily copies.</li>
+        <li>Magic Wand has no account. None of this is sent to Deposombe. No analytics and no advertising.</li>
+      </ul>
+
+      <h3>Links, scripts and Shortcuts</h3>
+      <ul>
+        <li>A link, a script or a Shortcut that you run can use an item. A script or a Shortcut can also ask for an item's text or a list's entries. What it does with them is up to it. A password field's text is never given.</li>
+        <li>The Shortcuts app can see your items' names and which app each is in.</li>
+      </ul>
+
+      <h3>AI assistants (MCP)</h3>
+      <ul>
+        <li>Off until you turn it on. Magic Wand then answers only programs on the same Mac that have your token, which is kept in the Keychain. It cannot be reached from the internet, and turns itself off after a time you choose (15 minutes without a request, unless changed).</li>
+        <li>A connected assistant can read your items and recent captures and what is on screen at an item, change and use your items, and change most of Magic Wand's settings. It can't turn access on by itself.</li>
+        <li>Magic Wand sends nothing over the internet for this. What the assistant sends to its own provider is between you and that provider.</li>
+      </ul>
+
+      <h3>Crash reports and feedback</h3>
+      <ul>
+        <li>Nothing is sent by itself. A crash report and Send Feedback both open an email in your own mail app, which you can read and change before you send it. It is handled like other support mail (above).</li>
+        <li>After a crash or a slowdown, macOS gives Magic Wand a technical record of it. Magic Wand keeps these records on the Mac for 30 days, at most 20. Settings › General › “Offer to send a crash report” turns this off and deletes them.</li>
+        <li>A report contains the versions of Magic Wand and macOS, the type of Mac, the time and technical details of the crash, and anything you write. A problem report also says how Magic Wand is set up, such as how many items there are. It never contains the names of your items, apps, windows or pages, the token or the license key.</li>
+      </ul>
+
+      <h3>License</h3>
+      <ul>
+        <li>Without a license key, nothing is sent to Polar.</li>
+        <li>When a license key is entered, Magic Wand sends it to Polar (Polar Software, Inc., USA) to activate it, together with a name for that Mac made of the word “Mac” and eight random characters (never the Mac's own name), and Magic Wand's identifiers at Polar. About once a day while it runs, it asks Polar whether the key still holds, sending the key, the ID Polar gave that Mac's activation, and the same identifiers. Nothing about your items, your apps or your screen is sent.</li>
+        <li>Like every web request, these carry the IP address.</li>
+        <li>The key, the activation's ID, the Mac's random name and the date of the last confirmation are stored in the Mac's Keychain. A confirmation counts for 30 days without a connection.</li>
+        <li>The stored license is tied to the Mac it was activated on: Magic Wand keeps a check value with it, computed on the Mac from the stored license and the Mac's hardware identifier. The identifier itself is not stored and is never sent anywhere.</li>
+        <li>Remove License deactivates that Mac at Polar and deletes the key from the Keychain.</li>
+        <li>Kept by Polar with the license: the key, each Mac's random name and the time of activation. Legal basis: the contract (Art. 6(1)(b) GDPR).</li>
+        <li>The Buy button in Magic Wand opens its page on this site with a tag in the address, such as <code>?ref=settings</code>. The tag says only where in the app the visitor came from; the page passes it to Polar only when Buy is clicked there (see <a href="#website">This website</a>).</li>
+      </ul>
+
+      <h3>Updates</h3>
+      <ul>
+        <li>Once a day Magic Wand asks deposombe.com whether a newer version exists, and downloads an update from GitHub when you confirm it, or by itself if you turned that on. The daily check is on by default and can be turned off in Settings › General; Check for Updates… asks at once.</li>
+        <li>These requests carry the app's name and version and the updater's own version and, like every web request, the IP address. Nothing about the Mac, your items or your apps is sent.</li>
+        <li>Updates are signed; a download that does not carry Deposombe's signature is not installed.</li>
+        <li>Deposombe has no access to the hosts' logs and keeps no record of update checks. Legal basis: legitimate interests in delivering updates and security fixes (Art. 6(1)(f) GDPR).</li>
+      </ul>
+
       <h2 id="purchases">Purchases</h2>
-      <p>Rapidfire and Cinnamon are sold by Polar (Polar Software, Inc., USA), the reseller and merchant of record. Polar collects payment details, billing address and email, handles tax and invoices, and is responsible for that data under the <a href="https://polar.sh/legal/privacy-policy">Polar privacy policy</a>. Deposombe never sees card details.</p>
+      <p>Rapidfire, Cinnamon and Magic Wand are sold by Polar (Polar Software, Inc., USA), the reseller and merchant of record. Polar collects payment details, billing address and email, handles tax and invoices, and is responsible for that data under the <a href="https://polar.sh/legal/privacy-policy">Polar privacy policy</a>. Deposombe never sees card details.</p>
       <p>Polar shares with Deposombe: name and email if given, country, what was bought, and the license key with its activations. Deposombe uses them to deliver and restore a license, answer support and handle refunds. Legal basis: the contract (Art. 6(1)(b) GDPR).</p>
       <p>If the buyer arrived with a tag (see <a href="#website">This website</a>), Polar keeps it with the checkout. Deposombe uses it only to count which links lead to purchases. Legal basis: legitimate interests in knowing which links work (Art. 6(1)(f) GDPR).</p>
       <p>Retention: kept while the license exists, so a lost key can be restored. Polar keeps its own records for as long as tax law requires.</p>
@@ -261,12 +323,12 @@
       <p>There are no other recipients. GoatCounter is in the EU, so the visit counts do not leave it. GitHub and Google are certified under the EU–US Data Privacy Framework. Porkbun's transfers rely on the European Commission's standard contractual clauses, part of its <a href="https://porkbun.com/legal/agreement/data_processing_addendum">data processing addendum</a>. A copy of these safeguards is available on request. Polar and Apple are controllers in their own right: buyers and iCloud users give their data to them directly, under their own privacy policies. The same holds for KLIPY: GIF searches go from Cinnamon on your Mac straight to KLIPY, under KLIPY's terms and privacy policy.</p>
 
       <h2 id="security">Security</h2>
-      <p>Every connection Rapidfire and Cinnamon make is encrypted (HTTPS). License keys, Rapidfire's token for AI assistants and a KLIPY key entered in Cinnamon are kept in the Mac's Keychain. Cinnamon checks what it downloads by its first bytes before keeping it: a web page sent in place of a GIF is never saved as one.</p>
+      <p>Every connection Rapidfire, Cinnamon and Magic Wand make is encrypted (HTTPS). License keys, Rapidfire's and Magic Wand's tokens for AI assistants and a KLIPY key entered in Cinnamon are kept in the Mac's Keychain. Cinnamon checks what it downloads by its first bytes before keeping it: a web page sent in place of a GIF is never saved as one.</p>
 
       <h2 id="rights">Your rights</h2>
       <p>Under the GDPR you have the right of access to your data (Art. 15), to rectification (Art. 16), to erasure (Art. 17) and to restriction of processing (Art. 18) and to data portability for what you gave under a contract, such as a purchase (Art. 20), and the right to object to processing based on legitimate interests (Art. 21). Write to <a href="mailto:support@deposombe.com">support@deposombe.com</a>. You'll get an answer within one month.</p>
       <p>You also have the right to lodge a complaint with the supervisory authority in Poland, the President of the Personal Data Protection Office (<span lang="pl">Prezes Urzędu Ochrony Danych Osobowych</span>, UODO), <span lang="pl">ul. Stawki 2, 00-193 Warszawa</span>, <a href="https://uodo.gov.pl">uodo.gov.pl</a>.</p>
-      <p>There is no automated decision-making or profiling. This site, Rapidfire and Cinnamon are not directed at children.</p>
+      <p>There is no automated decision-making or profiling. This site, Rapidfire, Cinnamon and Magic Wand are not directed at children.</p>
 
       <h2 id="changes">Changes to this policy</h2>
       <p>The date at the top changes with every update. Every earlier version of this page is public in the <a href="https://github.com/deposombe/deposombe.github.io/commits/main/privacy/index.html">site's history on GitHub</a>.</p>
