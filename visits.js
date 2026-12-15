@@ -5,6 +5,7 @@
     polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW: "rapidfire",
     polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR: "cinnamon",
     polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT: "magic-wand",
+    polar_cl_rO7dsg8SarsRRaRjo1JXbolGkiAT9xJdjBF0X2Ms5Mh: "bundle",
   };
   const OUTBOUND = {
     "youtube.com": "youtube", "www.youtube.com": "youtube", "github.com": "github", "x.com": "x",
@@ -47,7 +48,7 @@
   const page = notFound ? "404" : path.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home";
 
   const placeOf = (element) => {
-    if (path.includes("/docs/")) return page;
+    if (path.includes("/docs/") || element.closest("footer")) return page;
     let section = "";
     document.querySelectorAll("main h2[id]").forEach((heading) => {
       if (heading.compareDocumentPosition(element) & Node.DOCUMENT_POSITION_FOLLOWING) section = heading.id;
@@ -68,7 +69,10 @@
     try { url = new URL(link.href); } catch (e) { return; }
     const place = placeOf(link);
     const download = url.href.match(/^https:\/\/github\.com\/deposombe\/(\w+)-releases\/releases\/download\/v([\d.]+)\/.+\.dmg$/);
-    if (download) return event(`download-${download[1].toLowerCase()}@${place}`, `${download[1]} ${download[2]}`);
+    if (download) {
+      const app = download[1].replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase();
+      return event(`download-${app}@${place}`, `${download[1]} ${download[2]}`);
+    }
     if (url.origin === "https://buy.polar.sh") {
       const app = CHECKOUTS[url.pathname.split("/").pop()] || "unknown";
       return event(`buy-${app}@${place}`);
@@ -77,12 +81,16 @@
     if (url.protocol === "mailto:") return event(`email-support@${place}`);
     if (url.origin === location.origin) {
       const target = url.pathname;
+      const file = target.match(/\/([\w-]+\.(?:zip|png|svg|jpg|mp4))$/);
+      if (file && path === "/press/") return event(`file-${target.startsWith("/press/") ? "" : target.split("/")[1] + "-"}${file[1]}@${place}`);
       const app = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
       if (app && target !== path && url.hash === "#buy") return event(`get-${app[1]}@${place}`);
       if (app && target !== path) return event(`open-${app[1]}@${place}`);
       const docs = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/docs\/$/);
       if (docs && !path.includes("/docs/")) return event(`docs-${docs[1]}@${place}`);
       if (target === "/rapidfire/tour/" && target !== path) return event(`open-tour@${place}`);
+      if (target === "/press/" && target !== path) return event(`open-press@${place}`);
+      if (target === "/" && url.hash === "#bundle" && target !== path) return event(`open-bundle@${place}`);
       if (target === "/" && path.includes("/docs/")) return event(`docs-to-home@${page}`);
       return;
     }
@@ -124,7 +132,7 @@
       if (click.type !== "click") return;
       const copy = click.target.closest("button.copy");
       if (copy) {
-        const app = (copy.dataset.copy || "").match(/deposombe\/tap\/(\w+)/);
+        const app = (copy.dataset.copy || "").match(/deposombe\/tap\/([\w-]+)/);
         return event(`brew-${app ? app[1] : "unknown"}@${placeOf(copy)}`);
       }
       const film = click.target.closest(".film[data-autoplay] .film-toggle, .film[data-autoplay] video");
@@ -175,6 +183,16 @@
         event(`saw-price-${app[1]}`);
       });
       watch.observe(price);
+    }
+
+    const bundle = document.querySelector("main h2#bundle");
+    if (bundle && "IntersectionObserver" in window) {
+      const watch = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        watch.disconnect();
+        event("saw-price-bundle");
+      });
+      watch.observe(bundle);
     }
   };
 
