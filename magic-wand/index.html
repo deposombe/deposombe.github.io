@@ -42,6 +42,7 @@
   <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
   <script src="/bats.js" defer></script>
   <script src="/copy.js" defer></script>
+  <script src="/film.js?v=2" defer></script>
   <script src="/ref.js" defer></script>
   <script src="/visits.js" defer></script>
   <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
@@ -85,14 +86,13 @@
         </div>
         <p class="facts facts-after">Version 1.0, released 15 December 2026. Free to download; a license is $20, one-time, for 3 Macs.</p>
       </div>
-      <div class="film">
-        <div class="shots-strip">
-          <figure>
-            <img src="/magic-wand/xray.jpg" width="1760" height="1280" alt="X-ray in Magic Wand: every button, row and link in an example music player is outlined and named, and the saved ones show their keyboard shortcuts.">
-            <figcaption>X-ray, over an example music player: everything that can have a shortcut, outlined. Saved ones show theirs.</figcaption>
-          </figure>
+      <figure class="film" data-autoplay>
+        <div class="film-frame">
+          <video src="/magic-wand/hero.mp4" poster="/magic-wand/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+          <button class="film-toggle" type="button" aria-label="Pause the film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
         </div>
-      </div>
+        <figcaption>Without sound: X-ray gives a video site's Next, Like and Save the keys 1, 2 and 3, then the feed is used from the keyboard alone. On a ticket queue, the wand gives Resolve a key, and one key clears ticket after ticket.</figcaption>
+      </figure>
     </div>
 
     <div class="doc">

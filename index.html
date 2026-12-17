@@ -167,11 +167,12 @@
         </div>
       </li>
       <li class="app">
-        <div class="film">
-          <div class="shots-strip">
-            <figure><a href="/magic-wand/" tabindex="-1" aria-hidden="true"><img src="/magic-wand/xray.jpg" width="1760" height="1280" alt=""></a></figure>
+        <figure class="film" data-autoplay data-film="the Magic Wand film">
+          <div class="film-frame">
+            <a href="/magic-wand/" tabindex="-1" aria-hidden="true"><video src="/magic-wand/hero.mp4" poster="/magic-wand/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="Pause the Magic Wand film" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
           </div>
-        </div>
+        </figure>
         <div>
           <p class="app-status">Nº 03 · Released</p>
           <h2><a href="/magic-wand/">Magic Wand</a></h2>
