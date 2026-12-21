@@ -6,6 +6,25 @@
     <description>Updates of Cinnamon.</description>
     <language>en</language>
     <item>
+        <title>Cinnamon 1.0.3</title>
+        <sparkle:version>4</sparkle:version>
+        <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+        <pubDate>Mon, 21 Dec 2026 19:27:09 +0000</pubDate>
+        <description><![CDATA[<ul>
+    <li>Switching Accessibility off, or removing Cinnamon from its list, while Cinnamon was open could stop the keyboard in every app until Cinnamon quit. The keyboard now keeps working, and codes work again as soon as Accessibility is back on.</li>
+    <li>Going to another app while a GIF is loading: what you typed before never lands there, and Cinnamon says the GIF didn't go in. Your clipboard comes back even if you quit right after an insert.</li>
+    <li>The drop zone is steadier: dragging something no longer brings back windows you hid. It follows a drag to another screen and goes away when a drag ends.</li>
+    <li>Libraries shared between Macs are safer: nothing is written while part of the library is still syncing, a change is saved whole or not at all, and a copy still downloading when you quit is fetched later.</li>
+    <li>Undo no longer brings back an item with another item's file.</li>
+    <li>Shortcuts in the picker work with Caps Lock on, Trending GIFs stay fresh, and watched folders on a drive come back when the drive does.</li>
+    <li>License checks believe only the license server's own answers, and Settings › License says when a license was activated on another Mac or couldn't be removed.</li>
+    <li>Updates: the window comes to the front when you ask for it, and an update waits while something is going in.</li>
+    <li>About Cinnamon has the licenses of the open-source software in it. Notes under Settings line up on macOS 15.</li>
+    </ul>]]></description>
+        <enclosure url="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg" sparkle:edSignature="1vLlvGq48kwDCWos3xRkvy/1WP9WkeaQb+khe4rUrwylc/8Ib9E8UazPUFx+WtgoCHGuHks8lvb3Nh4LdcusDA==" length="5371277" type="application/octet-stream" />
+    </item>
+    <item>
         <title>Cinnamon 1.0.2</title>
         <sparkle:version>3</sparkle:version>
         <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>

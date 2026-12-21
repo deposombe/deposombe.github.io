@@ -221,7 +221,7 @@
       <h3>License</h3>
       <ul>
         <li>Without a license key, nothing is sent to Polar.</li>
-        <li>When a license key is entered, Cinnamon sends it to Polar (Polar Software, Inc., USA) to activate it, together with a name for that Mac made of the word “Mac” and eight random characters (never the Mac's own name), and Cinnamon's identifiers at Polar. About once a day while it runs, it asks Polar whether the key still holds, sending the key, the ID Polar gave that Mac's activation, and the same identifiers. Nothing about the library, files or typing is sent.</li>
+        <li>When a license key is entered, Cinnamon sends it to Polar (Polar Software, Inc., USA) to activate it, together with a name for that Mac made of the word “Mac” and eight random characters (never the Mac's own name), and Cinnamon's identifiers at Polar. If Polar's answer can't be read, that activation is given back with a second request holding the same key and the activation's ID. About once a day while it runs, it asks Polar whether the key still holds, sending the key, the ID Polar gave that Mac's activation, and the same identifiers. Nothing about the library, files or typing is sent.</li>
         <li>Like every web request, these carry the IP address.</li>
         <li>The key, the activation's ID, the Mac's random name and the date of the last confirmation are stored in the Mac's Keychain. A confirmation counts for 30 days without a connection.</li>
         <li>The stored license is tied to the Mac it was activated on: Cinnamon keeps a check value with it, computed on the Mac from the stored license and the Mac's hardware identifier. The identifier itself is not stored and is never sent anywhere.</li>

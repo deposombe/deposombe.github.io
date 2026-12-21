@@ -31,9 +31,9 @@
       "operatingSystem": "macOS 15 or later",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://deposombe.com/cinnamon/",
-      "softwareVersion": "1.0.2",
+      "softwareVersion": "1.0.3",
       "datePublished": "2026-12-01",
-      "downloadUrl": "https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.2/Cinnamon-1.0.2.dmg",
+      "downloadUrl": "https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg",
       "offers": { "@type": "Offer", "price": "15.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR" },
       "publisher": { "@type": "Organization", "name": "Deposombe", "url": "https://deposombe.com/" }
     }
@@ -76,14 +76,14 @@
         <p class="intro">Type ;laugh; and your GIF, video or file is in the chat.</p>
         <p class="lead">Cinnamon puts your own GIFs, videos, sounds and files where you're typing, as a real attachment: in Discord, in Mail, in any Mac app that takes a dragged file. Type a short code and it lands there. No Finder window, nothing to drag.</p>
         <div class="get" id="buy">
-          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.2/Cinnamon-1.0.2.dmg">Download free</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">Buy a license · $15</a></p>
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">Download free</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">Buy a license · $15</a></p>
           <div class="brew">
             <code>brew trust --cask deposombe/tap/cinnamon<br>brew install --cask deposombe/tap/cinnamon</code>
             <button class="copy" type="button" aria-label="Copy the Homebrew commands" data-copy="brew trust --cask deposombe/tap/cinnamon&#10;brew install --cask deposombe/tap/cinnamon">Copy</button>
           </div>
           <p class="get-note">Free with your Inbox, one set of your own and one watched folder, with no time limit. A license adds more sets and watched folders, twelve tabs in all.</p>
         </div>
-        <p class="facts facts-after">Version 1.0.2, released 3 December 2026. Free to download; a license is $15, one-time, for 3 Macs.</p>
+        <p class="facts facts-after">Version 1.0.3, released 21 December 2026. Free to download; a license is $15, one-time, for 3 Macs.</p>
       </div>
       <figure class="film" data-autoplay>
         <div class="film-frame">
@@ -138,7 +138,7 @@
       </ul>
 
       <h2 id="download">Download</h2>
-      <p><a href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.2/Cinnamon-1.0.2.dmg">Cinnamon 1.0.2</a> is a disk image of 5.3 MB. Open it and drag Cinnamon to the Applications folder. Cinnamon updates itself from then on.</p>
+      <p><a href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">Cinnamon 1.0.3</a> is a disk image of 5.4 MB. Open it and drag Cinnamon to the Applications folder. Cinnamon updates itself from then on.</p>
       <p>With <a href="https://brew.sh">Homebrew</a>, the two lines at the top of this page do the same. Homebrew 7 and later install a cask from outside Homebrew's own collection only after it has been trusted; that is the first line. Older versions need only the second.</p>
       <p>The download is free and works without a license: your Inbox, one set of your own and one watched folder, with no time limit.</p>
 
@@ -180,6 +180,7 @@
       <p>macOS 15 Sequoia or later. Made for Macs with Apple silicon; an Intel build is included in the same app.</p>
 
       <h2 id="changes">Changes</h2>
+      <p><strong>1.0.3</strong>, 21 December 2026. Switching Accessibility off, or removing Cinnamon from its list, while Cinnamon was open could stop the keyboard in every app until Cinnamon quit. The keyboard now keeps working, and codes work again as soon as Accessibility is back on. Going to another app while a GIF is loading: what you typed before never lands there, and Cinnamon says the GIF didn't go in. Your clipboard comes back even if you quit right after an insert. The drop zone is steadier: dragging something no longer brings back windows you hid. It follows a drag to another screen and goes away when a drag ends. Libraries shared between Macs are safer: nothing is written while part of the library is still syncing, a change is saved whole or not at all, and a copy still downloading when you quit is fetched later. Undo no longer brings back an item with another item's file. Shortcuts in the picker work with Caps Lock on, Trending GIFs stay fresh, and watched folders on a drive come back when the drive does. License checks believe only the license server's own answers, and Settings › License says when a license was activated on another Mac or couldn't be removed. Updates: the window comes to the front when you ask for it, and an update waits while something is going in. About Cinnamon has the licenses of the open-source software in it. Notes under Settings line up on macOS 15.</p>
       <p><strong>1.0.2</strong>, 3 December 2026. GIF search needs no setup now: Cinnamon comes with its own KLIPY key. Turn it on in Settings › GIFs. A key of your own is optional, and used only if KLIPY ever stops accepting Cinnamon's. When a code or a GIF doesn't go in, Cinnamon says why: the alert sound, a dot on the menu bar icon, and the reason in its menu; VoiceOver says it at once. Items kept only as a link are marked in the picker, so a copy can be kept before the link stops working: click the mark, or press ⌘K. A Discord upload whose link has expired no longer puts in a dead link. The menu bar icon dims while a password field keeps Cinnamon from seeing what you type. GIF search says why when more results can't load, and searches again by itself once KLIPY's wait is over.</p>
       <p><strong>1.0.1</strong>, 1 December 2026. Cinnamon no longer quits as it opens on some Macs when its Welcome window comes up; if it did, this version opens normally, with your library and settings as you left them. Help and the Welcome window now say what to do when Cinnamon isn't in the Input Monitoring list in System Settings.</p>
       <p><strong>1.0</strong>, 1 December 2026. The first release.</p>
