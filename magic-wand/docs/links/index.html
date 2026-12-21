@@ -54,7 +54,7 @@
     <p class="crumb"><a href="/magic-wand/">Magic Wand</a> › <a href="/magic-wand/docs/">Help</a></p>
     <h1>Links and Other Apps</h1>
     <p class="intro">Use items in other apps, scripts and Terminal.</p>
-    <p class="updated">Last updated 15 December 2026</p>
+    <p class="updated">Last updated 21 December 2026</p>
 
     <div class="doc">
       <nav class="toc" aria-label="On this page">
@@ -110,7 +110,7 @@
           </tbody>
         </table>
       </div>
-      <p>The command exits with 0 if the step succeeded, 1 if it didn't, 2 if Magic Wand didn't respond and 64 if the command is incorrect. It waits up to 15 seconds. To change this, add --timeout and a number of seconds. To stop a shell script when a step fails, begin the script with set -e.</p>
+      <p>The command exits with 0 if the step succeeded, 1 if it didn't, 2 if Magic Wand didn't respond in time and 64 if the command is incorrect. It waits up to 15 seconds. To change this, add --timeout and a number of seconds. After exit code 2, the step may still take place, so check before you try again. To stop a shell script when a step fails, begin the script with set -e.</p>
       <p class="note">To enter text, use focus first, and continue only if it exits with 0.</p>
       <p class="note">The command is inside the Magic Wand app. If you move the app, copy the command again.</p>
 

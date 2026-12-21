@@ -6,6 +6,26 @@
     <description>Updates of Magic Wand.</description>
     <language>en</language>
     <item>
+        <title>Magic Wand 1.0.1</title>
+        <sparkle:version>2</sparkle:version>
+        <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+        <pubDate>Mon, 21 Dec 2026 15:40:07 +0000</pubDate>
+        <description><![CDATA[<ul>
+<li>Fixed Magic Wand quitting when the library window was made very narrow.</li>
+<li>A shortcut that works on one website now waits a moment for a page that is still opening. If the page's address still can't be read, Magic Wand says “Site unknown” and presses nothing. Before, the shortcut did nothing and gave no reason.</li>
+<li>A button that opens an alert or a file window is no longer reported as not pressed when it was.</li>
+<li>When nothing can be captured, a note at the pointer says why.</li>
+<li>If an app stops responding while Magic Wand looks for a control that moved, Magic Wand stops looking in time and asks instead of pressing.</li>
+<li>AI assistants are no longer given text typed in a message box or an editor, however the app stores it.</li>
+<li>Your library is kept safe when its folder is on a disk that isn't connected.</li>
+<li>Menu shortcuts such as ⌘C and ⌘W can no longer be set for the wand or X-ray by mistake.</li>
+<li>The About window is simpler. The licenses of the open-source software in Magic Wand are now behind its Acknowledgments button.</li>
+<li>Clearer wording in the Welcome window, the library, Settings, and Help.</li>
+</ul>]]></description>
+        <enclosure url="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0.1/MagicWand-1.0.1.dmg" sparkle:edSignature="ULtB11w6/yKn02DMOKcUwK0yzUVFZ4r0w/l7DMvNQgyzwx8e8q7PWFq/iazhfYnSuRbJb0iNEJeaVkdN55WoBQ==" length="7191238" type="application/octet-stream" />
+    </item>
+    <item>
         <title>Magic Wand 1.0</title>
         <sparkle:version>1</sparkle:version>
         <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
