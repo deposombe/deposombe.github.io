@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinnamon for Mac — コードを入力して、自分のGIFやファイルを送る</title>
+  <meta name="description" content="Macのアプリで ;laugh; のような短いコードを入力すると、自分のGIF、動画、サウンド、ファイルが本物の添付ファイルとして入ります。無料でダウンロードできます。現在は英語表示のみです。macOS 15以降。">
+  <link rel="canonical" href="https://deposombe.com/ja/cinnamon/">
+  <link rel="alternate" hreflang="en" href="https://deposombe.com/cinnamon/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://deposombe.com/zh/cinnamon/">
+  <link rel="alternate" hreflang="ja" href="https://deposombe.com/ja/cinnamon/">
+  <link rel="alternate" hreflang="x-default" href="https://deposombe.com/cinnamon/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Cinnamon for Mac — コードを入力して、自分のGIFやファイルを送る">
+  <meta property="og:description" content="Macのアプリで ;laugh; のような短いコードを入力すると、自分のGIF、動画、サウンド、ファイルが本物の添付ファイルとして入ります。無料でダウンロードできます。現在は英語表示のみです。macOS 15以降。">
+  <meta property="og:url" content="https://deposombe.com/ja/cinnamon/">
+  <meta property="og:image" content="https://deposombe.com/cinnamon/hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Cinnamon。;oops; と入力してGIFを入れたチャットのメッセージ。画像の文字は英語。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Cinnamon",
+      "description": "Macのアプリで ;laugh; のような短いコードを入力すると、自分のGIF、動画、サウンド、ファイルが本物の添付ファイルとして入ります。無料でダウンロードできます。現在は英語表示のみです。macOS 15以降。",
+      "operatingSystem": "macOS 15 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://deposombe.com/ja/cinnamon/",
+      "softwareVersion": "1.0.3",
+      "datePublished": "2026-12-01",
+      "downloadUrl": "https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg",
+      "offers": {
+        "@type": "Offer",
+        "price": "15.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Deposombe",
+        "url": "https://deposombe.com/"
+      }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/copy.js?v=2" defer></script>
+  <script src="/film.js?v=3" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/ja/">Deposombe</a>
+    <nav>
+      <a href="/ja/#apps">アプリ</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <a href="/cinnamon/" hreflang="en" lang="en">English</a>
+      <a href="/zh/cinnamon/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <button class="theme" type="button" aria-label="ライトとダークを切り替える">ライト / ダーク</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="crumb"><a href="/ja/#apps">アプリ</a> › Cinnamon · 公開中</p>
+        <h1>Cinnamon</h1>
+        <p class="intro">;laugh; と入力すれば、GIFも動画もファイルもチャットの中へ。</p>
+        <p class="lead">Cinnamonは、自分のGIF、動画、サウンド、ファイルを、入力中の場所に本物の添付ファイルとして入れます。Discordでも、メールでも、ファイルのドロップに対応したMacアプリならどこでも使えます。短いコードを入力するだけです。Finderのウインドウを開く必要も、ドラッグする必要もありません。</p>
+        <div class="get" id="buy">
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">ライセンスを購入 · 15ドル</a></p>
+          <p class="get-note get-limits"><strong>ダウンロードの前に：</strong>画面とヘルプは現在、英語のみです。日本語入力がオンの間はコードを使えないため、ABCに切り替えるか、ピッカーから選びます。<a href="#japanese">詳しく見る</a></p>
+          <div class="brew">
+            <code>brew trust --cask deposombe/tap/cinnamon<br>brew install --cask deposombe/tap/cinnamon</code>
+            <button class="copy" type="button" aria-label="Homebrewのコマンドをコピー" data-copy="brew trust --cask deposombe/tap/cinnamon&#10;brew install --cask deposombe/tap/cinnamon">コピー</button>
+          </div>
+          <p class="get-note">無料版では、Inbox、自分のセット1つ、監視フォルダ1つを、期間の制限なく使えます。ライセンスを購入すると、セットと監視フォルダを追加でき、タブは合計12個まで増やせます。</p>
+        </div>
+        <p class="facts facts-after">バージョン1.0.3、2026年12月21日公開。ダウンロードは無料。ライセンスは15ドルの買い切りで、3台のMacで使えます。</p>
+      </div>
+      <figure class="film" data-autoplay>
+        <div class="film-frame">
+          <video src="/cinnamon/hero.mp4" poster="/cinnamon/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+          <button class="film-toggle" type="button" aria-label="動画を一時停止" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+        </div>
+        <figcaption>音声なし、英語画面の動画です。コードでチャットにGIFを入れる、忘れたコードをピッカーで探す、ファイルを一度ドラッグして登録する、別のセットから本を入れる、メールで使う、という流れです。<a href="https://www.youtube.com/watch?v=wf9_3Y4HdL4">YouTubeで見る</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="doc">
+      <p class="links"><a href="/cinnamon/docs/" hreflang="en">ドキュメントを読む（英語）</a></p>
+
+      <h2 id="japanese">日本語環境で使う場合</h2>
+      <p>Cinnamonは、まだ日本語向けの調整をしていません。ダウンロードの前に、次の点をご確認ください。</p>
+      <ul>
+        <li><strong>英語表示のみです。</strong>メニュー、設定、ヘルプの日本語版はまだありません。</li>
+        <li><strong>日本語入力がオンの間、コードは使えません。</strong>押したキーと表示される文字が一致せず、Cinnamonが違う文字を消してしまうおそれがあるため、コードは無効になります。</li>
+        <li><strong>ABCに切り替えると使えます。</strong>日本語入力をオフにしてABCにすれば、コードを入力できます。</li>
+        <li><strong>ピッカーなら、いつでも使えます。</strong>メニューバーのアイコンをクリックしてピッカーを開けば、日本語入力のままでも選べます。</li>
+        <li><strong>コードに使えるのは英字と数字です。</strong>ファイル名は日本語でもかまいませんが、コードには使えません。</li>
+      </ul>
+      <p>LINEなど、日本でよく使われるチャットアプリではまだテストしていません。無料版に期間の制限はないので、試してから購入を決められます。</p>
+
+      <h2 id="privacy">プライバシーと権限</h2>
+      <ul>
+        <li>Cinnamonには2つの許可が必要です。「入力監視」は入力されたコードに気づくため、「アクセシビリティ」はコードを消してファイルをペーストするために使います。</li>
+        <li>押されたキーはコードと照合され、すぐに破棄されます。入力した内容が記録、保存、送信されることはありません。</li>
+        <li>パスワード欄では、macOSがすべてのアプリから入力を隠します。Cinnamonも例外ではありません。メニューから一時停止している間、Cinnamonはキーを一切見ません。</li>
+        <li>アカウントは不要で、利用状況の分析も広告もありません。GIF検索がオフで、Webから何もドロップしていなければ、通信するのは1日1回のアップデート確認と、ライセンスキー入力後のPolarへのキー確認だけです。</li>
+      </ul>
+      <p class="links"><a href="/privacy/#cinnamon" hreflang="en">プライバシーの詳細（英語）</a></p>
+
+      <h2 id="codes">覚えなくてもいいコード</h2>
+      <ul>
+        <li>セットの文字と番号：<code>;c1;</code>は、文字がcのセットの1番目の項目です。</li>
+        <li>項目に好きな言葉を付ける：<code>;laugh;</code>は、いつも同じファイルを入れます。</li>
+        <li>文字を入力して少し止まると、ピッカーがそのセットを開き、すべてのコードを表示します。続けて入力しても、矢印キーで選んでもかまいません。</li>
+      </ul>
+
+      <h2 id="collect">ドラッグして集める</h2>
+      <ul>
+        <li>WebサイトのGIF、チャットの動画、Finderのファイルを、メニューバーのCinnamonアイコンにドラッグします。すぐにコードが付きます。</li>
+        <li>Cinnamonが保存するのは静止画ではなく、動く元のファイルです。サイトから削除されても、そのまま使えます。</li>
+        <li>フォルダを監視すると、その中の新しいファイルにもコードが付きます。<code>;d1;</code>を、最新のダウンロードにすることもできます。</li>
+      </ul>
+
+      <h2 id="picker">作業のじゃまをしないピッカー</h2>
+      <ul>
+        <li>左にセットと監視フォルダ、右に開いているセットの項目が並びます。GIFは動いたまま表示されます。</li>
+        <li>入力中のアプリから離れることはありません。選んだものは、そのアプリに入ります。</li>
+        <li>すべての操作をキーボードで行えます。</li>
+        <li>VoiceOver、音声コントロール、キーボードだけでの操作に対応しています。</li>
+      </ul>
+
+      <h2 id="gif-search">GIF検索</h2>
+      <p><code>;;</code>と言葉をいくつか入力すると、保存していないGIFをリンクとして入れられます。最初はオフで、自分でオンにするまで動きません。無料で、広告もありません。KLIPYを利用しています。</p>
+
+      <h2 id="library">ライブラリは普通のフォルダ</h2>
+      <ul>
+        <li>あなたのファイルが、わかりやすい名前で入った普通のフォルダです。iCloud Drive、Dropbox、Syncthing、外部ディスクなどに置き、それぞれのMacで選んでください。</li>
+        <li>Cinnamonは、別のMacで行った変更を上書きしません。毎日バックアップを作り、変更はすべて取り消せます。</li>
+      </ul>
+
+      <h2 id="download">ダウンロード</h2>
+      <p><a href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">Cinnamon 1.0.3</a>は、5.4 MBのディスクイメージです。開いて、Cinnamonを「アプリケーション」フォルダにドラッグしてください。その後は自動でアップデートされます。</p>
+      <p><a href="https://brew.sh">Homebrew</a>を使う場合は、このページの上部にある2行のコマンドで同じようにインストールできます。Homebrew 7以降では、公式コレクション以外のcaskは、先に信頼の設定をしないとインストールできません。1行目はそのためのものです。古いバージョンでは2行目だけで済みます。</p>
+      <p>ダウンロードは無料で、ライセンスがなくても使えます。Inbox、自分のセット1つ、監視フォルダ1つを、期間の制限なく使えます。</p>
+
+      <h2 id="price">価格</h2>
+      <p><strong>15ドル、買い切り。</strong>1つのライセンスを3台のMacで使えます。</p>
+      <p>ライセンスがなくても、Inbox、自分のセット1つ、監視フォルダ1つで、すべての機能を期間の制限なく使えます。ライセンスが必要なものには鍵のマークが付きます。購入を促す通知は出ません。</p>
+      <table>
+        <thead><tr><th>無料</th><th>ライセンスあり</th></tr></thead>
+        <tbody>
+          <tr><td>Inbox、自分のセット1つ、監視フォルダ1つ</td><td>セットと監視フォルダを追加、タブは合計12個まで</td></tr>
+          <tr><td>すべての種類のコード、ピッカー、GIF検索</td><td>ほかに制限されている機能はありません</td></tr>
+          <tr><td>ドラッグでの登録、項目数は無制限</td><td></td></tr>
+          <tr><td>バックアップ、取り消し、すべての設定</td><td></td></tr>
+        </tbody>
+      </table>
+      <p><a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">ライセンスを購入 · 15ドル</a></p>
+      <p>ライセンスキーは、支払いが完了するとすぐにメールで届きます。<a href="https://polar.sh/deposombe/portal">Polarのお客様ページ</a>でも確認できます。Settings › Licenseで入力してください。Cinnamon自体は、購入の前でも後でもダウンロードできます。</p>
+      <p>支払いページは英語で、価格は米ドルです。使える支払い方法は、お住まいの地域に応じてPolarが表示します。</p>
+      <p>ライセンスは<a href="https://polar.sh">Polar</a>（Polar Software, Inc.）が販売します。Polarは再販業者であり、法律上の販売者（merchant of record）として、支払い、税金、請求書を扱います。支払いは一度だけで、自動更新はありません。</p>
+      <p>購入から14日以内なら、理由を問わず返金を受けられます。<a href="mailto:support@deposombe.com">support@deposombe.com</a>までご連絡ください。返金は、Polarから元の支払い方法に対して行われます。</p>
+      <p>RapidfireとMagic Wandも使いたい場合は、<a href="/ja/#bundle">3つのアプリをまとめたライセンス</a>があります。</p>
+
+      <h2 id="questions">よくある質問</h2>
+      <h3>GIFを探すためのアプリですか？</h3>
+      <p>主な目的は違います。Cinnamonは、動画、サウンド、画像、GIF、書類など、自分のファイルをコードで入れるためのアプリです。GIF検索は、保存していないGIFのための追加機能で、オンにするまで動きません。</p>
+      <h3>テキスト展開ツールとは何が違いますか？</h3>
+      <p>テキスト展開ツールは、コードを文字に置き換えます。Cinnamonは、コードをファイルそのものに置き換えます。動画、サウンド、GIFが、ドラッグしたときと同じように添付ファイルとして入ります。</p>
+      <h3>どこで使えますか？</h3>
+      <p>ファイルをドラッグまたはペーストできるMacアプリなら、どこでも使えます。ブラウザのDiscord、メール、チャット、書類などです。メッセージは自動では送信されません。選んだチャットアプリで、その機能をオンにした場合だけ送信されます。</p>
+      <h3>「入力監視」と「アクセシビリティ」が必要なのはなぜですか？</h3>
+      <p>「入力監視」によって、どのアプリでも入力されたコードに気づけます。「アクセシビリティ」によって、コードを消してファイルをペーストできます。キーはコードと照合した後に破棄され、入力した内容が記録や送信されることはありません。</p>
+      <h3>無料で使えるのはどこまでですか？</h3>
+      <p>Inbox、自分のセット1つ、監視フォルダ1つの中では、すべてです。どのコードも、ピッカーも、GIF検索も使え、項目数にも期間にも制限はありません。ライセンスで増えるのは、セットと監視フォルダだけです。</p>
+      <h3>使うのをやめたら、ファイルはどうなりますか？</h3>
+      <p>そのまま残ります。ライブラリは、わかりやすい名前のファイルが入った普通のフォルダです。ライセンスが必要なタブが削除されることもありません。</p>
+      <h3>日本語版は出ますか？</h3>
+      <p>現時点で決まった予定はありません。日本語の画面をご希望の場合は、<a href="mailto:support@deposombe.com">support@deposombe.com</a>までお知らせください。</p>
+      <h3>Cinnamonは誰が作っていますか？</h3>
+      <p>EUで登録された独立系のソフトウェア事業者、Deposombeです。正式な名称は<a href="/privacy/" hreflang="en">プライバシーのページ（英語）</a>にあります。CinnamonはDeposombeのApple Developer IDで署名され、Appleの公証を受けています。ライセンスはPolarを通じて販売しています。<a href="/support/#cinnamon" hreflang="en">サポート</a>は48時間以内に返信します。お問い合わせは、できるだけ英語でお願いします。</p>
+
+      <h2 id="requirements">動作環境</h2>
+      <p>macOS 15 Sequoia以降。Appleシリコン搭載Mac向けに作られています。同じアプリにIntel版も含まれます。</p>
+
+      <h2 id="more">関連ページ</h2>
+      <p class="links"><a href="/cinnamon/docs/" hreflang="en">ドキュメント</a> <a href="/cinnamon/docs/keys/" hreflang="en">キーボードショートカット</a> <a href="/cinnamon/#changes" hreflang="en">変更履歴</a> <a href="/privacy/#cinnamon" hreflang="en">プライバシー</a> <a href="/support/#cinnamon" hreflang="en">サポート</a></p>
+      <p>上記のページはすべて英語です。</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/" hreflang="en">プライバシー</a> · <a href="/support/" hreflang="en">サポート</a> · <a href="/press/" hreflang="en">プレス</a></p>
+    <p lang="en">made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magic Wand for Mac — 为按钮设定键盘快捷键</title>
+  <meta name="description" content="指向一个按钮，按一个数字，它就有了键盘快捷键。每个应用、每个网站各有九个，也可以自己录制。免费版可保存 20 个项目，目前为英文界面。需要 macOS 15 或更高版本。">
+  <link rel="canonical" href="https://deposombe.com/zh/magic-wand/">
+  <link rel="alternate" hreflang="en" href="https://deposombe.com/magic-wand/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://deposombe.com/zh/magic-wand/">
+  <link rel="alternate" hreflang="ja" href="https://deposombe.com/ja/magic-wand/">
+  <link rel="alternate" hreflang="x-default" href="https://deposombe.com/magic-wand/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Magic Wand for Mac — 为按钮设定键盘快捷键">
+  <meta property="og:description" content="指向一个按钮，按一个数字，它就有了键盘快捷键。每个应用、每个网站各有九个，也可以自己录制。免费版可保存 20 个项目，目前为英文界面。需要 macOS 15 或更高版本。">
+  <meta property="og:url" content="https://deposombe.com/zh/magic-wand/">
+  <meta property="og:image" content="https://deposombe.com/magic-wand/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Magic Wand 的 X-ray：示例音乐播放器中的每个按钮、行和链接都被框出并标上名称，已保存的还显示键盘快捷键。图中文字为英文。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Magic Wand",
+      "description": "指向一个按钮，按一个数字，它就有了键盘快捷键。每个应用、每个网站各有九个，也可以自己录制。免费版可保存 20 个项目，目前为英文界面。需要 macOS 15 或更高版本。",
+      "operatingSystem": "macOS 15 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://deposombe.com/zh/magic-wand/",
+      "softwareVersion": "1.0.1",
+      "datePublished": "2026-12-15",
+      "downloadUrl": "https://github.com/deposombe/MagicWand-releases/releases/download/v1.0.1/MagicWand-1.0.1.dmg",
+      "offers": {
+        "@type": "Offer",
+        "price": "20.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Deposombe",
+        "url": "https://deposombe.com/"
+      }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/copy.js?v=2" defer></script>
+  <script src="/film.js?v=3" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/zh/">Deposombe</a>
+    <nav>
+      <a href="/zh/#apps">应用</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <a href="/magic-wand/" hreflang="en" lang="en">English</a>
+      <a href="/ja/magic-wand/" hreflang="ja" lang="ja">日本語</a>
+      <button class="theme" type="button" aria-label="切换浅色和深色">浅色 / 深色</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="crumb"><a href="/zh/#apps">应用</a> › Magic Wand · 已发布</p>
+        <h1>Magic Wand</h1>
+        <p class="intro">指向一个按钮，它就有了键盘快捷键。</p>
+        <p class="lead">按 ⌃⌥⌘W，指向应用或网页上的一个按钮，再按一个数字。从此按 ⌃⌥ 加这个数字，就会替你点按它。每个应用、每个网站都有自己的九个数字，也可以录制任何你喜欢的快捷键。</p>
+        <p class="lead">按钮移动后，Magic Wand 会重新找到它；拿不准时会先询问，而不是点错。每个保存的按钮也可以在快捷指令、脚本和自动化应用中使用；按钮被重新找到后，脚本仍然有效。适用于大多数应用和网页。</p>
+        <div class="get" id="buy">
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0.1/MagicWand-1.0.1.dmg">免费下载</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT">购买许可证 · 20 美元</a></p>
+          <p class="get-note get-limits"><strong>下载前请注意：</strong>界面和帮助目前只有英文，也还没有在中文应用和中文输入法下测试过。<a href="#chinese">详细说明</a></p>
+          <div class="brew">
+            <code>brew trust --cask deposombe/tap/magic-wand<br>brew install --cask deposombe/tap/magic-wand</code>
+            <button class="copy" type="button" aria-label="拷贝 Homebrew 命令" data-copy="brew trust --cask deposombe/tap/magic-wand&#10;brew install --cask deposombe/tap/magic-wand">拷贝</button>
+          </div>
+          <p class="get-note">免费版可保存 20 个项目，包含所有功能，没有时间限制。一次性付费后数量不限。</p>
+        </div>
+        <p class="facts facts-after">版本 1.0.1，2026 年 12 月 21 日发布。可免费下载；许可证 20 美元，一次性付费，可用于 3 台 Mac。</p>
+      </div>
+      <figure class="film" data-autoplay>
+        <div class="film-frame">
+          <video src="/magic-wand/hero.mp4" poster="/magic-wand/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+          <button class="film-toggle" type="button" aria-label="暂停影片" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+        </div>
+        <figcaption>无声影片，英文界面：X-ray 为一个视频网站的“下一个”“赞”和“保存”设定按键 1、2、3，之后只用键盘浏览。在工单列表中，为“解决”按钮设定一个按键，就能逐一处理工单。<a href="https://www.youtube.com/watch?v=wPAyF3tvyes">在 YouTube 上观看</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="doc">
+      <p class="links"><a href="/magic-wand/docs/" hreflang="en">阅读文档（英文）</a></p>
+
+      <h2 id="chinese">在中文环境下使用</h2>
+      <p>Magic Wand 还没有专门为中文做过适配。下载前请先了解：</p>
+      <ul>
+        <li><strong>只有英文界面。</strong>菜单、设置和帮助都还没有中文版。</li>
+        <li><strong>还没有在中文应用中测试过。</strong>按钮的名称来自应用本身，因此中文名称会以中文显示，但能否顺利重新找到移动过的按钮，还没有验证。</li>
+        <li><strong>还没有在中文输入法下测试过。</strong>包括快捷键，以及在 X-ray 中输入名称来查找按钮。如果遇到问题，请先切换到 ABC 再试。</li>
+      </ul>
+      <p>打开 X-ray，就能看到某个窗口中有哪些按钮可以使用。免费版没有时间限制，请先用自己常用的应用试一试，再决定是否购买。</p>
+
+      <h2 id="privacy">隐私和权限</h2>
+      <ul>
+        <li>Magic Wand 只需要一项权限：“辅助功能”，用来读取 macOS 提供的控件信息，并替你按下控件。</li>
+        <li>不截屏，不记录你输入的内容，也从不读取密码栏中的内容。</li>
+        <li>你的项目只保存在 Mac 上。无需账户，没有统计分析，也没有广告。</li>
+        <li>它只会联网做两件事：每天检查更新，以及在输入许可证密钥后向 Polar 确认密钥。</li>
+      </ul>
+      <p class="links"><a href="/privacy/#magic-wand" hreflang="en">完整的隐私说明（英文）</a></p>
+
+      <h2 id="wand">每个应用、每个网站各有九个按键</h2>
+      <ul>
+        <li>⌃⌥1 在一个应用中可以是“静音”，在另一个应用中是“归档”，在某个网站上又是“下一个”。各个应用的按键互不占用。</li>
+        <li>忘了哪个是哪个？按 ⌃⌥0 就会显示。</li>
+        <li>也可以录制任何你喜欢的快捷键，用于某个应用、某个网站，或者所有地方。</li>
+      </ul>
+
+      <h2 id="x-ray">X-ray 让你看到有什么</h2>
+      <ul>
+        <li>⌃⌥⌘X 会框出窗口中的每个控件，并显示名称。</li>
+        <li>点按其中一个即可保存，或按一个数字为它设定快速按键。</li>
+        <li>按 Tab 键并输入文字，可以按名称查找控件。</li>
+      </ul>
+
+      <h2 id="moves">应用发生变化时</h2>
+      <ul>
+        <li>识别一个项目，靠的是它的名称、类型和周围的内容，而不是屏幕上的位置。窗口可以随意移动和调整大小。</li>
+        <li>按钮移动后，如果能确定是哪一个，Magic Wand 会使用它，并记住新的位置。</li>
+        <li>如果不能确定，它会先询问，不会按下任何东西。</li>
+        <li>找不到的项目，重新指向一次就能修复。名称、快捷键和链接都会保留。</li>
+      </ul>
+
+      <h2 id="lists">两个快捷键走遍整个边栏</h2>
+      <p>把边栏、标签栏或其他列表保存为一个项目，就能用“下一个”和“上一个”两个快捷键逐项切换。</p>
+
+      <h2 id="other-apps">在你已有的应用中使用</h2>
+      <ul>
+        <li>为 Apple 的“快捷指令”应用提供操作。</li>
+        <li>每个项目都有一个链接，可用于 BetterTouchTool、Keyboard Maestro，或任何能打开链接的应用。</li>
+        <li>一个供脚本使用的命令，它会等待完成，并告诉你是否成功。</li>
+        <li>如果你允许，Mac 上的 AI 助手也可以查找和使用你的项目。默认关闭。</li>
+        <li>项目只需修复一次，所有用到它的地方就都恢复正常。</li>
+      </ul>
+
+      <h2 id="accessibility">适合各种使用 Mac 的方式</h2>
+      <p>开启“旁白”时，Magic Wand 会保存“旁白”当前所在的控件。支持“语音控制”、“切换控制”，也可以只用键盘操作。详情见<a href="/magic-wand/docs/accessibility/" hreflang="en">辅助功能页面（英文）</a>。</p>
+
+      <h2 id="download">下载</h2>
+      <p><a href="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0.1/MagicWand-1.0.1.dmg">Magic Wand 1.0.1</a> 是一个 7.2 MB 的磁盘映像。打开后把 Magic Wand 拖到“应用程序”文件夹即可，之后它会自行检查新版本。</p>
+      <p>如果使用 <a href="https://brew.sh">Homebrew</a>，本页上方的两行命令效果相同。Homebrew 7 及以上版本要求先信任来自其官方合集以外的 cask，第一行就是做这件事的；旧版本只需要第二行。</p>
+
+      <h2 id="price">价格</h2>
+      <p><strong>20 美元，一次性付费。</strong>一份许可证可用于 3 台 Mac。</p>
+      <table>
+        <thead><tr><th>免费</th><th>有许可证</th></tr></thead>
+        <tbody>
+          <tr><td>20 个项目；整个列表算作一个</td><td>项目数量不限</td></tr>
+          <tr><td>所有功能，没有时间限制</td><td>其他功能都不需要许可证</td></tr>
+        </tbody>
+      </table>
+      <p><a class="btn" href="https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT">购买许可证 · 20 美元</a></p>
+      <p>付款完成后，许可证密钥会立即通过电子邮件发送，也可以在 <a href="https://polar.sh/deposombe/portal">Polar 的客户页面</a>中查看。在 Settings › License 中输入即可。</p>
+      <p>付款页面为英文，以美元计价。Polar 会根据所在地区显示可用的付款方式，在中国通常包括支付宝和微信支付。</p>
+      <p>许可证由 <a href="https://polar.sh">Polar</a>（Polar Software, Inc.）销售。Polar 是经销商和登记商户，也就是卖方，负责收款、税费和发票。这是一次性付款，不会自动续费。</p>
+      <p>购买后 14 天内可以退款，无需说明理由：请写信至 <a href="mailto:support@deposombe.com">support@deposombe.com</a>。退款由 Polar 退回原付款方式。</p>
+      <p>如果还想要 Rapidfire 和 Cinnamon，可以选择<a href="/zh/#bundle">三款应用合一的许可证</a>。</p>
+
+      <h2 id="questions">常见问题</h2>
+      <h3>它适用于所有应用吗？</h3>
+      <p>不是。Magic Wand 适用于会把按钮信息告诉 macOS 的应用。大多数应用都会，但游戏和一些设计工具不会，偶尔也会缺少个别按钮。X-ray 会显示窗口中可以使用的按钮，所以请先用自己的应用免费试一试。</p>
+      <h3>可以在网页上使用吗？</h3>
+      <p>大多数网页都可以，任何浏览器都行。有些网页没有向 macOS 说明所有按钮，这些按钮就无法保存。在某个网站上保存的项目只在那个网站有效，同一个数字在另一个网站上可以做别的事。</p>
+      <h3>它能录制宏吗？</h3>
+      <p>不能。Magic Wand 每次只查找并按下一个控件。如果需要连续执行几个步骤，可以在“快捷指令”应用、脚本或自动化应用中使用这些项目。</p>
+      <h3>为什么需要“辅助功能”？</h3>
+      <p>macOS 通过这项权限，允许应用读取并按下其他应用中的控件。没有它，Magic Wand 就找不到按钮。这也是它唯一需要的权限。</p>
+      <h3>到底哪些是免费的？</h3>
+      <p>所有功能，最多 20 个项目，没有时间限制。许可证取消数量限制。移除许可证后，最先保存的 20 个项目继续有效；其余的会保留，重新输入许可证密钥后即可使用。</p>
+      <h3>会有中文版吗？</h3>
+      <p>目前没有确定的计划。如果你希望有中文界面，或在中文应用中遇到问题，请写信告诉 <a href="mailto:support@deposombe.com">support@deposombe.com</a>。</p>
+      <h3>Magic Wand 是谁做的？</h3>
+      <p>Deposombe，一家在欧盟注册的独立软件商；具体名称见<a href="/privacy/" hreflang="en">隐私页面（英文）</a>。Magic Wand 使用 Deposombe 的 Apple Developer ID 签名，并经过 Apple 公证。许可证通过 Polar 销售，<a href="/support/#magic-wand" hreflang="en">技术支持</a>会在 48 小时内回复，来信请尽量使用英文。</p>
+
+      <h2 id="requirements">系统要求</h2>
+      <p>macOS 15 Sequoia 或更高版本。为搭载 Apple 芯片的 Mac 设计；同一个应用中也包含 Intel 版本。</p>
+
+      <h2 id="more">更多</h2>
+      <p class="links"><a href="/magic-wand/docs/" hreflang="en">文档</a> <a href="/magic-wand/docs/keys/" hreflang="en">键盘快捷键</a> <a href="/magic-wand/#changes" hreflang="en">更新记录</a> <a href="/privacy/#magic-wand" hreflang="en">隐私</a> <a href="/support/#magic-wand" hreflang="en">支持</a></p>
+      <p>以上页面均为英文。</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/" hreflang="en">隐私</a> · <a href="/support/" hreflang="en">支持</a> · <a href="/press/" hreflang="en">媒体</a></p>
+    <p lang="en">made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

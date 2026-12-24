@@ -1,3 +1,8 @@
+const copyWords = {
+  zh: { copied: "已拷贝", press: "请按 ⌘C" },
+  ja: { copied: "コピーしました", press: "⌘Cを押してください" },
+}[document.documentElement.lang.split("-")[0]] || { copied: "Copied", press: "Press ⌘C" };
+
 document.querySelectorAll("button.copy").forEach((button) => {
   const label = button.textContent;
   const say = (text) => {
@@ -7,7 +12,7 @@ document.querySelectorAll("button.copy").forEach((button) => {
   button.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(button.dataset.copy);
-      say("Copied");
+      say(copyWords.copied);
       return;
     } catch (e) {}
     const code = button.parentElement.querySelector("code");
@@ -18,6 +23,6 @@ document.querySelectorAll("button.copy").forEach((button) => {
     selection.addRange(range);
     let copied = false;
     try { copied = document.execCommand("copy"); } catch (e) {}
-    say(copied ? "Copied" : "Press ⌘C");
+    say(copied ? copyWords.copied : copyWords.press);
   });
 });

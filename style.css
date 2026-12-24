@@ -378,3 +378,19 @@ nav { flex-wrap: wrap; }
 .press-icons a { display: block; color: var(--ink); font-size: 0.85rem; text-align: center; text-decoration: none; }
 .press-icons a:hover { color: var(--accent); }
 .press-icons img { display: block; width: 96px; height: 96px; margin-bottom: 0.35rem; }
+
+.lang-offer { margin: 0; padding: 0.6rem var(--gutter); background: var(--ink); color: var(--paper); font-size: 0.95rem; text-align: center; }
+.lang-offer[hidden] { display: none; }
+.lang-offer a:hover { color: inherit; text-decoration-thickness: 2px; }
+.lang-offer :focus-visible { outline-color: var(--paper); }
+.get-limits { margin: 0 0 0.75rem; color: var(--ink); font-size: 0.85rem; }
+
+.brew + .get-limits { margin-top: 0.75rem; }
+.lang-note { max-width: 44rem; margin: 1rem 0 0; font-size: 0.95rem; }
+
+:lang(zh-Hans) { --font: "Instrument Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif; }
+:lang(ja) { --font: "Instrument Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", system-ui, sans-serif; }
+body:is(:lang(zh-Hans), :lang(ja)) { font-family: var(--font); line-height: 1.75; }
+:is(.lang-offer, nav a):is(:lang(zh-Hans), :lang(ja)) { font-family: var(--font); }
+body:lang(ja) { line-break: strict; }
+:is(h1, h2, h3, .intro, .app-line):lang(ja) { word-break: auto-phrase; text-wrap: balance; }

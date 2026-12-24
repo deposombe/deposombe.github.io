@@ -47,6 +47,11 @@
   const path = location.pathname;
   const page = notFound ? "404" : path.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home";
 
+  // A translated page counts as its own page (zh-rapidfire), and its links as the English page's links do.
+  const LANGUAGE = /^\/(zh|ja)(?=\/)/;
+  const languageOf = (address) => address.match(LANGUAGE)?.[1] || "en";
+  const plain = (address) => address.replace(LANGUAGE, "");
+
   const placeOf = (element) => {
     if (path.includes("/docs/") || element.closest("footer")) return page;
     let section = "";
@@ -80,22 +85,27 @@
     if (url.href.startsWith("https://polar.sh/deposombe/portal")) return event(`portal@${place}`);
     if (url.protocol === "mailto:") return event(`email-support@${place}`);
     if (url.origin === location.origin) {
-      const target = url.pathname;
-      const file = target.match(/\/([\w-]+\.(?:zip|png|svg|jpg|mp4))$/);
-      if (file && path === "/press/") return event(`file-${target.startsWith("/press/") ? "" : target.split("/")[1] + "-"}${file[1]}@${place}`);
-      const app = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
-      if (app && target !== path && url.hash === "#buy") return event(`get-${app[1]}@${place}`);
-      if (app && target !== path) return event(`open-${app[1]}@${place}`);
-      const docs = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/docs\/$/);
-      if (docs && !path.includes("/docs/")) return event(`docs-${docs[1]}@${place}`);
-      if (target === "/rapidfire/tour/" && target !== path) return event(`open-tour@${place}`);
-      if (target === "/press/" && target !== path) return event(`open-press@${place}`);
-      if (target === "/" && url.hash === "#bundle" && target !== path) return event(`open-bundle@${place}`);
-      if (target === "/" && path.includes("/docs/")) return event(`docs-to-home@${page}`);
-      return;
+      if (languageOf(url.pathname) !== languageOf(path) && plain(url.pathname) === plain(path) && !url.hash) {
+        return event(`lang-${languageOf(url.pathname)}@${page}`);
+      }
+      return pageEvent(plain(url.pathname), plain(path), url, place);
     }
     const site = OUTBOUND[url.hostname];
     if (site && !download) event(`out-${site}@${place}`);
+  };
+
+  const pageEvent = (target, path, url, place) => {
+    const file = target.match(/\/([\w-]+\.(?:zip|png|svg|jpg|mp4))$/);
+    if (file && path === "/press/") return event(`file-${target.startsWith("/press/") ? "" : target.split("/")[1] + "-"}${file[1]}@${place}`);
+    const app = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
+    if (app && target !== path && url.hash === "#buy") return event(`get-${app[1]}@${place}`);
+    if (app && target !== path) return event(`open-${app[1]}@${place}`);
+    const docs = target.match(/^\/(rapidfire|cinnamon|magic-wand)\/docs\/$/);
+    if (docs && !path.includes("/docs/")) return event(`docs-${docs[1]}@${place}`);
+    if (target === "/rapidfire/tour/" && target !== path) return event(`open-tour@${place}`);
+    if (target === "/press/" && target !== path) return event(`open-press@${place}`);
+    if (target === "/" && url.hash === "#bundle" && target !== path) return event(`open-bundle@${place}`);
+    if (target === "/" && path.includes("/docs/")) return event(`docs-to-home@${page}`);
   };
 
   const filmName = (element) => {
@@ -175,7 +185,7 @@
     });
 
     const price = document.querySelector("main h2#price");
-    const app = path.match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
+    const app = plain(path).match(/^\/(rapidfire|cinnamon|magic-wand)\/$/);
     if (price && app && "IntersectionObserver" in window) {
       const watch = new IntersectionObserver(([entry]) => {
         if (!entry.isIntersecting) return;

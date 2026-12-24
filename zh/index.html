@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deposombe — 小巧的 Mac 应用：Rapidfire、Cinnamon 和 Magic Wand</title>
+  <meta name="description" content="小巧的 Mac 应用。Rapidfire：把按键显示在屏幕上的启动器。Cinnamon：输入代码即可放入自己的文件。Magic Wand：为按钮设定键盘快捷键。均可免费下载，目前为英文界面。">
+  <link rel="canonical" href="https://deposombe.com/zh/">
+  <link rel="alternate" hreflang="en" href="https://deposombe.com/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://deposombe.com/zh/">
+  <link rel="alternate" hreflang="ja" href="https://deposombe.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://deposombe.com/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Deposombe — 小巧的 Mac 应用：Rapidfire、Cinnamon 和 Magic Wand">
+  <meta property="og:description" content="小巧的 Mac 应用。Rapidfire：把按键显示在屏幕上的启动器。Cinnamon：输入代码即可放入自己的文件。Magic Wand：为按钮设定键盘快捷键。均可免费下载，目前为英文界面。">
+  <meta property="og:url" content="https://deposombe.com/zh/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://deposombe.com/zh/#page",
+      "name": "Deposombe — 小巧的 Mac 应用：Rapidfire、Cinnamon 和 Magic Wand",
+      "description": "小巧的 Mac 应用。Rapidfire：把按键显示在屏幕上的启动器。Cinnamon：输入代码即可放入自己的文件。Magic Wand：为按钮设定键盘快捷键。均可免费下载，目前为英文界面。",
+      "url": "https://deposombe.com/zh/",
+      "inLanguage": "zh-Hans",
+      "isPartOf": {
+        "@id": "https://deposombe.com/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://deposombe.com/#org",
+        "name": "Deposombe",
+        "url": "https://deposombe.com/",
+        "logo": "https://deposombe.com/apple-touch-icon.png",
+        "sameAs": [
+          "https://github.com/deposombe",
+          "https://x.com/deposombe",
+          "https://bsky.app/profile/deposombe.bsky.social",
+          "https://mastodon.social/@deposombe",
+          "https://www.youtube.com/@Deposombe"
+        ]
+      }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/copy.js?v=2" defer></script>
+  <script src="/film.js?v=3" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/zh/">Deposombe</a>
+    <nav>
+      <a href="#apps">应用</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <a href="/" hreflang="en" lang="en">English</a>
+      <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
+      <button class="theme" type="button" aria-label="切换浅色和深色">浅色 / 深色</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>用 Mac，更省事。</h1>
+    <p class="intro">Deposombe 制作小巧的 Mac 应用，省去日常操作中多余的步骤。</p>
+    <p class="lang-note"><strong>请注意：</strong>三款应用目前都只有英文界面，部分功能在中文环境下有限制。每款应用下方都有说明。</p>
+    <ol class="apps" id="apps">
+      <li class="app">
+        <figure class="film" data-autoplay data-film="Rapidfire 影片">
+          <div class="film-frame">
+            <a href="/zh/rapidfire/" tabindex="-1" aria-hidden="true"><video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="暂停 Rapidfire 影片" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
+        <div>
+          <p class="app-status">Nº 01 · 已发布</p>
+          <h2><a href="/zh/rapidfire/">Rapidfire</a></h2>
+          <p class="app-line">什么都不用背，按键就在屏幕上。</p>
+          <p class="app-text">按下快捷键，就会显示你存好的链接、应用、文件和快捷指令，并在每个名称中标出要输入的字母。两三个按键就能打开：没有搜索框，也不用按回车。</p>
+          <div class="get">
+            <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">免费下载</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">购买许可证 · 20 美元</a></p>
+            <div class="brew">
+              <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
+              <button class="copy" type="button" aria-label="拷贝 Homebrew 命令" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">拷贝</button>
+            </div>
+            <p class="get-note get-limits"><strong>在中文环境下：</strong>中文名称需要另设一个拉丁字母的别名，才能用键盘打开。<a href="/zh/rapidfire/#chinese">详细说明</a></p>
+            <p class="get-note">免费版包含一个名为 General 的面板，功能完整，没有时间限制。许可证可增加更多面板，每个面板都有自己的快捷键。</p>
+          </div>
+          <p class="app-meta">macOS 15 或更高版本 · Swift, SwiftUI · 1.1.0 · 2026</p>
+          <p class="app-links"><a href="/zh/rapidfire/">关于 Rapidfire</a> <a href="/rapidfire/docs/" hreflang="en">文档（英文）</a></p>
+        </div>
+      </li>
+      <li class="app">
+        <figure class="film" data-autoplay data-film="Cinnamon 影片">
+          <div class="film-frame">
+            <a href="/zh/cinnamon/" tabindex="-1" aria-hidden="true"><video src="/cinnamon/hero.mp4" poster="/cinnamon/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="暂停 Cinnamon 影片" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
+        <div>
+          <p class="app-status">Nº 02 · 已发布</p>
+          <h2><a href="/zh/cinnamon/">Cinnamon</a></h2>
+          <p class="app-line">输入 ;laugh;，你的 GIF、视频或文件就进了聊天框。</p>
+          <p class="app-text">把你自己的 GIF、视频、声音和文件作为真正的附件，放到正在输入的位置：Discord、“邮件”，以及任何可以拖入文件的应用。把内容拖到菜单栏图标上，就会保存下来并得到一个代码。</p>
+          <div class="get">
+            <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">免费下载</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">购买许可证 · 15 美元</a></p>
+            <div class="brew">
+              <code>brew trust --cask deposombe/tap/cinnamon<br>brew install --cask deposombe/tap/cinnamon</code>
+              <button class="copy" type="button" aria-label="拷贝 Homebrew 命令" data-copy="brew trust --cask deposombe/tap/cinnamon&#10;brew install --cask deposombe/tap/cinnamon">拷贝</button>
+            </div>
+            <p class="get-note get-limits"><strong>在中文环境下：</strong>使用中文输入法时不能输入代码，需要先切换到 ABC，或从选择器中选取。<a href="/zh/cinnamon/#chinese">详细说明</a></p>
+            <p class="get-note">免费版包含收件箱（Inbox）、一个自己的集合和一个监视文件夹，没有时间限制。许可证可增加更多集合和监视文件夹，总共最多十二个标签页。</p>
+          </div>
+          <p class="app-meta">macOS 15 或更高版本 · Swift, SwiftUI · 1.0.3 · 2026</p>
+          <p class="app-links"><a href="/zh/cinnamon/">关于 Cinnamon</a> <a href="/cinnamon/docs/" hreflang="en">文档（英文）</a></p>
+        </div>
+      </li>
+      <li class="app">
+        <figure class="film" data-autoplay data-film="Magic Wand 影片">
+          <div class="film-frame">
+            <a href="/zh/magic-wand/" tabindex="-1" aria-hidden="true"><video src="/magic-wand/hero.mp4" poster="/magic-wand/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="暂停 Magic Wand 影片" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
+        <div>
+          <p class="app-status">Nº 03 · 已发布</p>
+          <h2><a href="/zh/magic-wand/">Magic Wand</a></h2>
+          <p class="app-line">指向一个按钮，它就有了键盘快捷键。</p>
+          <p class="app-text">指向按钮，按一个数字。从此按 ⌃⌥ 加这个数字，就会替你点按它。每个应用、每个网站都有自己的九个数字。按钮移动后，Magic Wand 会重新找到它。保存的按钮也可以在快捷指令、脚本和自动化应用中使用。适用于大多数应用和网页。</p>
+          <div class="get">
+            <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0.1/MagicWand-1.0.1.dmg">免费下载</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT">购买许可证 · 20 美元</a></p>
+            <div class="brew">
+              <code>brew trust --cask deposombe/tap/magic-wand<br>brew install --cask deposombe/tap/magic-wand</code>
+              <button class="copy" type="button" aria-label="拷贝 Homebrew 命令" data-copy="brew trust --cask deposombe/tap/magic-wand&#10;brew install --cask deposombe/tap/magic-wand">拷贝</button>
+            </div>
+            <p class="get-note get-limits"><strong>在中文环境下：</strong>还没有在中文应用和中文输入法下测试过，建议先免费试用。<a href="/zh/magic-wand/#chinese">详细说明</a></p>
+            <p class="get-note">免费版可保存 20 个项目，包含所有功能，没有时间限制。一次性付费后数量不限。</p>
+          </div>
+          <p class="app-meta">macOS 15 或更高版本 · Swift, SwiftUI · 1.0.1 · 2026</p>
+          <p class="app-links"><a href="/zh/magic-wand/">关于 Magic Wand</a> <a href="/magic-wand/docs/" hreflang="en">文档（英文）</a></p>
+        </div>
+      </li>
+    </ol>
+    <section class="bundle">
+      <h2 id="bundle">三款一起购买</h2>
+      <p class="app-text">Rapidfire、Cinnamon 和 Magic Wand 各一份许可证，共 39 美元；分开购买是 55 美元。一次性付费，每款应用可用于 3 台 Mac。每款应用都可以先免费试用；如果只需要其中一款，单独购买更便宜。</p>
+      <p class="get-buttons"><a class="btn" href="https://buy.polar.sh/polar_cl_rO7dsg8SarsRRaRjo1JXbolGkiAT9xJdjBF0X2Ms5Mh">购买全部三款 · 39 美元</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/" hreflang="en">隐私</a> · <a href="/support/" hreflang="en">支持</a> · <a href="/press/" hreflang="en">媒体</a></p>
+    <p lang="en">made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

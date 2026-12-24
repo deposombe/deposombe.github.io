@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rapidfire for Mac — キーが画面に出るキーボードランチャー</title>
+  <meta name="description" content="ホットキーを押すと、アプリ、リンク、ファイル、ショートカットが、開くための文字と一緒に表示されます。2〜3文字で開き、Returnキーも不要です。無料でダウンロードできます。現在は英語表示のみです。">
+  <link rel="canonical" href="https://deposombe.com/ja/rapidfire/">
+  <link rel="alternate" hreflang="en" href="https://deposombe.com/rapidfire/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://deposombe.com/zh/rapidfire/">
+  <link rel="alternate" hreflang="ja" href="https://deposombe.com/ja/rapidfire/">
+  <link rel="alternate" hreflang="x-default" href="https://deposombe.com/rapidfire/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Rapidfire for Mac — キーが画面に出るキーボードランチャー">
+  <meta property="og:description" content="ホットキーを押すと、アプリ、リンク、ファイル、ショートカットが、開くための文字と一緒に表示されます。2〜3文字で開き、Returnキーも不要です。無料でダウンロードできます。現在は英語表示のみです。">
+  <meta property="og:url" content="https://deposombe.com/ja/rapidfire/">
+  <meta property="og:image" content="https://deposombe.com/rapidfire/hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Rapidfireのオーバーレイ。項目の一覧で、入力する文字が名前の中に示されている。画像の文字は英語。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Rapidfire",
+      "description": "ホットキーを押すと、アプリ、リンク、ファイル、ショートカットが、開くための文字と一緒に表示されます。2〜3文字で開き、Returnキーも不要です。無料でダウンロードできます。現在は英語表示のみです。",
+      "operatingSystem": "macOS 15 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://deposombe.com/ja/rapidfire/",
+      "softwareVersion": "1.1.0",
+      "datePublished": "2026-11-21",
+      "downloadUrl": "https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg",
+      "offers": {
+        "@type": "Offer",
+        "price": "20.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Deposombe",
+        "url": "https://deposombe.com/"
+      }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/shots.js" defer></script>
+  <script src="/copy.js?v=2" defer></script>
+  <script src="/film.js?v=3" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/ja/">Deposombe</a>
+    <nav>
+      <a href="/ja/#apps">アプリ</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <a href="/rapidfire/" hreflang="en" lang="en">English</a>
+      <a href="/zh/rapidfire/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <button class="theme" type="button" aria-label="ライトとダークを切り替える">ライト / ダーク</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="crumb"><a href="/ja/#apps">アプリ</a> › Rapidfire · 公開中</p>
+        <h1>Rapidfire</h1>
+        <p class="intro">覚えなくていい。キーは画面に出ています。</p>
+        <p class="lead">Rapidfireは、Mac用のキーボードランチャーです。ホットキーを押すと、アプリ、リンク、ファイル、ショートカットが一覧で表示され、開くための文字が名前の中に示されます。2〜3文字入力すれば開きます。検索欄も、Returnキーも要りません。</p>
+        <div class="get" id="buy">
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">ライセンスを購入 · 20ドル</a></p>
+          <p class="get-note get-limits"><strong>ダウンロードの前に：</strong>画面とヘルプは現在、英語のみです。日本語の名前はキーで直接入力できないため、英字の別名（エイリアス）が必要です。<a href="#japanese">詳しく見る</a></p>
+          <div class="brew">
+            <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
+            <button class="copy" type="button" aria-label="Homebrewのコマンドをコピー" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">コピー</button>
+          </div>
+          <p class="get-note">無料版では、「General」という1つのパレットを使えます。このパレットに機能の制限はなく、期間の制限もありません。ライセンスを購入すると、専用のホットキーを持つパレットを追加できます。</p>
+        </div>
+        <p class="facts facts-after">バージョン1.1.0、2026年11月28日公開。ダウンロードは無料。ライセンスは20ドルの買い切りで、3台のMacで使えます。</p>
+      </div>
+      <figure class="film" data-autoplay>
+        <div class="film-frame">
+          <video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+          <button class="film-toggle" type="button" aria-label="動画を一時停止" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+        </div>
+        <figcaption>音声なし、英語画面の動画です。メール、カレンダー、予算表、チャットをそれぞれ2文字で開き、続いてブラウザからリンクをドラッグして追加します。<a href="#tour">紹介動画の完全版を見る（4分22秒）</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="doc">
+      <p class="links"><a href="/rapidfire/docs/" hreflang="en">ドキュメントを読む（英語）</a></p>
+
+      <div class="shots">
+        <div class="shots-strip" tabindex="0" role="group" aria-label="Rapidfireのスクリーンショット">
+        <figure>
+          <img src="/rapidfire/overlay.jpg" alt="デスクトップに表示されたRapidfireのオーバーレイ。項目が3列に並び、押すキーが名前の中に示されている。Apps、Mac Settings、Start the Dayのフォルダが開いている" width="1330" height="976">
+          <figcaption>オーバーレイ。これがランチャー本体です。ホットキーを押すと、すべての項目と、それを開くキーが表示されます。この画像では、Show Allでフォルダを開いています。</figcaption>
+        </figure>
+        <figure>
+          <img src="/rapidfire/drop-zone.jpg" alt="ファイルをメニューバーへドラッグしているところ。Rapidfireのアイコンの下のパネルにDrop to addと表示されている" width="1330" height="976" loading="lazy">
+          <figcaption>ドロップゾーン。ブラウザのアドレスや、ファイル、フォルダ、アプリをメニューバーのRapidfireアイコンにドラッグすると、内容が入力された状態でQuick Addが開きます。あとは確認するだけです。</figcaption>
+        </figure>
+        </div>
+        <p class="shots-dots"><button type="button" aria-pressed="true" aria-label="画像1：オーバーレイ"></button><button type="button" aria-pressed="false" aria-label="画像2：ドロップゾーン"></button></p>
+      </div>
+
+      <h2 id="japanese">日本語環境で使う場合</h2>
+      <p>Rapidfireは、まだ日本語向けの調整をしていません。ダウンロードの前に、次の点をご確認ください。</p>
+      <ul>
+        <li><strong>英語表示のみです。</strong>メニュー、設定、ヘルプの日本語版はまだありません。</li>
+        <li><strong>日本語の名前にはキーが付きません。</strong>オーバーレイでは日本語入力を使えないため、日本語だけの名前の項目は、矢印キーかポインタで選びます。</li>
+        <li><strong>英字の別名を付ければ、キーで開けます。</strong>たとえば「メモ」にmemoという別名を付けます。</li>
+        <li><strong>読みからの自動変換はありません。</strong>別名は1つずつ手で入力します。</li>
+      </ul>
+      <p>英語の名前の項目が中心なら、影響はあまりありません。無料版に期間の制限はないので、試してから購入を決められます。</p>
+
+      <h2 id="keys">キーは名前から決まる</h2>
+      <ul>
+        <li>項目が数百あっても、2〜3回キーを押せば目的のものが見つかります。</li>
+        <li>同じ名前なら、どのMacでも同じキーになります。</li>
+        <li>当てはまる項目が1つになった時点で、すぐに開きます。</li>
+      </ul>
+
+      <h2 id="links">開けるもの</h2>
+      <ul>
+        <li>Webページ、アプリ、ファイルとフォルダ、ショートカット、BetterTouchToolとKeyboard Maestroのアクション、システム設定の各画面。</li>
+        <li>リンクを開く前に文字を入力することもできます。1つの項目でサイト内を検索したり、文字をショートカットに渡したりできます。</li>
+        <li>ブラウザのアドレスや、ファイル、フォルダ、アプリをメニューバーのアイコンにドラッグすると、Quick Addが開きます。</li>
+      </ul>
+
+      <h2 id="habits">覚えたキーが勝手に変わらない</h2>
+      <ul>
+        <li>項目を追加する前に、それによってキーが変わる項目を、よく使う順に表示します。</li>
+        <li>キーをロックすると、そのキーを1つの項目専用にできます。</li>
+        <li>変更はすべて取り消せます。</li>
+      </ul>
+
+      <h2 id="library">パレットとフォルダ</h2>
+      <p>パレットは、独立した項目のまとまりです。General以外のパレットと、それを使う機能にはライセンスが必要です。</p>
+      <ul>
+        <li>パレットで項目を分類できます。それぞれに専用のホットキーがあり、別のパレットの中に表示することもできます。</li>
+        <li>Show Allを使うと、すべてのフォルダが開き、ライブラリ全体を一画面で見渡せます。</li>
+        <li>ダイナミックパレットは、時刻、ネットワーク、使用中のアプリに応じて、表示するパレットを切り替えます。</li>
+        <li>項目を選ぶときにControlキーを押していると、その項目があるパレット全体をまとめて開きます。</li>
+      </ul>
+
+      <h2 id="assistant">AIアシスタントに設定を任せる</h2>
+      <p>RapidfireにはMCPサーバーが入っています。MCPは、AIアシスタントがアプリと連携するための標準的な方法です。アシスタントを接続して、パレットの作成、名前の短縮、項目の移動などを普段の言葉で頼めます。アシスタントによる変更はすべて記録され、元に戻せます。Rapidfire自体にAIは含まれておらず、何かを生成することもありません。アシスタントはあなたが選んでMacで動かすプログラムで、RapidfireとはそのMac上で接続します。</p>
+
+      <h2 id="one-hand">片手だけで使える</h2>
+      <p>片手をマウスに置いたままでも、キーボードの反対側のキーは、手元側の左右対称の位置にあるキーで入力できます。</p>
+
+      <h2 id="mac">Macの機能と一緒に</h2>
+      <ul>
+        <li>iCloud同期で、どのMacでもライブラリを同じ状態に保てます。</li>
+        <li>Spotlight、Siri、ショートカットアプリから項目を探して開けます。</li>
+        <li>VoiceOver、音声コントロール、スイッチコントロール、キーボードだけでの操作に対応しています。</li>
+      </ul>
+
+      <h2 id="privacy">プライバシーと権限</h2>
+      <ul>
+        <li>アカウントは不要です。ライブラリ、設定、使用回数はMac上のファイルに保存され、その内容がDeposombeに送られることはありません。利用状況の分析も広告もありません。</li>
+        <li>Rapidfireは「アクセシビリティ」や「入力監視」の許可を求めません。必要なのは、項目として追加したファイルがあるフォルダへのアクセスだけで、フォルダごとにあなたが許可します。</li>
+        <li>アップデートの確認のため、1日1回インターネットに接続します。ライセンスキーを入力した後は、約1日1回Polarにキーを確認します。iCloud同期は最初はオフで、オンにするとあなた自身のiCloudアカウントを使います。</li>
+        <li>クラッシュレポートは、あなたが自分で送ったときだけ、メールで送信されます。送る前に、内容をすべて確認できます。</li>
+      </ul>
+      <p class="links"><a href="/privacy/#rapidfire" hreflang="en">プライバシーの詳細（英語）</a></p>
+
+      <h2 id="tour">紹介動画（完全版）</h2>
+      <p>実際のアプリで撮影した4分22秒の動画です。音声はなく、10章に分かれています。2文字でアプリを開くところから、フォルダやShow Allまで紹介します。画面の文字は英語です。</p>
+      <figure class="film">
+        <div class="film-frame">
+          <video src="/rapidfire/tour.mp4" poster="/rapidfire/tour.jpg" width="1920" height="1080" controls playsinline preload="none"></video>
+        </div>
+      </figure>
+      <p class="links"><a href="/rapidfire/tour/" hreflang="en">章ごとに見る（英語）</a> <a href="https://www.youtube.com/watch?v=hN4kdBPKvN4">YouTubeで見る</a></p>
+
+      <h2 id="download">ダウンロード</h2>
+      <p><a href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Rapidfire 1.1.0</a>は、GitHubで配布している8.1 MBのディスクイメージです。開いて、Rapidfireを「アプリケーション」フォルダにドラッグしてください。その後は自動でアップデートされます。</p>
+      <p><a href="https://brew.sh">Homebrew</a>を使う場合は、このページの上部にある2行のコマンドで同じようにインストールできます。Homebrew 7以降では、公式コレクション以外のcaskは、先に信頼の設定をしないとインストールできません。1行目はそのためのものです。古いバージョンでは2行目だけで済みます。</p>
+      <p>ダウンロードは無料で、ライセンスがなくても使えます。使えるパレットはGeneralの1つで、このパレットに機能の制限はなく、期間の制限もありません。</p>
+
+      <h2 id="price">価格</h2>
+      <p><strong>20ドル、買い切り。</strong>1つのライセンスを3台のMacで使え、1.xのアップデートがすべて含まれます。</p>
+      <p>ライセンスがなくても、RapidfireはGeneralパレット1つを備えた完全なランチャーとして、期間の制限なく使えます。ライセンスが必要な機能には鍵のマークが付きます。購入を促す通知は出ません。</p>
+      <table>
+        <thead><tr><th>無料</th><th>ライセンスあり</th></tr></thead>
+        <tbody>
+          <tr><td>Generalパレット1つ、項目数は無制限</td><td>専用のホットキーを持つパレットを追加</td></tr>
+          <tr><td>Webページ、アプリ、ファイル、フォルダ、ショートカット、文字を入力してから開くリンク</td><td>パレットを別のパレットの中にフォルダとして表示し、Show Allで開く</td></tr>
+          <tr><td>ドロップゾーン、Quick Add、エディタ</td><td>時刻、ネットワーク、使用中のアプリで切り替わるダイナミックパレット</td></tr>
+          <tr><td>iCloud同期、バックアップ、書き出し</td><td>パレット全体をまとめて開く</td></tr>
+          <tr><td>Spotlight、Siri、ショートカットアプリ、MCPサーバー</td><td>共有されたパレットを独立したパレットとして読み込む</td></tr>
+          <tr><td>片手入力、すべての外観と設定</td><td></td></tr>
+        </tbody>
+      </table>
+      <p><a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">ライセンスを購入 · 20ドル</a></p>
+      <p>ライセンスキーは、支払いが完了するとすぐにメールで届きます。<a href="https://polar.sh/deposombe/portal">Polarのお客様ページ</a>でも確認できます。Settings › Licenseで入力してください。Rapidfire自体は、購入の前でも後でもダウンロードできます。</p>
+      <p>支払いページは英語で、価格は米ドルです。使える支払い方法は、お住まいの地域に応じてPolarが表示します。</p>
+      <p>ライセンスは<a href="https://polar.sh">Polar</a>（Polar Software, Inc.）が販売します。Polarは再販業者であり、法律上の販売者（merchant of record）として、支払い、税金、請求書を扱います。支払いは一度だけで、自動更新はありません。</p>
+      <p>購入から14日以内なら、理由を問わず返金を受けられます。<a href="mailto:support@deposombe.com">support@deposombe.com</a>までご連絡ください。返金は、Polarから元の支払い方法に対して行われます。</p>
+      <p>CinnamonとMagic Wandも使いたい場合は、<a href="/ja/#bundle">3つのアプリをまとめたライセンス</a>があります。</p>
+
+      <h2 id="questions">よくある質問</h2>
+      <h3>Raycast、Alfred、Spotlightの代わりになりますか？</h3>
+      <p>いいえ。それらは、検索欄に名前を入力してMac上のあらゆるものを探すアプリです。Rapidfireは、毎日開くもののためのアプリです。項目をキーと一緒に表示し、2〜3文字で開きます。専用のホットキーで動くので、一緒に使えます。</p>
+      <h3>Leader KeyやKeyboard Maestroの競合パレットとは何が違いますか？</h3>
+      <p>Keyboard Maestroの競合パレット（conflict palette）は、名前の文字でマクロを選ぶ仕組みです。Rapidfireは、その考え方を独立したランチャーにしたものです。マクロを作る必要はなく、リンク、アプリ、ファイルをメニューバーのアイコンにドラッグすれば追加できます。Leader Keyではキーを1つずつ手で割り当てますが、Rapidfireでは名前からキーが決まり、項目を追加する前に、変わるキーがあれば表示されます。</p>
+      <h3>どんな権限が必要ですか？</h3>
+      <p>Mac全体に関わる権限は必要ありません。「アクセシビリティ」も「入力監視」も「フルディスクアクセス」も不要です。ファイルを開く項目には、そのファイルがあるフォルダへのアクセスが必要で、Settings › Filesで一度だけ許可します。</p>
+      <h3>無料で使えるのはどこまでですか？</h3>
+      <p>Generalパレット1つでのランチャーの全機能です。項目数は無制限で、ドロップゾーン、iCloud同期、ショートカットとSiri、MCPサーバー、すべての設定も含まれます。期間の制限も、購入を促す通知もありません。ライセンスで増える機能は、<a href="#price">価格</a>の表をご覧ください。</p>
+      <h3>ライセンスを削除すると、パレットはどうなりますか？</h3>
+      <p>何も削除されません。ライセンスが必要なパレットは、鍵のマークが付いた状態でライブラリ、バックアップ、同期に残り、キーをもう一度入力すれば再び使えます。ライブラリはいつでもファイルに書き出せます。</p>
+      <h3>日本語版は出ますか？</h3>
+      <p>現時点で決まった予定はありません。日本語の画面や、読みからキーが決まる機能をご希望の場合は、<a href="mailto:support@deposombe.com">support@deposombe.com</a>までお知らせください。</p>
+      <h3>開発は続いていますか？</h3>
+      <p>はい。各バージョンの日付と内容は<a href="/rapidfire/#changes" hreflang="en">変更履歴（英語）</a>にあります。ライセンスには1.xのアップデートがすべて含まれます。</p>
+      <h3>Rapidfireは誰が作っていますか？</h3>
+      <p>EUで登録された独立系のソフトウェア事業者、Deposombeです。正式な名称は<a href="/privacy/" hreflang="en">プライバシーのページ（英語）</a>にあります。RapidfireはDeposombeのApple Developer IDで署名され、Appleの公証を受けています。ライセンスはPolarを通じて販売しています。<a href="/support/#rapidfire" hreflang="en">サポート</a>は48時間以内に返信します。お問い合わせは、できるだけ英語でお願いします。</p>
+
+      <h2 id="requirements">動作環境</h2>
+      <p>macOS 15 Sequoia以降。Appleシリコン搭載Mac向けに作られています。同じアプリにIntel版も含まれます。</p>
+
+      <h2 id="more">関連ページ</h2>
+      <p class="links"><a href="/rapidfire/docs/" hreflang="en">ドキュメント</a> <a href="/rapidfire/docs/shortcuts/" hreflang="en">キーボードショートカット</a> <a href="/rapidfire/#changes" hreflang="en">変更履歴</a> <a href="/privacy/#rapidfire" hreflang="en">プライバシー</a> <a href="/support/#rapidfire" hreflang="en">サポート</a></p>
+      <p>上記のページはすべて英語です。</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/" hreflang="en">プライバシー</a> · <a href="/support/" hreflang="en">サポート</a> · <a href="/press/" hreflang="en">プレス</a></p>
+    <p lang="en">made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

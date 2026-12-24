@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deposombe — 小さなMacアプリ：Rapidfire、Cinnamon、Magic Wand</title>
+  <meta name="description" content="小さなMacアプリ。Rapidfireは、キーが画面に出るランチャー。Cinnamonは、コードを入力して自分のファイルを貼り付けるアプリ。Magic Wandは、ボタンにキーボードショートカットを付けるアプリ。無料でダウンロードできます（英語表示）。">
+  <link rel="canonical" href="https://deposombe.com/ja/">
+  <link rel="alternate" hreflang="en" href="https://deposombe.com/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://deposombe.com/zh/">
+  <link rel="alternate" hreflang="ja" href="https://deposombe.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://deposombe.com/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Deposombe — 小さなMacアプリ：Rapidfire、Cinnamon、Magic Wand">
+  <meta property="og:description" content="小さなMacアプリ。Rapidfireは、キーが画面に出るランチャー。Cinnamonは、コードを入力して自分のファイルを貼り付けるアプリ。Magic Wandは、ボタンにキーボードショートカットを付けるアプリ。無料でダウンロードできます（英語表示）。">
+  <meta property="og:url" content="https://deposombe.com/ja/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://deposombe.com/ja/#page",
+      "name": "Deposombe — 小さなMacアプリ：Rapidfire、Cinnamon、Magic Wand",
+      "description": "小さなMacアプリ。Rapidfireは、キーが画面に出るランチャー。Cinnamonは、コードを入力して自分のファイルを貼り付けるアプリ。Magic Wandは、ボタンにキーボードショートカットを付けるアプリ。無料でダウンロードできます（英語表示）。",
+      "url": "https://deposombe.com/ja/",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://deposombe.com/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://deposombe.com/#org",
+        "name": "Deposombe",
+        "url": "https://deposombe.com/",
+        "logo": "https://deposombe.com/apple-touch-icon.png",
+        "sameAs": [
+          "https://github.com/deposombe",
+          "https://x.com/deposombe",
+          "https://bsky.app/profile/deposombe.bsky.social",
+          "https://mastodon.social/@deposombe",
+          "https://www.youtube.com/@Deposombe"
+        ]
+      }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/copy.js?v=2" defer></script>
+  <script src="/film.js?v=3" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/ja/">Deposombe</a>
+    <nav>
+      <a href="#apps">アプリ</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <a href="/" hreflang="en" lang="en">English</a>
+      <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <button class="theme" type="button" aria-label="ライトとダークを切り替える">ライト / ダーク</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Macの操作を、もっと軽快に。</h1>
+    <p class="intro">Deposombeは、日々の作業から余計な手順を省く、小さなMacアプリを作っています。</p>
+    <p class="lang-note"><strong>ご注意：</strong>3つのアプリは、いずれも現在は英語表示のみです。日本語環境では一部の機能に制限があり、それぞれのアプリの下に記載しています。</p>
+    <ol class="apps" id="apps">
+      <li class="app">
+        <figure class="film" data-autoplay data-film="Rapidfireの動画">
+          <div class="film-frame">
+            <a href="/ja/rapidfire/" tabindex="-1" aria-hidden="true"><video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="Rapidfireの動画を一時停止" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
+        <div>
+          <p class="app-status">Nº 01 · 公開中</p>
+          <h2><a href="/ja/rapidfire/">Rapidfire</a></h2>
+          <p class="app-line">覚えなくていい。キーは画面に出ています。</p>
+          <p class="app-text">ホットキーを押すと、登録したリンク、アプリ、ファイル、ショートカットが一覧で表示され、入力する文字が名前の中に示されます。2〜3回キーを押すだけで開きます。検索欄も、Returnキーも要りません。</p>
+          <div class="get">
+            <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">ライセンスを購入 · 20ドル</a></p>
+            <div class="brew">
+              <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
+              <button class="copy" type="button" aria-label="Homebrewのコマンドをコピー" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">コピー</button>
+            </div>
+            <p class="get-note get-limits"><strong>日本語環境では：</strong>日本語の名前をキーで開くには、英字の別名（エイリアス）が必要です。<a href="/ja/rapidfire/#japanese">詳しく見る</a></p>
+            <p class="get-note">無料版では、「General」という1つのパレットを使えます。このパレットに機能の制限はなく、期間の制限もありません。ライセンスを購入すると、専用のホットキーを持つパレットを追加できます。</p>
+          </div>
+          <p class="app-meta">macOS 15以降 · Swift, SwiftUI · 1.1.0 · 2026</p>
+          <p class="app-links"><a href="/ja/rapidfire/">Rapidfireについて</a> <a href="/rapidfire/docs/" hreflang="en">ドキュメント（英語）</a></p>
+        </div>
+      </li>
+      <li class="app">
+        <figure class="film" data-autoplay data-film="Cinnamonの動画">
+          <div class="film-frame">
+            <a href="/ja/cinnamon/" tabindex="-1" aria-hidden="true"><video src="/cinnamon/hero.mp4" poster="/cinnamon/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="Cinnamonの動画を一時停止" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
+        <div>
+          <p class="app-status">Nº 02 · 公開中</p>
+          <h2><a href="/ja/cinnamon/">Cinnamon</a></h2>
+          <p class="app-line">;laugh; と入力すれば、GIFも動画もファイルもチャットの中へ。</p>
+          <p class="app-text">自分のGIF、動画、サウンド、ファイルを、入力中の場所に本物の添付ファイルとして入れます。Discordでも、メールでも、ファイルのドロップに対応したアプリならどこでも使えます。メニューバーのアイコンにドロップすれば、保存されてコードが付きます。</p>
+          <div class="get">
+            <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">ライセンスを購入 · 15ドル</a></p>
+            <div class="brew">
+              <code>brew trust --cask deposombe/tap/cinnamon<br>brew install --cask deposombe/tap/cinnamon</code>
+              <button class="copy" type="button" aria-label="Homebrewのコマンドをコピー" data-copy="brew trust --cask deposombe/tap/cinnamon&#10;brew install --cask deposombe/tap/cinnamon">コピー</button>
+            </div>
+            <p class="get-note get-limits"><strong>日本語環境では：</strong>日本語入力がオンの間はコードを使えません。ABCに切り替えるか、ピッカーから選びます。<a href="/ja/cinnamon/#japanese">詳しく見る</a></p>
+            <p class="get-note">無料版では、Inbox、自分のセット1つ、監視フォルダ1つを、期間の制限なく使えます。ライセンスを購入すると、セットと監視フォルダを追加でき、タブは合計12個まで増やせます。</p>
+          </div>
+          <p class="app-meta">macOS 15以降 · Swift, SwiftUI · 1.0.3 · 2026</p>
+          <p class="app-links"><a href="/ja/cinnamon/">Cinnamonについて</a> <a href="/cinnamon/docs/" hreflang="en">ドキュメント（英語）</a></p>
+        </div>
+      </li>
+      <li class="app">
+        <figure class="film" data-autoplay data-film="Magic Wandの動画">
+          <div class="film-frame">
+            <a href="/ja/magic-wand/" tabindex="-1" aria-hidden="true"><video src="/magic-wand/hero.mp4" poster="/magic-wand/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none"></video></a>
+            <button class="film-toggle" type="button" aria-label="Magic Wandの動画を一時停止" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+          </div>
+        </figure>
+        <div>
+          <p class="app-status">Nº 03 · 公開中</p>
+          <h2><a href="/ja/magic-wand/">Magic Wand</a></h2>
+          <p class="app-line">ボタンを指すだけで、キーボードショートカットに。</p>
+          <p class="app-text">ボタンにポインタを合わせて、数字を押します。それからは、⌃⌥とその数字でボタンがクリックされます。アプリごと、Webサイトごとに9つずつ使えます。ボタンが移動しても、Magic Wandが見つけ直します。保存したボタンは、ショートカットアプリ、スクリプト、自動化アプリからも使えます。ほとんどのアプリとWebページに対応しています。</p>
+          <div class="get">
+            <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/MagicWand-releases/releases/download/v1.0.1/MagicWand-1.0.1.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Ya1iZhTlbOc4MM21aOciOKKIhcLmpvxF6S3ss09E1LT">ライセンスを購入 · 20ドル</a></p>
+            <div class="brew">
+              <code>brew trust --cask deposombe/tap/magic-wand<br>brew install --cask deposombe/tap/magic-wand</code>
+              <button class="copy" type="button" aria-label="Homebrewのコマンドをコピー" data-copy="brew trust --cask deposombe/tap/magic-wand&#10;brew install --cask deposombe/tap/magic-wand">コピー</button>
+            </div>
+            <p class="get-note get-limits"><strong>日本語環境では：</strong>日本語のアプリや日本語入力では、まだテストしていません。まず無料でお試しください。<a href="/ja/magic-wand/#japanese">詳しく見る</a></p>
+            <p class="get-note">無料版では、すべての機能を期間の制限なく使え、20項目まで保存できます。一度の支払いで、項目数は無制限になります。</p>
+          </div>
+          <p class="app-meta">macOS 15以降 · Swift, SwiftUI · 1.0.1 · 2026</p>
+          <p class="app-links"><a href="/ja/magic-wand/">Magic Wandについて</a> <a href="/magic-wand/docs/" hreflang="en">ドキュメント（英語）</a></p>
+        </div>
+      </li>
+    </ol>
+    <section class="bundle">
+      <h2 id="bundle">3つまとめて</h2>
+      <p class="app-text">Rapidfire、Cinnamon、Magic Wandのライセンスが1つずつ付いて、39ドルです。別々に購入すると55ドルになります。支払いは一度だけで、アプリごとに3台のMacで使えます。どのアプリも、まず無料で試せます。1つだけ必要な場合は、そのアプリのライセンスだけを購入するほうが安く済みます。</p>
+      <p class="get-buttons"><a class="btn" href="https://buy.polar.sh/polar_cl_rO7dsg8SarsRRaRjo1JXbolGkiAT9xJdjBF0X2Ms5Mh">3つまとめて購入 · 39ドル</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/" hreflang="en">プライバシー</a> · <a href="/support/" hreflang="en">サポート</a> · <a href="/press/" hreflang="en">プレス</a></p>
+    <p lang="en">made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

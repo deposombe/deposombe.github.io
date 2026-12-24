@@ -2,11 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deposombe.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/zh/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/ja/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/rapidfire/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/ja/rapidfire/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/zh/rapidfire/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/rapidfire/tour/</loc>
@@ -14,11 +30,27 @@
   </url>
   <url>
     <loc>https://deposombe.com/cinnamon/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/zh/cinnamon/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/ja/cinnamon/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/magic-wand/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/zh/magic-wand/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://deposombe.com/ja/magic-wand/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://deposombe.com/privacy/</loc>

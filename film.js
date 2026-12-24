@@ -1,4 +1,8 @@
 {
+  const words = {
+    zh: { pause: (film) => `暂停${/^\w/.test(film) ? " " : ""}${film}`, play: (film) => `播放${/^\w/.test(film) ? " " : ""}${film}`, film: "影片" },
+    ja: { pause: (film) => `${film}を一時停止`, play: (film) => `${film}を再生`, film: "動画" },
+  }[document.documentElement.lang.split("-")[0]] || { pause: (film) => `Pause ${film}`, play: (film) => `Play ${film}`, film: "the film" };
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const still = reduce || navigator.connection?.saveData === true;
 
@@ -13,7 +17,7 @@
 
     const show = () => {
       button.dataset.state = wanted ? "playing" : "paused";
-      button.setAttribute("aria-label", `${wanted ? "Pause" : "Play"} ${film.dataset.film || "the film"}`);
+      button.setAttribute("aria-label", (wanted ? words.pause : words.play)(film.dataset.film || words.film));
       film.classList.toggle("is-idle", !wanted && (video.ended || video.currentTime === 0));
     };
     const play = () => {
