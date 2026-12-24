@@ -1,5 +1,6 @@
 {
   const words = {
+    de: { pause: (film) => `${film} anhalten`, play: (film) => `${film} abspielen`, film: "Film" },
     zh: { pause: (film) => `暂停${/^\w/.test(film) ? " " : ""}${film}`, play: (film) => `播放${/^\w/.test(film) ? " " : ""}${film}`, film: "影片" },
     ja: { pause: (film) => `${film}を一時停止`, play: (film) => `${film}を再生`, film: "動画" },
   }[document.documentElement.lang.split("-")[0]] || { pause: (film) => `Pause ${film}`, play: (film) => `Play ${film}`, film: "the film" };

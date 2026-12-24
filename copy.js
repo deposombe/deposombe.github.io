@@ -1,4 +1,5 @@
 const copyWords = {
+  de: { copied: "Kopiert", press: "⌘C drücken" },
   zh: { copied: "已拷贝", press: "请按 ⌘C" },
   ja: { copied: "コピーしました", press: "⌘Cを押してください" },
 }[document.documentElement.lang.split("-")[0]] || { copied: "Copied", press: "Press ⌘C" };

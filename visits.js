@@ -48,7 +48,7 @@
   const page = notFound ? "404" : path.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home";
 
   // A translated page counts as its own page (zh-rapidfire), and its links as the English page's links do.
-  const LANGUAGE = /^\/(zh|ja)(?=\/)/;
+  const LANGUAGE = /^\/(de|zh|ja)(?=\/)/;
   const languageOf = (address) => address.match(LANGUAGE)?.[1] || "en";
   const plain = (address) => address.replace(LANGUAGE, "");
 

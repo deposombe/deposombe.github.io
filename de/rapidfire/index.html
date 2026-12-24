@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rapidfire für Mac – ein Launcher, der die Tasten anzeigt</title>
+  <meta name="description" content="Ein Tastaturkürzel zeigt Apps, Links und Dateien mit den Buchstaben, die sie öffnen. Zwei oder drei Tasten genügen. Kostenlos laden, bisher auf Englisch.">
+  <link rel="canonical" href="https://deposombe.com/de/rapidfire/">
+  <link rel="alternate" hreflang="en" href="https://deposombe.com/rapidfire/">
+  <link rel="alternate" hreflang="de" href="https://deposombe.com/de/rapidfire/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://deposombe.com/zh/rapidfire/">
+  <link rel="alternate" hreflang="ja" href="https://deposombe.com/ja/rapidfire/">
+  <link rel="alternate" hreflang="x-default" href="https://deposombe.com/rapidfire/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Rapidfire für Mac – ein Launcher, der die Tasten anzeigt">
+  <meta property="og:description" content="Ein Tastaturkürzel zeigt Apps, Links und Dateien mit den Buchstaben, die sie öffnen. Zwei oder drei Tasten genügen. Kostenlos laden, bisher auf Englisch.">
+  <meta property="og:url" content="https://deposombe.com/de/rapidfire/">
+  <meta property="og:image" content="https://deposombe.com/rapidfire/hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Das Overlay von Rapidfire: eine Liste mit Einträgen, in deren Namen die Buchstaben zum Tippen markiert sind. Der Text im Bild ist auf Englisch.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Rapidfire",
+      "description": "Ein Tastaturkürzel zeigt Apps, Links und Dateien mit den Buchstaben, die sie öffnen. Zwei oder drei Tasten genügen. Kostenlos laden, bisher auf Englisch.",
+      "operatingSystem": "macOS 15 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://deposombe.com/de/rapidfire/",
+      "softwareVersion": "1.1.0",
+      "datePublished": "2026-11-21",
+      "downloadUrl": "https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg",
+      "offers": {
+        "@type": "Offer",
+        "price": "20.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Deposombe",
+        "url": "https://deposombe.com/"
+      }
+    }
+  </script>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/shots.js" defer></script>
+  <script src="/copy.js?v=3" defer></script>
+  <script src="/film.js?v=4" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/de/">Deposombe</a>
+    <nav>
+      <a href="/de/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <a href="/rapidfire/" hreflang="en" lang="en">English</a>
+      <a href="/zh/rapidfire/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a href="/ja/rapidfire/" hreflang="ja" lang="ja">日本語</a>
+      <button class="theme" type="button" aria-label="Zwischen Hell und Dunkel wechseln">Hell / Dunkel</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="crumb"><a href="/de/#apps">Apps</a> › Rapidfire · Erschienen</p>
+        <h1>Rapidfire</h1>
+        <p class="intro">Nichts auswendig lernen. Die Tasten stehen auf dem Bildschirm.</p>
+        <p class="lead">Rapidfire ist ein Tastatur-Launcher für den Mac. Ein Tastaturkürzel zeigt deine Apps, Links, Dateien und Kurzbefehle, und in jedem Namen sind die Buchstaben markiert, die den Eintrag öffnen. Zwei oder drei davon tippen, und er öffnet sich: ohne Suchfeld und ohne Eingabetaste.</p>
+        <div class="get" id="buy">
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Kostenlos laden</a> <a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">Lizenz kaufen · 20 $</a></p>
+          <p class="get-note get-limits"><strong>Gut zu wissen:</strong> Oberfläche und Hilfe gibt es bisher nur auf Englisch. Namen mit Umlauten funktionieren. <a href="#deutsch">Mehr dazu</a></p>
+          <div class="brew">
+            <code>brew trust --cask deposombe/tap/rapidfire<br>brew install --cask deposombe/tap/rapidfire</code>
+            <button class="copy" type="button" aria-label="Homebrew-Befehle kopieren" data-copy="brew trust --cask deposombe/tap/rapidfire&#10;brew install --cask deposombe/tap/rapidfire">Kopieren</button>
+          </div>
+          <p class="get-note">Kostenlos mit einer Palette, General: vollständig nutzbar und ohne Zeitlimit. Eine Lizenz ergänzt weitere Paletten mit eigenen Tastaturkürzeln.</p>
+        </div>
+        <p class="facts facts-after">Version 1.1.0 vom 28. November 2026. Der Download ist kostenlos; eine Lizenz kostet einmalig 20 $ und gilt für 3 Macs.</p>
+      </div>
+      <figure class="film" data-autoplay>
+        <div class="film-frame">
+          <video src="/rapidfire/hero.mp4" poster="/rapidfire/hero.jpg" width="1920" height="1080" muted loop playsinline preload="none" controls></video>
+          <button class="film-toggle" type="button" aria-label="Film anhalten" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="film-pause" d="M3.5 2h3.25v12H3.5zM9.25 2h3.25v12H9.25z"/><path class="film-play" d="M4.5 1.75v12.5L14.25 8z"/></svg></button>
+        </div>
+        <figcaption>Ohne Ton, Oberfläche auf Englisch: Mail, ein Kalender, ein Budget und ein Chat, jeweils mit zwei Buchstaben geöffnet, danach ein Link, der aus dem Browser hineingezogen wird. <a href="#tour">Den ganzen Rundgang ansehen (4:22)</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="doc">
+      <p class="links"><a href="/rapidfire/docs/" hreflang="en">Zur Dokumentation (Englisch)</a></p>
+
+      <div class="shots">
+        <div class="shots-strip" tabindex="0" role="group" aria-label="Bildschirmfotos von Rapidfire">
+        <figure>
+          <img src="/rapidfire/overlay.jpg" alt="Das Overlay von Rapidfire auf einem Schreibtisch: drei Spalten mit Einträgen, in jedem Namen ist die Taste zum Tippen markiert, die Ordner Apps, Mac Settings und Start the Day sind aufgeklappt" width="1330" height="976">
+          <figcaption>Das Overlay ist der Launcher selbst. Ein Tastaturkürzel zeigt alle Einträge mit den Tasten, die sie öffnen. Hier sind die Ordner mit Show All aufgeklappt.</figcaption>
+        </figure>
+        <figure>
+          <img src="/rapidfire/drop-zone.jpg" alt="Eine Datei wird zur Menüleiste gezogen, wo ein Feld unter dem Symbol von Rapidfire Drop to add anzeigt" width="1330" height="976" loading="lazy">
+          <figcaption>Die Ablagefläche. Ziehe eine Adresse aus dem Browser, eine Datei, einen Ordner oder eine App auf das Symbol von Rapidfire in der Menüleiste: Quick Add öffnet sich fertig ausgefüllt und wartet nur noch auf die Bestätigung.</figcaption>
+        </figure>
+        </div>
+        <p class="shots-dots"><button type="button" aria-pressed="true" aria-label="Bild 1: das Overlay"></button><button type="button" aria-pressed="false" aria-label="Bild 2: die Ablagefläche"></button></p>
+      </div>
+
+      <h2 id="deutsch">Rapidfire auf einem deutschen Mac</h2>
+      <ul>
+        <li><strong>Bisher nur auf Englisch.</strong> Menüs, Einstellungen und Hilfe gibt es noch nicht auf Deutsch. Deine Einträge kannst du natürlich deutsch benennen.</li>
+        <li><strong>Umlaute funktionieren.</strong> Ä, Ö und Ü lassen sich mit A, O und U tippen, ß mit ss. „Übersicht“ öffnet sich also auch mit U.</li>
+        <li><strong>Mit einer Hand: für QWERTY ausgelegt.</strong> Die Spiegeltasten folgen dem amerikanischen Layout. Mit QWERTZ passen einzelne Tasten deshalb nicht, vor allem Y und Z.</li>
+      </ul>
+
+      <h2 id="keys">Die Tasten kommen aus den Namen</h2>
+      <ul>
+        <li>Zwei oder drei Tasten führen zu einem Eintrag unter Hunderten.</li>
+        <li>Gleiche Namen ergeben auf jedem Mac die gleichen Tasten.</li>
+        <li>Ein Eintrag öffnet sich, sobald nur noch er übrig ist.</li>
+      </ul>
+
+      <h2 id="links">Was sich öffnen lässt</h2>
+      <ul>
+        <li>Websites, Apps, Dateien und Ordner, Kurzbefehle, Aktionen von BetterTouchTool und Keyboard Maestro sowie Bereiche der Systemeinstellungen.</li>
+        <li>Ein Link kann zuerst nach Text fragen: Ein einziger Eintrag durchsucht eine Website oder übergibt den Text an einen Kurzbefehl.</li>
+        <li>Ziehe eine Adresse aus dem Browser, eine Datei, einen Ordner oder eine App auf das Symbol in der Menüleiste, und Quick Add öffnet sich.</li>
+      </ul>
+
+      <h2 id="habits">Gelernte Tasten bleiben, wie sie sind</h2>
+      <ul>
+        <li>Bevor ein Eintrag hinzukommt, zeigt Rapidfire, bei welchen Einträgen sich dadurch die Tasten ändern würden, die meistgenutzten zuerst.</li>
+        <li>Fest vergebene Tasten bleiben für einen Eintrag reserviert.</li>
+        <li>Jede Änderung lässt sich widerrufen.</li>
+      </ul>
+
+      <h2 id="library">Paletten und Ordner</h2>
+      <p>Eine Palette ist eine eigene Sammlung von Einträgen. Weitere Paletten neben General und alles, was darauf aufbaut, erfordern eine Lizenz.</p>
+      <ul>
+        <li>Paletten gruppieren Einträge und haben jeweils eigene Tastaturkürzel. Jede Palette kann auch innerhalb einer anderen erscheinen.</li>
+        <li>Show All klappt alle Ordner auf, sodass die ganze Bibliothek auf einmal zu sehen ist.</li>
+        <li>Eine dynamische Palette zeigt je nach Uhrzeit, Netzwerk oder aktiver App eine andere Palette.</li>
+        <li>Wer beim Auswählen die Control-Taste gedrückt hält, öffnet alle Einträge der Palette auf einmal.</li>
+      </ul>
+
+      <h2 id="assistant">Ein KI-Assistent kann die Einrichtung übernehmen</h2>
+      <p>Rapidfire enthält einen MCP-Server. MCP ist der übliche Weg, über den KI-Assistenten mit Apps zusammenarbeiten. Verbinde einen Assistenten und bitte ihn in normalen Worten, Paletten anzulegen, Namen zu kürzen oder Einträge zu verschieben. Jede seiner Änderungen wird aufgelistet und lässt sich zurücknehmen. Rapidfire selbst enthält keine KI und erzeugt nichts: Der Assistent ist ein Programm deiner Wahl auf deinem Mac und verbindet sich dort mit Rapidfire.</p>
+
+      <h2 id="one-hand">Eine Hand genügt</h2>
+      <p>Liegt eine Hand auf der Maus, lässt sich jede Taste der anderen Tastaturhälfte über ihre Spiegeltaste auf der näheren Hälfte tippen.</p>
+
+      <h2 id="mac">Passt zum Rest des Mac</h2>
+      <ul>
+        <li>Die iCloud-Synchronisierung hält die Bibliothek auf allen Macs auf demselben Stand.</li>
+        <li>Spotlight, Siri und die App „Kurzbefehle“ können Einträge finden und öffnen.</li>
+        <li>VoiceOver, Sprachsteuerung, Schaltersteuerung und die Bedienung nur mit der Tastatur werden unterstützt.</li>
+      </ul>
+
+      <h2 id="privacy">Datenschutz und Berechtigungen</h2>
+      <ul>
+        <li>Kein Account. Bibliothek, Einstellungen und Nutzungszähler sind Dateien auf dem Mac, und nichts daraus wird an Deposombe gesendet. Keine Analyse des Nutzungsverhaltens, keine Werbung.</li>
+        <li>Rapidfire braucht weder die Berechtigung „Bedienungshilfen“ noch „Eingabeüberwachung“. Es benötigt nur Zugriff auf die Ordner mit Dateien, die als Einträge hinterlegt sind, und du erlaubst ihn Ordner für Ordner.</li>
+        <li>Die App geht einmal am Tag ins Netz, um nach Updates zu suchen, und prüft nach Eingabe eines Lizenzschlüssels etwa einmal am Tag den Schlüssel bei Polar. Die iCloud-Synchronisierung ist aus, bis du sie einschaltest, und nutzt dann deinen eigenen iCloud-Account.</li>
+        <li>Ein Absturzbericht wird nur verschickt, wenn du ihn selbst per E-Mail sendest. Vorher siehst du alles, was darin steht.</li>
+      </ul>
+      <p class="links"><a href="/privacy/#rapidfire" hreflang="en">Datenschutz im Detail (Englisch)</a></p>
+
+      <h2 id="tour">Der ganze Rundgang</h2>
+      <p>Vier Minuten und 22 Sekunden, in der echten App aufgenommen, ohne Ton, in zehn Kapiteln: vom Öffnen einer App mit zwei Buchstaben bis zu Ordnern und Show All. Die Texte im Film sind auf Englisch.</p>
+      <figure class="film">
+        <div class="film-frame">
+          <video src="/rapidfire/tour.mp4" poster="/rapidfire/tour.jpg" width="1920" height="1080" controls playsinline preload="none"></video>
+        </div>
+      </figure>
+      <p class="links"><a href="/rapidfire/tour/" hreflang="en">Nach Kapiteln ansehen (Englisch)</a> <a href="https://www.youtube.com/watch?v=hN4kdBPKvN4">Auf YouTube ansehen</a></p>
+
+      <h2 id="download">Download</h2>
+      <p><a href="https://github.com/deposombe/Rapidfire-releases/releases/download/v1.1.0/Rapidfire-1.1.0.dmg">Rapidfire 1.1.0</a> ist ein Image mit 8,1 MB und liegt auf GitHub. Öffne es und ziehe Rapidfire in den Ordner „Programme“. Danach aktualisiert sich Rapidfire selbst.</p>
+      <p>Mit <a href="https://brew.sh">Homebrew</a> geht es genauso, mit den zwei Zeilen oben auf dieser Seite. Homebrew 7 und neuer installiert Casks außerhalb der eigenen Sammlung erst, wenn man ihnen vertraut; dafür ist die erste Zeile da. In älteren Versionen genügt die zweite.</p>
+      <p>Der Download ist kostenlos und läuft auch ohne Lizenz: mit einer Palette, General, vollständig nutzbar und ohne Zeitlimit.</p>
+
+      <h2 id="price">Preis</h2>
+      <p><strong>20 $, einmalig.</strong> Eine Lizenz gilt für 3 Macs und enthält alle Updates der Version 1.x.</p>
+      <p>Ohne Lizenz ist Rapidfire ein vollständiger Launcher mit der Palette General, ohne Zeitlimit. Was eine Lizenz erfordert, trägt ein Schloss; Kaufaufforderungen gibt es nicht.</p>
+      <table>
+        <thead><tr><th>Kostenlos</th><th>Mit Lizenz</th></tr></thead>
+        <tbody>
+          <tr><td>Eine Palette, General, mit beliebig vielen Einträgen</td><td>Weitere Paletten, jede mit eigenen Tastaturkürzeln</td></tr>
+          <tr><td>Websites, Apps, Dateien, Ordner, Kurzbefehle und Links, die nach Text fragen</td><td>Paletten als Ordner in anderen Paletten, mit Show All aufgeklappt</td></tr>
+          <tr><td>Ablagefläche, Quick Add und Editor</td><td>Dynamische Paletten nach Uhrzeit, Netzwerk oder aktiver App</td></tr>
+          <tr><td>iCloud-Synchronisierung, Backups, Export</td><td>Alle Einträge einer Palette auf einmal öffnen</td></tr>
+          <tr><td>Spotlight, Siri, die App „Kurzbefehle“, der MCP-Server</td><td>Geteilte Paletten als eigene Paletten importieren</td></tr>
+          <tr><td>Tippen mit einer Hand, alle Darstellungen und Einstellungen</td><td></td></tr>
+        </tbody>
+      </table>
+      <p><a class="btn" href="https://buy.polar.sh/polar_cl_T0tx3ocgry3MnPBrWOjg9Mb2wFvdgLCWuRchk3XVyEW">Lizenz kaufen · 20 $</a></p>
+      <p>Der Lizenzschlüssel kommt sofort nach der Zahlung per E-Mail und steht auch im <a href="https://polar.sh/deposombe/portal">Kundenportal von Polar</a>. Eingegeben wird er unter Settings › License. Rapidfire selbst kannst du schon jetzt laden, vor oder nach dem Kauf.</p>
+      <p>Die Zahlungsseite ist auf Englisch, der Preis in US-Dollar. Welche Zahlungsarten möglich sind, zeigt Polar je nach Land an.</p>
+      <p>Verkauft wird die Lizenz von <a href="https://polar.sh">Polar</a> (Polar Software, Inc.). Polar ist Wiederverkäufer und rechtlich der Verkäufer (Merchant of Record) und kümmert sich um Zahlung, Steuern und Rechnung. Es ist eine einmalige Zahlung, nichts verlängert sich.</p>
+      <p>Innerhalb von 14 Tagen nach dem Kauf gibt es das Geld ohne Angabe von Gründen zurück: Eine E-Mail an <a href="mailto:support@deposombe.com">support@deposombe.com</a> genügt. Polar erstattet auf dem Weg, auf dem bezahlt wurde.</p>
+      <p>Wer auch Cinnamon und Magic Wand möchte, kann <a href="/de/#bundle">alle drei zusammen kaufen</a>.</p>
+
+      <h2 id="questions">Fragen</h2>
+      <h3>Ersetzt es Raycast, Alfred oder Spotlight?</h3>
+      <p>Nein. Dort tippst du einen Namen in ein Suchfeld und findest alles auf dem Mac. Rapidfire ist für das, was du jeden Tag öffnest: Es zeigt diese Dinge mit ihren Tasten, und zwei oder drei Buchstaben öffnen eines davon. Es läuft neben den anderen, mit eigenem Tastaturkürzel.</p>
+      <h3>Was unterscheidet es von Leader Key oder der Konfliktpalette von Keyboard Maestro?</h3>
+      <p>Die Konfliktpalette (conflict palette) von Keyboard Maestro wählt ein Makro über die Buchstaben seines Namens aus. Rapidfire macht aus dieser Idee einen eigenen Launcher. Makros musst du keine bauen: Ziehe einen Link, eine App oder eine Datei auf das Symbol in der Menüleiste, und sie ist hinterlegt. In Leader Key vergibst du jede Taste von Hand. In Rapidfire ergeben sich die Tasten aus den Namen, und bevor ein Eintrag hinzukommt, siehst du, welche Tasten sich ändern würden.</p>
+      <h3>Welche Berechtigungen braucht es?</h3>
+      <p>Keine, die den ganzen Mac betreffen: keine Bedienungshilfen, keine Eingabeüberwachung, keinen Festplattenvollzugriff. Einträge, die Dateien öffnen, brauchen Zugriff auf den Ordner der Datei. Du erlaubst ihn einmal unter Settings › Files.</p>
+      <h3>Was genau ist kostenlos?</h3>
+      <p>Der ganze Launcher mit einer Palette, General: beliebig viele Einträge, die Ablagefläche, iCloud-Synchronisierung, Kurzbefehle und Siri, der MCP-Server und alle Einstellungen. Es gibt kein Zeitlimit und keine Kaufaufforderungen. Was eine Lizenz ergänzt, steht in der Tabelle unter <a href="#price">Preis</a>.</p>
+      <h3>Was passiert mit den Paletten, wenn eine Lizenz entfernt wird?</h3>
+      <p>Nichts wird gelöscht. Paletten, die eine Lizenz erfordern, bleiben in der Bibliothek, in Backups und in der Synchronisierung erhalten und tragen ein Schloss. Sie funktionieren wieder, sobald der Schlüssel erneut eingegeben ist. Die Bibliothek lässt sich jederzeit als Datei exportieren.</p>
+      <h3>Kommt eine deutsche Version?</h3>
+      <p>Bisher ist nichts Festes geplant. Wer sich eine deutsche Oberfläche wünscht, schreibt am besten an <a href="mailto:support@deposombe.com">support@deposombe.com</a>.</p>
+      <h3>Wird es weiterentwickelt?</h3>
+      <p>Ja. Alle Versionen stehen mit Datum und Änderungen in der <a href="/rapidfire/#changes" hreflang="en">Versionsliste (Englisch)</a>. Alle Updates der Version 1.x sind in der Lizenz enthalten.</p>
+      <h3>Wer steckt hinter Rapidfire?</h3>
+      <p>Deposombe, ein unabhängiges, in der EU registriertes Softwareunternehmen; der genaue Name steht auf der <a href="/privacy/" hreflang="en">Datenschutzseite (Englisch)</a>. Rapidfire ist mit der Apple Developer ID von Deposombe signiert und von Apple notarisiert. Lizenzen werden über Polar verkauft, und der <a href="/support/#rapidfire" hreflang="en">Support</a> antwortet innerhalb von 48 Stunden. Schreibe am besten auf Englisch.</p>
+
+      <h2 id="requirements">Systemvoraussetzungen</h2>
+      <p>macOS 15 Sequoia oder neuer. Für Macs mit Apple Chip entwickelt; eine Intel-Version ist in derselben App enthalten.</p>
+
+      <h2 id="more">Mehr</h2>
+      <p class="links"><a href="/rapidfire/docs/" hreflang="en">Dokumentation</a> <a href="/rapidfire/docs/shortcuts/" hreflang="en">Tastaturkürzel</a> <a href="/rapidfire/#changes" hreflang="en">Versionen</a> <a href="/privacy/#rapidfire" hreflang="en">Datenschutz</a> <a href="/support/#rapidfire" hreflang="en">Support</a></p>
+      <p>Diese Seiten sind auf Englisch.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/" hreflang="en">Datenschutz</a> · <a href="/support/" hreflang="en">Support</a> · <a href="/press/" hreflang="en">Presse</a></p>
+    <p lang="en">made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
