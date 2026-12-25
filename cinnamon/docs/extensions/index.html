@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extensions — Cinnamon Help</title>
+  <meta name="description" content="An extension is a tab you can search: a script finds the results, and Cinnamon shows them and puts in the one you pick.">
+  <link rel="canonical" href="https://deposombe.com/cinnamon/docs/extensions/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposombe">
+  <meta property="og:title" content="Extensions — Cinnamon Help">
+  <meta property="og:description" content="An extension is a tab you can search: a script finds the results, and Cinnamon shows them and puts in the one you pick.">
+  <meta property="og:url" content="https://deposombe.com/cinnamon/docs/extensions/">
+  <meta property="og:image" content="https://deposombe.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deposombe. Less in your way.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deposombe">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/vendor/canvas-confetti/confetti.browser.js" defer></script>
+  <script src="/bats.js" defer></script>
+  <script src="/ref.js" defer></script>
+  <script src="/visits.js" defer></script>
+  <script src="/vendor/goatcounter/count.js" defer data-goatcounter="https://deposombe.goatcounter.com/count"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Deposombe</a>
+    <nav>
+      <a href="/#apps">Apps</a>
+      <a href="https://github.com/deposombe">GitHub</a>
+      <a href="https://x.com/deposombe">X</a>
+      <a href="https://bsky.app/profile/deposombe.bsky.social">Bluesky</a>
+      <a rel="me" href="https://mastodon.social/@deposombe">Mastodon</a>
+      <a href="https://www.youtube.com/@Deposombe">YouTube</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark">Light / Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="/cinnamon/">Cinnamon</a> › <a href="/cinnamon/docs/">Help</a></p>
+    <h1>Extensions</h1>
+    <p class="intro">An extension is a tab you can search: a script finds the results, and Cinnamon shows them and puts in the one you pick. Extensions need a license.</p>
+    <p class="updated">Last updated 25 December 2026</p>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <a href="#search-with-an-extension">Search with an extension</a>
+        <a href="#add-an-extension">Add an extension</a>
+        <a href="#add-from-a-link">Add from a link</a>
+        <a href="#scripts-that-need-an-api-key">Scripts that need an API key</a>
+        <a href="#give-a-place-its-own-prefix">Give a place its own prefix</a>
+        <a href="#write-a-script">Write a script</a>
+        <a href="#if-an-extension-doesn-t-work">If an extension doesn't work</a>
+        <a href="#read-next">Read next</a>
+      </nav>
+
+      <h2 id="search-with-an-extension">Search with an extension</h2>
+      <p>Type the extension's name or prefix, your words, and a number, all between code symbols. With an extension named snippets and the prefix n:</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>;n;shrug;1</strong></td><td>The first result for shrug. After one digit Cinnamon waits a moment for a second.</td></tr>
+            <tr><td><strong>;n;shrug;;</strong></td><td>The first result, at once.</td></tr>
+            <tr><td><strong>;n;shrug;2;</strong></td><td>The second result, at once.</td></tr>
+            <tr><td><strong>;n;</strong></td><td>Stop after the prefix, and the picker opens on the extension.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In the picker, extensions have their own section above GIF. Search, then type a number or press Return. Keep in Library (⌘K) puts a result in your library, where it has a code of its own and works offline.</p>
+      <p>Words can hold letters, digits, spaces and the signs - _ . , ' &amp; + ! ? and /. A part starts with a letter or a digit.</p>
+
+      <h2 id="add-an-extension">Add an extension</h2>
+      <ol>
+        <li>Open Settings › Extensions and drop the script (a .js file) there, or click Add Extension….</li>
+        <li>Check the name and the prefix, and try it with a few words under Try It.</li>
+        <li>Click Add.</li>
+      </ol>
+      <p>The script is copied into the Scripts folder of your library, so it works on every Mac the library syncs to. Switching an extension off applies to this Mac only.</p>
+      <p>A word leads to one thing only. A prefix that a set, a watched folder or an item's code already has can't be given to an extension.</p>
+      <p class="note">Add only scripts you trust. A script can't read your files or see what you type elsewhere, but it gets the words you search for and the text files beside it, and can send them to any website.</p>
+
+      <h2 id="add-from-a-link">Add from a link</h2>
+      <ol>
+        <li>Open Settings › Extensions and click Add from Link…, or drop the link on the pane.</li>
+        <li>Paste the link and click Continue. Public gists work, and scripts on GitHub, GitLab, Codeberg and Pastebin, or a link straight to a .js file.</li>
+        <li>Click Show Script to read it. None of it has run yet.</li>
+        <li>Click Continue, then check the name and the prefix as above.</li>
+      </ol>
+      <p>For a newer version, Control-click the extension and choose Update from Link…. The new script is shown first, and nothing updates by itself. The old script is kept in Cinnamon's backups.</p>
+
+      <h2 id="scripts-that-need-an-api-key">Scripts that need an API key</h2>
+      <p>Some sites answer only with a key of your own. A script reads it from a text file beside it, usually key.txt.</p>
+      <ol>
+        <li>When adding the script, click Add and Create “key.txt”. The empty file opens in your text editor.</li>
+        <li>Paste the key and save.</li>
+      </ol>
+      <p>If the file is empty, or a search failed because it is missing, Settings › Extensions says so under the extension's name, with a button to create or open it.</p>
+      <p class="note">The file is plain text and syncs with your library, so anyone who can open the library folder can read it, and the script can send it anywhere. Use a key made only for this, with a spending limit if the site has one.</p>
+
+      <h2 id="give-a-place-its-own-prefix">Give a place its own prefix</h2>
+      <p>Some scripts take two parts, such as a channel and then words: ;n;channel;words;1. To type the first part once and for all, click Edit… beside the extension, then Add Prefix. With the prefix so standing for some_channel, ;so;words;1 does the same.</p>
+
+      <h2 id="write-a-script">Write a script</h2>
+      <p>A script is a JavaScript file with a function named search. It gets what was typed and returns a list of results. This one is complete: save it as snippets.js and add it.</p>
+      <pre class="example"><code>extension = { name: &quot;snippets&quot;, prefix: &quot;n&quot;, shows: &quot;list&quot; };
+
+const snippets = [
+  { title: &quot;Email sign-off&quot;, text: &quot;Best regards,\nAlex&quot; },
+  { title: &quot;Meeting link&quot;, link: &quot;https://example.com/meeting&quot; },
+  { title: &quot;Shrug&quot;, text: &quot;¯\\_(ツ)_/¯&quot; },
+];
+
+function search([words]) {
+  return snippets.filter(s =&gt; s.title.toLowerCase().includes(words.toLowerCase()));
+}</code></pre>
+      <p>The first line is optional and says what the extension is:</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>name, prefix</strong></td><td>What Settings suggests when the script is added.</td></tr>
+            <tr><td><strong>shows</strong></td><td>&quot;list&quot; for rows of text, &quot;grid&quot; for pictures. A grid when left out.</td></tr>
+            <tr><td><strong>parts</strong></td><td>What it asks for, one part or two, such as [&quot;channel&quot;, &quot;words&quot;].</td></tr>
+            <tr><td><strong>searchOn</strong></td><td>&quot;return&quot; to search only on Return or the closing symbol, for sites that count searches.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Each result has a title and one thing to put in:</p>
+      <div class="table">
+        <table>
+          <tbody>
+            <tr><td><strong>text</strong></td><td>Text, put in as it is.</td></tr>
+            <tr><td><strong>link</strong></td><td>A web address, put in as a link.</td></tr>
+            <tr><td><strong>file</strong></td><td>The https address of a file, which is downloaded and put in as a file.</td></tr>
+            <tr><td><strong>detail, length</strong></td><td>Optional: a second line, and how long a sound or a video is.</td></tr>
+            <tr><td><strong>picture, sound</strong></td><td>Optional: https addresses of a preview.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>To ask a website, use fetch, with https addresses. With { keep: true } as its second argument Cinnamon keeps the answer on this Mac, uses it at once the next time and renews it in the background. console.log writes to Try It.</p>
+      <p>To keep an API key out of the script, read it from a text file beside it: readFile(&quot;key.txt&quot;). Write the name out like that, and Cinnamon offers to create the file when the script is added. Share the script, not that file.</p>
+      <p>fetch reaches websites only. A script that asks a server on this Mac or your local network needs Allow addresses on this Mac and the local network, in Edit…. That holds for this extension on this Mac, and goes off when its script is replaced or updated. Switch it on only for a script you wrote or have read: it can then ask anything in your network that answers without a password, and send what it gets to any website.</p>
+      <p>When you change a script, Cinnamon uses the new version at once.</p>
+
+      <h2 id="if-an-extension-doesn-t-work">If an extension doesn't work</h2>
+      <ul>
+        <li>Settings › Extensions says under its name what is wrong. Edit… opens Try It, which shows the script's own error.</li>
+        <li>A script that is slow or stops can't stop Cinnamon: your codes, sets and folders keep working.</li>
+        <li>An extension depends on the website it asks. When the site changes, its script may need a new version: choose Update from Link… or Replace Script….</li>
+        <li>Without a license, extensions show a padlock and don't run. Nothing is deleted.</li>
+      </ul>
+
+      <h2 id="read-next">Read next</h2>
+      <ul class="see">
+        <li><a href="/cinnamon/docs/codes/">Typing Codes</a>: A code is typed between two code symbols, like ;c1;. Nothing happens until the closing symbol, so short codes and longer ones can both exist.</li>
+        <li><a href="/cinnamon/docs/gif-search/">GIF Search</a>: Find a GIF you've never saved: type ;; and a few words in any app, and the GIF goes in as a link. It comes from KLIPY, it's free and it has no ads. Set it up in Settings › GIFs.</li>
+        <li><a href="/cinnamon/docs/license/">License</a>: Cinnamon is free with your Inbox, one set and one watched folder. A license, bought once, opens extensions and all twelve tabs on 3 Macs.</li>
+      </ul>
+
+      <nav class="pager" aria-label="More help">
+        <a href="/cinnamon/docs/gif-search/" rel="prev">← GIF Search</a>
+        <a href="/cinnamon/docs/sets-and-folders/" rel="next">Sets and Watched Folders →</a>
+      </nav>
+    </div>
+
+    <p class="get-app"><strong>Cinnamon</strong> is free to download. <a href="/cinnamon/#buy">Download it or buy a license</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Deposombe</p>
+    <p class="legal"><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a> · <a href="/press/">Press</a></p>
+    <p>made with <button class="bats" type="button" aria-label="Release the bats">🦡</button> by <a href="https://deposombe.com">🦡</a></p>
+  </footer>
+
+  <script>
+    document.querySelector(".theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

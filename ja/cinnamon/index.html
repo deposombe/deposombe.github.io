@@ -37,9 +37,9 @@
       "operatingSystem": "macOS 15 or later",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://deposombe.com/ja/cinnamon/",
-      "softwareVersion": "1.0.3",
+      "softwareVersion": "1.1.0",
       "datePublished": "2026-12-01",
-      "downloadUrl": "https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg",
+      "downloadUrl": "https://github.com/deposombe/Cinnamon-releases/releases/download/v1.1.0/Cinnamon-1.1.0.dmg",
       "offers": {
         "@type": "Offer",
         "price": "15.00",
@@ -95,15 +95,15 @@
         <p class="intro">;laugh; と入力すれば、GIFも動画もファイルもチャットの中へ。</p>
         <p class="lead">Cinnamonは、自分のGIF、動画、サウンド、ファイルを、入力中の場所に本物の添付ファイルとして入れます。Discordでも、メールでも、ファイルのドロップに対応したMacアプリならどこでも使えます。短いコードを入力するだけです。Finderのウインドウを開く必要も、ドラッグする必要もありません。</p>
         <div class="get" id="buy">
-          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">ライセンスを購入 · 15ドル</a></p>
+          <p class="get-buttons"><a class="btn btn-fill" href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.1.0/Cinnamon-1.1.0.dmg">無料ダウンロード</a> <a class="btn" href="https://buy.polar.sh/polar_cl_Am6ucYBo5TyosRPpOiG3q6p00Gwr4ktguK9o94YajHR">ライセンスを購入 · 15ドル</a></p>
           <p class="get-note get-limits"><strong>ダウンロードの前に：</strong>画面とヘルプは現在、英語のみです。日本語入力がオンの間はコードを使えないため、ABCに切り替えるか、ピッカーから選びます。<a href="#japanese">詳しく見る</a></p>
           <div class="brew">
             <code>brew trust --cask deposombe/tap/cinnamon<br>brew install --cask deposombe/tap/cinnamon</code>
             <button class="copy" type="button" aria-label="Homebrewのコマンドをコピー" data-copy="brew trust --cask deposombe/tap/cinnamon&#10;brew install --cask deposombe/tap/cinnamon">コピー</button>
           </div>
-          <p class="get-note">無料版では、Inbox、自分のセット1つ、監視フォルダ1つを、期間の制限なく使えます。ライセンスを購入すると、セットと監視フォルダを追加でき、タブは合計12個まで増やせます。</p>
+          <p class="get-note">無料版では、Inbox、自分のセット1つ、監視フォルダ1つを、期間の制限なく使えます。ライセンスを購入すると、セットと監視フォルダを追加でき、タブは合計12個まで増やせます。さらに、自分で追加したスクリプトでWebサイトを検索するタブ「拡張機能」も使えます。</p>
         </div>
-        <p class="facts facts-after">バージョン1.0.3、2026年12月21日公開。ダウンロードは無料。ライセンスは15ドルの買い切りで、3台のMacで使えます。</p>
+        <p class="facts facts-after">バージョン1.1.0、2026年12月25日公開。ダウンロードは無料。ライセンスは15ドルの買い切りで、3台のMacで使えます。</p>
       </div>
       <figure class="film" data-autoplay>
         <div class="film-frame">
@@ -133,7 +133,7 @@
         <li>Cinnamonには2つの許可が必要です。「入力監視」は入力されたコードに気づくため、「アクセシビリティ」はコードを消してファイルをペーストするために使います。</li>
         <li>押されたキーはコードと照合され、すぐに破棄されます。入力した内容が記録、保存、送信されることはありません。</li>
         <li>パスワード欄では、macOSがすべてのアプリから入力を隠します。Cinnamonも例外ではありません。メニューから一時停止している間、Cinnamonはキーを一切見ません。</li>
-        <li>アカウントは不要で、利用状況の分析も広告もありません。GIF検索がオフで、Webから何もドロップしていなければ、通信するのは1日1回のアップデート確認と、ライセンスキー入力後のPolarへのキー確認だけです。</li>
+        <li>アカウントは不要で、利用状況の分析も広告もありません。GIF検索がオフで、拡張機能を追加しておらず、Webから何もドロップしていなければ、通信するのは1日1回のアップデート確認と、ライセンスキー入力後のPolarへのキー確認だけです。</li>
       </ul>
       <p class="links"><a href="/privacy/#cinnamon" hreflang="en">プライバシーの詳細（英語）</a></p>
 
@@ -162,6 +162,10 @@
       <h2 id="gif-search">GIF検索</h2>
       <p><code>;;</code>と言葉をいくつか入力すると、保存していないGIFをリンクとして入れられます。最初はオフで、自分でオンにするまで動きません。無料で、広告もありません。KLIPYを利用しています。</p>
 
+      <h2 id="extensions">拡張機能</h2>
+      <p>拡張機能は、検索できるタブです。スクリプトがWebサイトから結果を探し、選んだものがその場に入ります。<code>;n;shrug;1</code>のように入力するか、プレフィックスのあとで手を止めて、結果を見てから選びます。スクリプト次第で、エモート配信サービスにあるチャンネルのエモート、サウンド、動画、定型文など、サイトにあるファイルを呼び出せます。</p>
+      <p>拡張機能にはライセンスが必要です。Cinnamonにはスクリプトは付属せず、Deposombeはスクリプトの提供も、ホストも、確認もしていません。スクリプトは「設定 › Extensions」にドロップするか、リンクから追加します。自分で書くこともできます。スクリプトは、あなたのファイルを読むことも、ほかの場所での入力を見ることもできません。受け取るのは検索語だけで、それを問い合わせ先のWebサイトに送ることができます。信頼できるスクリプトだけを追加してください。<a href="/cinnamon/docs/extensions/">拡張機能のしくみ</a>（英語）</p>
+
       <h2 id="library">ライブラリは普通のフォルダ</h2>
       <ul>
         <li>あなたのファイルが、わかりやすい名前で入った普通のフォルダです。iCloud Drive、Dropbox、Syncthing、外部ディスクなどに置き、それぞれのMacで選んでください。</li>
@@ -169,7 +173,7 @@
       </ul>
 
       <h2 id="download">ダウンロード</h2>
-      <p><a href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.0.3/Cinnamon-1.0.3.dmg">Cinnamon 1.0.3</a>は、5.4 MBのディスクイメージです。開いて、Cinnamonを「アプリケーション」フォルダにドラッグしてください。その後は自動でアップデートされます。</p>
+      <p><a href="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.1.0/Cinnamon-1.1.0.dmg">Cinnamon 1.1.0</a>は、7.4 MBのディスクイメージです。開いて、Cinnamonを「アプリケーション」フォルダにドラッグしてください。その後は自動でアップデートされます。</p>
       <p><a href="https://brew.sh">Homebrew</a>を使う場合は、このページの上部にある2行のコマンドで同じようにインストールできます。Homebrew 7以降では、公式コレクション以外のcaskは、先に信頼の設定をしないとインストールできません。1行目はそのためのものです。古いバージョンでは2行目だけで済みます。</p>
       <p>ダウンロードは無料で、ライセンスがなくても使えます。Inbox、自分のセット1つ、監視フォルダ1つを、期間の制限なく使えます。</p>
 
@@ -180,7 +184,7 @@
         <thead><tr><th>無料</th><th>ライセンスあり</th></tr></thead>
         <tbody>
           <tr><td>Inbox、自分のセット1つ、監視フォルダ1つ</td><td>セットと監視フォルダを追加、タブは合計12個まで</td></tr>
-          <tr><td>すべての種類のコード、ピッカー、GIF検索</td><td>ほかに制限されている機能はありません</td></tr>
+          <tr><td>すべての種類のコード、ピッカー、GIF検索</td><td>拡張機能：自分で追加したスクリプトでWebサイトを検索するタブ</td></tr>
           <tr><td>ドラッグでの登録、項目数は無制限</td><td></td></tr>
           <tr><td>バックアップ、取り消し、すべての設定</td><td></td></tr>
         </tbody>
@@ -202,7 +206,7 @@
       <h3>「入力監視」と「アクセシビリティ」が必要なのはなぜですか？</h3>
       <p>「入力監視」によって、どのアプリでも入力されたコードに気づけます。「アクセシビリティ」によって、コードを消してファイルをペーストできます。キーはコードと照合した後に破棄され、入力した内容が記録や送信されることはありません。</p>
       <h3>無料で使えるのはどこまでですか？</h3>
-      <p>Inbox、自分のセット1つ、監視フォルダ1つの中では、すべてです。どのコードも、ピッカーも、GIF検索も使え、項目数にも期間にも制限はありません。ライセンスで増えるのは、セットと監視フォルダだけです。</p>
+      <p>Inbox、自分のセット1つ、監視フォルダ1つの中では、すべてです。どのコードも、ピッカーも、GIF検索も使え、項目数にも期間にも制限はありません。ライセンスで増えるのは、セットと監視フォルダ、そして拡張機能です。ほかに制限されている機能はありません。</p>
       <h3>使うのをやめたら、ファイルはどうなりますか？</h3>
       <p>そのまま残ります。ライブラリは、わかりやすい名前のファイルが入った普通のフォルダです。ライセンスが必要なタブが削除されることもありません。</p>
       <h3>日本語版は出ますか？</h3>

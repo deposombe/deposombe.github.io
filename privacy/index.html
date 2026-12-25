@@ -53,7 +53,7 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="intro">What happens to personal data on deposombe.com, in email to Deposombe, in Rapidfire, in Cinnamon and in Magic Wand.</p>
-    <p class="updated">Last updated 21 December 2026</p>
+    <p class="updated">Last updated 25 December 2026</p>
 
     <div class="doc">
       <ul class="summary">
@@ -164,10 +164,10 @@
       <h3>What stays on the Mac</h3>
       <ul>
         <li>The library is an ordinary folder, <code>Cinnamon Library</code> in the home folder unless you choose another: the files Cinnamon kept, and its own records in <code>_Cinnamon</code> inside.</li>
-        <li>On the Mac only, never in the library folder: a daily copy of those records for 30 days, copies of files whose links expire until they are kept, preview pictures, and settings.</li>
+        <li>On the Mac only, never in the library folder: a daily copy of those records for 30 days, the script an extension had before it was replaced, copies of files whose links expire until they are kept, preview pictures, crash records (below), and settings.</li>
         <li>Cinnamon has no account and no server of its own. None of this is sent to Deposombe.</li>
-        <li>No analytics and no advertising. Cinnamon shares no data with third parties, except what GIF search sends to KLIPY while it is on (below).</li>
-        <li>Cinnamon sends nothing after a crash, and has no crash or problem reports.</li>
+        <li>No analytics and no advertising. Cinnamon shares no data with third parties, except what GIF search sends to KLIPY while it is on, and what an extension you added sends to the websites it asks (both below).</li>
+        <li>Cinnamon sends nothing by itself after a crash. From 1.1.0 it can offer a report, which goes out only as an email you send (below).</li>
       </ul>
 
       <h3>Typing</h3>
@@ -192,7 +192,7 @@
         <li><strong>Links that are dropped or kept.</strong> A link dropped from a website or a chat is downloaded from where it came from, so a copy can be kept in the library and a preview shown. Only over HTTPS, also after a redirect; no cookies are sent or kept; never to an address on the Mac itself or the local network; nothing larger than 100 MB. The request carries what every web request does: the IP address and the app's name and version.</li>
         <li><strong>Preview pictures.</strong> For a link that isn't downloaded, such as a video page, Cinnamon fetches its preview picture the same way: for YouTube from YouTube's thumbnail address, otherwise the picture the page showed when it was dragged.</li>
         <li><strong>A download that failed</strong> for want of a connection is tried again when the connection is back. Which copies are still owed is noted on the Mac only.</li>
-        <li>With GIF search off, no license key and nothing dropped, the daily update check (below) is the only connection Cinnamon makes.</li>
+        <li>With GIF search off, no extensions, no license key and nothing dropped, the daily update check (below) is the only connection Cinnamon makes.</li>
       </ul>
 
       <h3>GIF search</h3>
@@ -203,6 +203,35 @@
         <li>Nothing else goes to KLIPY from Cinnamon: no account, no name, and no ID of Cinnamon's own that ties searches together.</li>
         <li>The GIFs' pictures load straight from KLIPY. Some are kept in a cache on the Mac for up to a day, 64 MB at most. The results of the last few searches are held in memory for up to ten minutes, so the same words aren't sent twice.</li>
         <li>A GIF from search goes in as a link; nothing is saved to the library. Cinnamon is independent and isn't made or endorsed by KLIPY.</li>
+      </ul>
+
+      <h3>Extensions</h3>
+      <ul>
+        <li>From 1.1.0. An extension is a script you add. Cinnamon comes with none, and Deposombe provides, hosts and checks none. Without a license no script runs.</li>
+        <li><strong>What a script gets:</strong> the words typed after its own name or prefix, or in its search field, and the text files beside it in the library's <code>Scripts</code> folder. Nothing else: it runs in a process of its own, in Apple's sandbox, and can't read files, see other typing, the library, the clipboard or another extension.</li>
+        <li><strong>What it can send, and where:</strong> the script decides which websites it asks (HTTPS only) and what it sends them. What a site does with that is under the site's own terms. Each request carries what every web request does (the IP address). No cookies are sent or kept.</li>
+        <li>Addresses on the Mac itself and the local network are refused, unless you allow them for one extension in its Edit sheet. That is kept on that Mac only, never in the library, and is off again when the script is replaced. Such a script can then ask anything in the network that answers without a password, and send what it gets to a website.</li>
+        <li>Searching while typing, the default, asks as the words are typed, once they pause for a moment. Pictures, sounds and files of results load straight from the addresses the script gives.</li>
+        <li>Kept on the Mac only, in its cache: answers a script asks Cinnamon to keep, which contain the address asked and so the words in it, but not the headers a script sent (30 days after last use, 100 MB at most), and files that were put in (30 days after last use, 500 MB at most). Kept answers are renewed in the background when used again later. Moving an extension to the Trash in Settings deletes its answers on that Mac.</li>
+        <li>The scripts are in the library folder and sync with it. A key written in a script or in a text file beside it is plain text and syncs too. Cinnamon never asks for a key.</li>
+        <li><strong>Adding from a link:</strong> only when you click Add from Link… or Update from Link…, or drop a link, the script is fetched from the site in the link, over HTTPS, without cookies; for a gist, GitHub is asked (<code>api.github.com</code>). The link is kept beside the script in the library folder. Nothing is checked for updates by itself.</li>
+      </ul>
+
+      <h3>Crash reports and Send Feedback</h3>
+      <ul>
+        <li>From 1.1.0. Nothing is sent by itself: both end in one email in your own mail app, to support@deposombe.com, which you can read, change or drop before sending. Cinnamon makes no network connection for it.</li>
+        <li><strong>Crash records.</strong> macOS hands Cinnamon its own crash and slowdown records after the next launch. Cinnamon keeps at most 20 of them on the Mac, for 30 days: the versions of Cinnamon and macOS, the type of Mac and processor, the date, the kind of crash, how long a slowdown lasted, and where in the code each thread was.</li>
+        <li>Never kept: an exception's message, the memory map, the process number, the region. Web addresses, home folder paths, drive names and the account's name are taken out of every text macOS gives, before it is saved.</li>
+        <li>Settings › General › Offer to send a report after a crash, on at first. Off: records aren't kept, and the ones there are deleted.</li>
+        <li><strong>Send Feedback:</strong> a problem, an idea or anything else, in your words. The email ends with the versions and the type of Mac. With a problem, unless unticked, technical details go along as a file that Show Details shows in full: whether the two permissions are allowed and typing is watched; how many sets, watched folders, codes and extensions there are; the state of the library's folder; whether GIF search is on and there is a license; what kind of thing last didn't go in; and the crash records above. Never a code, the name of a file, a tab or an extension, a link, a folder's place or a key.</li>
+        <li>What was typed into either window and not sent is kept in memory until Cinnamon quits, never on disk. The file attached to the email is written to the Mac's temporary folder and removed after a week.</li>
+      </ul>
+
+      <h3>Milestones</h3>
+      <ul>
+        <li>From 1.1.0. Cinnamon counts how many files, GIFs, links and texts it has put in, up to 100, to show one small card, once. Kept in Cinnamon's settings on the Mac: the number, and whether the card was shown. Never what, when or into which app. Nothing is sent.</li>
+        <li>Settings › General › Show milestones, on at first. Off: the number is deleted and nothing is counted.</li>
+        <li>The card's Copy Link copies <code>https://deposombe.com/cinnamon/?ref=friend</code>. The address is the same for everyone and says only that a friend passed it on.</li>
       </ul>
 
       <h3>Sync</h3>
@@ -317,6 +346,7 @@
             <tr><td>Apple</td><td>Rapidfire's iCloud sync in your own account</td><td>Ireland / USA</td></tr>
             <tr><td>Kikliko, Inc. (KLIPY)</td><td>Cinnamon's GIF search, only while it is on</td><td>USA</td></tr>
             <tr><td>The site a link dropped on Cinnamon points to</td><td>Downloading that file or its preview</td><td>Wherever that site is</td></tr>
+            <tr><td>The sites a Cinnamon extension asks</td><td>Its searches and results, only for extensions you added</td><td>Wherever that site is</td></tr>
           </tbody>
         </table>
       </div>

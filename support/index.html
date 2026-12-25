@@ -152,11 +152,20 @@
       <h3>The picker opens when it isn't wanted.</h3>
       <p>It opens when typing stops after a code symbol and a tab's prefix. Add the app to Settings › Typing › Not in these apps, or turn Pause to Show off there.</p>
 
+      <h3>An extension finds nothing or shows an error.</h3>
+      <p>Extensions are scripts by other people; Deposombe doesn't provide or check them. Settings › Extensions › Edit… › Try It shows the script's own error. When a website changes, its script needs a new version from whoever wrote it. See <a href="/cinnamon/docs/extensions/">Extensions</a> in Cinnamon Help.</p>
+
+      <h3>Cinnamon quit unexpectedly.</h3>
+      <p>From 1.1.0, the next time it opens it offers to send a crash report: Send Report opens an email with the report, Don't Send closes the window and that crash isn't offered again. Crash reports can't keep Cinnamon from opening: if it stops while handling one, or twice in a row in its first minute, none are offered until Cinnamon or macOS is updated; Send Feedback still works.</p>
+
+      <h3>Cinnamon doesn't open at all.</h3>
+      <p>Download it again from <a href="/cinnamon/#download">Cinnamon's page</a> and replace the one in Applications. The library and settings are kept. If that doesn't help: open the Console app, choose Crash Reports, select the latest one named Cinnamon and send it to <a href="mailto:support@deposombe.com">support@deposombe.com</a>.</p>
+
       <h3>What does GIF search send, and to whom?</h3>
       <p>Only while it is on (Settings › GIFs; off by default): the search words, the Mac's region, the safety filter and which GIF was put in, to KLIPY, with the KLIPY key in use. Cinnamon adds no account, no name and no ID of its own; while a KLIPY key of your own stands in for Cinnamon's, KLIPY can tell the searches came from that KLIPY account. See <a href="/privacy/#cinnamon">the privacy page</a>.</p>
 
       <h3>What works without a license?</h3>
-      <p>The Inbox, one set and one watched folder, with everything in them, and GIF search, with no time limit. A license opens all twelve tabs. A tab past the free ones shows a padlock; nothing in it is lost, and it opens again with a license. Moving a tab above the other one of its kind makes it the free one.</p>
+      <p>The Inbox, one set and one watched folder, with everything in them, and GIF search, with no time limit. A license opens extensions and all twelve tabs. A tab past the free ones shows a padlock; nothing in it is lost, and it opens again with a license. An extension shows a padlock too: its script is still there and works again with a license. Moving a tab above the other one of its kind makes it the free one.</p>
 
       <h3>Does Cinnamon need to be online?</h3>
       <p>No. Codes, the picker and the library work offline. A connection is used to download something dropped from the web, for GIF search, to look for updates once a day and, with a license key, to confirm the license about once a day. A license works for 30 days without a connection; entering or removing a key needs one.</p>
@@ -166,7 +175,7 @@
         <li>If a license is on the Mac, use <strong>Remove License</strong> (Settings › License) first, to free its place for another Mac. A KLIPY key of your own: Remove Key in Settings › GIFs.</li>
         <li>If Open at login is on, turn it off (Settings › General). Quit Cinnamon and move it from Applications to the Trash.</li>
         <li>Move the library folder (<code>Cinnamon Library</code> in the home folder, unless another was chosen) to the Trash. This removes the library and every file Cinnamon kept. Files it only pointed to stay where they are.</li>
-        <li>In Finder choose Go › Go to Folder… and move these to the Trash: <code>~/Library/Application Support/Cinnamon</code>, <code>~/Library/Caches/com.deposombe.Cinnamon</code> and <code>~/Library/Preferences/com.deposombe.Cinnamon.plist</code>.</li>
+        <li>In Finder choose Go › Go to Folder… and move these to the Trash: <code>~/Library/Application Support/Cinnamon</code>, <code>~/Library/Application Support/com.deposombe.Cinnamon</code> (crash records), <code>~/Library/Caches/com.deposombe.Cinnamon</code>, <code>~/Library/Preferences/com.deposombe.Cinnamon.plist</code> and <code>~/Library/Containers/com.deposombe.Cinnamon.Scripts</code> (made by macOS for the part that runs extensions).</li>
         <li>In System Settings › Privacy &amp; Security, remove Cinnamon from Input Monitoring and from Accessibility.</li>
       </ol>
 

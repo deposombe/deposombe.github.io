@@ -6,6 +6,24 @@
     <description>Updates of Cinnamon.</description>
     <language>en</language>
     <item>
+        <title>Cinnamon 1.1.0</title>
+        <sparkle:version>5</sparkle:version>
+        <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+        <pubDate>Fri, 25 Dec 2026 22:44:50 +0000</pubDate>
+        <description><![CDATA[<p><strong>The Christmas update</strong></p>
+    <ul>
+    <li>Extensions: a tab you can search. A script finds the results on a site, Cinnamon shows them, and the one you pick goes in: <code>;n;shrug;1</code>. Add a script in Settings › Extensions by dropping it, or from a link. Extensions need a license. Cinnamon comes with none: how to write one is in Help.</li>
+    <li>What an extension can bring: a channel's emotes from an emote provider, GIFs and pictures, sounds, videos, text snippets, or any other file a site has. Results show as a grid of pictures or as a list, and Keep in Library (⌘K) gives one a code of its own.</li>
+    <li>A script reaches websites only, over HTTPS, and can't read your files or see what you type elsewhere. A server on your Mac or local network must be allowed for each extension, in its Edit sheet.</li>
+    <li>In a GIF search, another semicolon picks at once: <code>;;happy cat;;</code> puts in the first GIF and <code>;;happy cat;4;</code> the fourth, without the wait for a second digit.</li>
+    <li>Send Feedback, in the menu bar icon's menu and the Help menu: a problem or an idea, sent from your mail app. Technical details go along only if you leave them ticked, and Show Details shows all of them first.</li>
+    <li>After a crash, Cinnamon offers a report to send by email the next time it opens. Nothing is sent by itself, and the offer can be turned off in Settings › General.</li>
+    <li>One small card, once, after the hundredth file sent. Only the number is kept, on this Mac. Settings › General turns it off.</li>
+    </ul>]]></description>
+        <enclosure url="https://github.com/deposombe/Cinnamon-releases/releases/download/v1.1.0/Cinnamon-1.1.0.dmg" sparkle:edSignature="tZsx1CIXYa8q++NSc9vLqicsj+e88aAFiSZiXY/eEohyNuIShUwNstJxEcJyCxul4Sr+pMfp8ybP0qe/6TBxDg==" length="7449107" type="application/octet-stream" />
+    </item>
+    <item>
         <title>Cinnamon 1.0.3</title>
         <sparkle:version>4</sparkle:version>
         <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
